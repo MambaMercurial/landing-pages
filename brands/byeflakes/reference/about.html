@@ -1,0 +1,1527 @@
+<!doctype html>
+<html class="no-js" lang="en">
+  <head>
+  <!-- Elevate - 2026-03-17T21:39:18.849Z --><script>
+      const environment = { rootUrl: '/', themeId: 183732109633, themeRole: 'main', activeCurrency: 'USD', template: { suffix: 'about', type: 'page' }, isThemePreview: false, customerData: { loggedIn: false } };
+      try { window.eab_data = { selectors: JSON.parse(`{"settings":{},"selectorsV2":[{"form":"form[action='/cart/add']","price":".product__price-wrapper .main-price","pathname":"*","compareAt":".product__price-wrapper .old-price","container":".product__info-wrapper"},{"pathname":"*","container":".product__media-wrapper"},{"price":".product-form__input-price","pathname":"*","compareAt":".product-form__input-price-compare","container":".product__info-wrapper .product-form__sub-item:has(input[data-variant-id='{{variant}}'])"},{"price":".product-form__input-price","pathname":"*","compareAt":".product-form__input-price-compare","container":".product-feature .product-form__sub-item:has(input[data-variant-id='{{variant}}'])"}]}`) || {}, allTests: JSON.parse(`{"84a9aba3-8b8d-4c46-ac75-c3d629a6dfe4":{"34278":{"variationName":"Control","trafficPercentage":50,"isDone":false,"isControl":true},"34279":{"variationName":"Variation 1","trafficPercentage":50,"isDone":false,"prices":{"isV2":true,"main":"USD","price":{"USD":{"44.00":["44669449994561","44847094235457"],"55.00":["44669450027329","50340640751937"],"68.00":["47572871479617","47572871512385"],"124.00":["51041094435137"]}},"compare":{"USD":{"55.00":["44669449994561"],"98.00":["47572871479617"],"94.00":["50340640751937"],"124.00":["51041094435137"]}}}},"data":{"name":"Hero Product Price Test","isLive":false,"settings":{"afterDiscounts":true,"reviewRequested":"true"},"type":"PRICE_PLUS","filters":[{"type":"AND","conditions":[{"type":"source","values":["instagram","facebook","google"],"operator":"includes"},{"type":"country","values":["US"],"operator":"includes"}]}],"isPersonalization":false,"currencies":["USD"],"links":["https://www.byeflakes.com/products/flakes-complete-bundle"],"handles":["flakes-complete-bundle"],"productIds":["8085430632769"],"defaultVariants":{"flakes-complete-bundle":"51041094435137"}}}}`) || {}, currencyFormat: "${{amount}} USD", environment: environment }; } catch(error) { console.log(error); window.eab_data = { selectors: {}, allTests: {}, currencyFormat: "${{amount}} USD", environment: environment }; }
+    </script>
+    <script data-cfasync='false' class='eab-redirect-script'>
+!function(){function e(){var e=r("eabUserId");const t=B(),n=F();if(!e&&(t||n)){e=function(){try{if(window.crypto&&window.crypto.getRandomValues){const e=new Uint8Array(16);window.crypto.getRandomValues(e),e[6]=15&e[6]|64,e[8]=63&e[8]|128;const t=Array.from(e).map((e=>e.toString(16).padStart(2,"0")));return[t.slice(0,4).join(""),t.slice(4,6).join(""),t.slice(6,8).join(""),t.slice(8,10).join(""),t.slice(10,16).join("")].join("-")}}catch(e){console.log("Crypto UUID generation failed, falling back to Math.random()",e)}return"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,(function(e){const t=16*Math.random()|0;return("x"===e?t:3&t|8).toString(16)}))}();var a=new Date;a.setFullYear(a.getFullYear()+1);var i="; expires="+a.toUTCString();document.cookie="eabUserId="+e+i+"; path=/"}}function t(e,t){var r=new Date;r.setTime(r.getTime()+31536e6);var n="; expires="+r.toUTCString();document.cookie=e+"="+(t||"")+n+"; path=/"}function r(e){for(var t=e+"=",r=document.cookie.split(";"),n=0;n<r.length;n++){for(var a=r[n];" "==a.charAt(0);)a=a.substring(1,a.length);if(0==a.indexOf(t))return a.substring(t.length,a.length)}return null}function n(e){var t=r(e);if(t)try{return JSON.parse(t)}catch(e){return console.error("Error parsing JSON from cookie ",e),null}return{}}function a(e){return sessionStorage.getItem(e)}function i(e){var t={};return e.replace(/[?&]+([^=&]+)=([^&]*)/gi,(function(e,r,n){t[r]=n})),t}function o(e){if(!e||!e.trim())return"";const t=e.trim();try{const e=t.replace(/^https?:\/\//,""),r=`https://${e}`.replace(/\/+$/,""),n=new URL(r);return n.hostname.startsWith("www.")&&(n.hostname=n.hostname.substring(4)),n.toString().replace(/\/+$/,"")}catch(r){console.warn("URL parsing failed for:",e,r);return`https://${t.replace(/^https?:\/\//,"")}`.replace(/\/+$/,"")}}function s(e){if("string"==typeof e)try{var t=new URL(e.startsWith("http")?e:"https://"+e),r={};return t.searchParams.forEach((function(e,t){r[t]=e})),{matchUrl:t.origin+t.pathname,matchCondition:"matches",params:r,href:e}}catch{return{matchUrl:e,matchCondition:"matches",params:{},href:e}}return e}function c(e){return/^https?:\/\//i.test(e)}function l(e,t,r,n){var a=s(e),i=a.matchCondition||"matches";try{var l=new URL(o(t)),d=l.pathname.replace(/\/+$/,""),u=n?d.replace(n,"/"):d;if("matches"===i){var f=new URL(o(a.matchUrl)),p=f.pathname.replace(/\/+$/,"");if(c(a.matchUrl)&&l.hostname!==f.hostname)return!1;if(u!==p)return!1;var h=a.params||{};for(var m in h)if("abtr"!==m&&("variant"!==m||r)){var g=h[m],w=l.searchParams.get(m);if(""!==g||""!==w){var v=decodeURIComponent(g||"");if(decodeURIComponent(w||"")!==v)return!1}}return!0}if("startsWith"===i){if(c(a.matchUrl)){var b=o(a.matchUrl).replace(/\/+$/,"");return l.href.replace(/\/+$/,"").startsWith(b)}return u.startsWith(a.matchUrl)}if("contains"===i)return c(a.matchUrl)?l.href.includes(o(a.matchUrl)):u.includes(a.matchUrl);if("endsWith"===i){if(c(a.matchUrl)){b=o(a.matchUrl).replace(/\/+$/,"");return l.href.replace(/\/+$/,"").endsWith(b)}return u.endsWith(a.matchUrl)}if("regex"===i)return c(a.matchUrl)?new RegExp(a.matchUrl).test(l.href):new RegExp(a.matchUrl).test(u)}catch(e){}return!1}const d=window?.Shopify,u=window?.eab_data?.environment,f=d&&d?.routes?.root&&"/"!==d?.routes?.root?d?.routes?.root?.toLowerCase():"",p=u?.rootUrl&&"/"!==u.rootUrl?u.rootUrl.endsWith("/")?u.rootUrl.toLowerCase():(u.rootUrl+"/").toLowerCase():f;function h(){var e=window.location.pathname;p&&e.startsWith(p)&&(e=e.slice(p.length));const t=p.replace(/^\/|\/$/g,"");return t&&e.startsWith(`/${t}`)&&(e=e.slice(t.length+1)),"/"===e||"/index"===e||""===e?"index":/products\//.test(e)?"product":/collections\//.test(e)?"collection":/pages\//.test(e)?"page":e.endsWith("/cart")?"cart":e.endsWith("/search")?"search":"unknown"}localStorage.setItem("eabRootRoute",p||f);var m=window&&window.eab_data?window.eab_data.allTests:{};const g=window&&window.eab_data&&window.eab_data.selectors?window.eab_data.selectors.settings:{};let w=null;g?.useShopifyGeolocation&&window.Shopify&&window.Shopify.loadFeatures&&window.Shopify.loadFeatures([{name:"consent-tracking-api",version:"0.1"}],(function(e){if(!e&&window.Shopify.customerPrivacy&&window.Shopify.customerPrivacy.getRegion){const e=window.Shopify.customerPrivacy.getRegion();e&&e.length>=2&&(w=e.substring(0,2).toUpperCase(),localStorage.setItem("eabCountryCode",w))}}));var v=window.location.search,b=window.location.href,y=i(v);const U=y.abtid||sessionStorage.getItem("abtid");y.abtid&&sessionStorage.setItem("abtid",y.abtid);var P=!(!U||!m[U]||"true"!==r("eabUserPreview")&&"true"!==y.eabUserPreview),T={};for(var _ in m)if(m[_]){var S=m[_];"settings"!==_&&(_===U||!P&&_!==U&&S&&S.data&&S.data.isLive)&&(T[_]=S)}for(var I in T){var O=T[I];if(O.data&&"PRODUCT_GROUP"===O.data.type&&!O.data.isV2){var R={data:O.data},C={};for(var k in O)if("data"!==k&&O[k]){var L=O[k],E=L.groupVariationId;C[E]||(C[E]={groupVariationId:E,variationName:L.variationName,trafficPercentage:L.trafficPercentage,isControl:L.isControl,isDone:L.isDone,products:[]}),C[E].products.push({id:L.id,variationId:k,handle:L.handle,groupId:L.groupId,link:L.link,productTitle:L.productTitle,price:L.price,productVariants:L.productVariants,prices:L.prices,originalProductHandle:L.originalProductHandle})}for(var x in C)C[x].products.forEach((e=>{e.variationId&&(R[e.variationId]=C[x])}));T[I]=R}}var A,N=n("ABTL")||{},D=((A=a("ABAV"))?JSON.parse(A):null)||{},$=a("eabReferrer"),j=a("eabEntry"),V=n("ABAU")||{};"string"==typeof $||sessionStorage.setItem("eabReferrer",document.referrer),null===j&&sessionStorage.setItem("eabEntry",b);var W=n("eabExcludedTests")||{},G=b.split("?")[0],J=i(b)||"";function H(e){var t,r=o(G),n=decodeURIComponent(r),a=N[e],i=T[e]?.[a]?.groupVariationId,s=T[e];const c=!s.data.isV2,l=window?.__st?.rid;for(var d in s)if(s[d]&&"data"!==d){var u=s[d];if(u.products&&Array.isArray(u.products))for(var f=0;f<u.products.length;f++){var p=u.products[f],h=p.link,m=p.handle,g=Number(p.id);if(h===n||n.endsWith(`products/${m}`)||g===l){t=p;break}}if(t)break}if(!t)return{};for(var w in s)if(s[w]&&"data"!==w){var v=s[w];if(v.products&&Array.isArray(v.products))for(var b=0;b<v.products.length;b++){var y=v.products[b];if(y.groupId===t.groupId&&v.groupVariationId===i)return{...y,variationId:c?y.variationId:w,groupVariationId:v.groupVariationId,variationName:v.variationName}}}return{}}function M(e){var r=N[e];const a=T[e].data.type;var i;T[e][r]||(r=function(e){for(var r=Object.keys(T[e]),n="0",a=0;a<r.length;a++){var i=r[a];if(T[e][i]&&"data"!==i&&!T[e][i].isDone){n=i,N[e]=n,t("ABTL",JSON.stringify(N)),D[e]=!1,V[e]=!1;break}}return n}(e)),"PRODUCT_GROUP"===a&&(i=H(e)),"PRODUCT_GROUP"!==a||T[e].data.isV2?V[e]||(V[e]=!0,t("ABAU",JSON.stringify(V))):(V[e]?V[e][i.variationId]||(V[e][i.variationId]=!0):V[e]={[i.variationId]:!0},t("ABAU",JSON.stringify(V)));var c=r,d=D[e];if("PRODUCT_GROUP"===a&&(c=i.variationId,d=D[i.variationId]),d||("PRODUCT_GROUP"===a?D[c]=!0:D[e]=!0,function(e,t){sessionStorage.setItem(e,JSON.stringify(t))}("ABAV",D)),"THEME"!==a){if("PRICE_PLUS"!==a&&"CONTENT"!==a&&"PRODUCT_TIME"!==a&&"PRODUCT_IMAGE"!==a&&"CHECKOUT"!==a&&"SHIPPING"!==a){var f=function(e,t){var r=T[e].data.type,n=T[e][t].isControl,a=b.split("?")[0],i=b.includes("?")?b.split("?")[1].split("&"):[],o=window.location.origin,c=p&&"/"!==p?p:"/";i=ee(i,"abtr","true");var l,d=T[e][t];if("PRODUCT_GROUP"===r){l=o+c+"products/"+H(e).handle}else{if("PAGE"===r)return n||(i=ee(i,"view",d.templateID)),a+"?"+i.join("&");{const e=o+c+"products/"+d.handle,t="SPLIT_URL"===r?d.splitUrlTestLinks?.[0]?s(d.splitUrlTestLinks[0]).href||null:d.link:d.templateID;l="PRODUCT"===r?e:t}}if("SPLIT_URL"===r){var u=new URL(l);if(u.search)i=function(e,t){const r={};return e.forEach((e=>{const[t,n]=e.split("=");r[t]=n})),t.forEach((e=>{const[t,n]=e.split("=");r[t]=n})),Object.entries(r).map((([e,t])=>`${e}=${t}`))}(i,u.search.substring(1).split("&"));if(!u.pathname.startsWith(c)){const e=u.pathname.startsWith("/")?u.pathname.substring(1):u.pathname,t=c.endsWith("/")?c.slice(0,-1):c;l=`${u.origin}${t}/${e}${u.hash}`}l=l.split("?")[0]}return l+(i.length?"?"+i.join("&"):"")}(e,r);!function(e,r,a){var i=h();const s=T[e].data;var c=s.type,d=o(b.split("?")[0]),u=o(a.split("?")[0]);const f=s?.settings?.checkVariant||!1;var m=y.view?y.view:"",g=T[e][r].templateID,w=d!==u,v=m!==g,U="PAGE"===c&&i===s.page,P="PRODUCT"===c||"SPLIT_URL"===c||"PRODUCT_GROUP"===c;P&&!f&&(a=function(e){try{const t=new URL(e);return t.searchParams.delete("variant"),t.toString()}catch(t){return console.error("Invalid URL provided:",t),e}}(a));"SPLIT_URL"===c&&(w=function({newUrl:e,testID:r,testVar:a}){try{const e=T[r].data,i=e?.redirectBehavior;if("redirectOnlyControlUrl"===i){if(T[r][a].isControl)return!1}if("redirectOnceControlUrlOnly"===i||"redirectOnce"===i){const e="eabRedirectedTests",o=n(e)||{};if(o[r])return!1;if(o[r]=!0,t(e,JSON.stringify(o)),"redirectOnceControlUrlOnly"===i){if(T[r][a].isControl)return!1}}const o=T[r][a];let s=[];if(o.splitUrlTestLinks&&o.splitUrlTestLinks.length>0?s=o.splitUrlTestLinks:o.link&&(s=[o.link]),s.length>0){const t=e?.settings?.checkVariant||!1;for(const e of s)if(l(e,b,t,p))return!1;return!0}return!1}catch(t){return console.error("Error comparing split URLs:",t),o(b.split("?")[0])!==o(e.split("?")[0])}}({newUrl:a,testID:e,testVar:r}));(P&&w||U&&v)&&(window.location.href=a)}(e,r,f)}}else!function(e,r){var a=T[e][r],i=a.themeId,o=u?.themeId||window?.Shopify?.theme?.id;if(!i)return;const s=function(e){const t=n("eabThemeTests")||{};return Object.prototype.hasOwnProperty.call(t,e)}(e);s||function(e){const r=n("eabThemeTests")||{};r[e]=Date.now(),t("eabThemeTests",JSON.stringify(r))}(e);if(o===i)return;const c=new URL(window.location.toString());a.isControl?(c.searchParams.set("preview_theme_id",""),c.searchParams.set("_eab","1"),c.searchParams.delete("view"),c.searchParams.delete("_ab"),c.searchParams.delete("_fd"),c.searchParams.delete("_sc")):(c.searchParams.set("preview_theme_id",i.toString()),c.searchParams.set("_ab","0"),c.searchParams.set("_fd","0"),c.searchParams.set("_sc","1"),c.searchParams.delete("view"));t("eabThemeTest",e),window.location.assign(c.toString())}(e,r)}function q(e,t){for(var r=0;r<e.length;r++)if(t(e[r]))return r;return e.length-1}function B(){const e=navigator.userAgent||navigator.vendor||window.opera;return/((?:fban\/fbios|fb_iab\/fb4a)(?!.+fbav)|;fbav\/([\w\.]+);)/i.test(e)}function F(){const e=navigator.userAgent||navigator.vendor||window.opera;return/(instagram)[\/ ]([-\w\.]+)/i.test(e)}function z(){const e=a("eabEntry")||window.location.href;let t;try{t=new URLSearchParams(new URL(e).search)}catch{t=new URLSearchParams}const r=a("eabReferrer"),n=("string"==typeof r?r:document.referrer||"").toLowerCase(),i=n?new URL(n).hostname.replace("www.",""):"",o=new URL(window.location.href).hostname,s=B(),c=F(),l=function(){const e=navigator.userAgent||navigator.vendor||window.opera;return/musical_ly/i.test(e)}(),d=function(){const e=navigator.userAgent||navigator.vendor||window.opera;return/(pinterest)[\/ ]([-\w\.]+)/i.test(e)}();return s||["facebook.com","fb.com","fb.me","m.facebook.com","l.facebook.com","lm.facebook.com"].includes(i)?"facebook":c||i.includes("instagram")?"instagram":l||["tiktok.com","pangleglobal.com","ads.tiktok.com"].includes(i)?"tiktok":"pinterest"===t.get("utm_source")?.toLowerCase()||"pinterest_ads"===t.get("utm_source")?.toLowerCase()||d||i.includes("pinterest")||"pin.it"===i||t.has("epik")?"pinterest":t.has("gclid")||i.includes("google")?"google":n&&o!==i?"other":"direct"}function K(e){const t=a("eabEntry")||window.location.href;if(t)try{return new URLSearchParams(new URL(t).search).get(e)}catch{return null}return null}function X(){if(w)return w;if(window.Shopify&&window.Shopify.country)return window.Shopify.country;const e=localStorage.getItem("eabCountryCode");return e||(r("localization")||null)}function Y(e){const{type:t,operator:r,values:n,parameter:i}=e;let o;switch(t){case"country":case"market":o=X();break;case"device":o=function(){const e=navigator.userAgent||navigator.vendor||window.opera||"",t=e.toLowerCase();return/windows nt.*tablet pc|pixelbook/i.test(e)||/(?:macintosh|windows nt|win(?:95|98)|linux x86_64)/i.test(e)&&!/android|mobile|tablet|ipad|iphone|ipod/i.test(t)?"desktop":/ipad|playbook|tablet|kindle|nexus (7|10)|xoom|sm-t\d+|galaxy tab|tb-\d+|tb\d+[a-z]+|lenovo.*tb|dtab|ideatab|mediapad|matepad|honor.*pad|pad\s+\d+|mi\s+pad|redmi.*pad|xiaomi.*pad|oppo.*pad|oneplus.*pad|opd\d+|tcl.*tab|9\d{3}[a-z]|kobo|archos.*5(?!\d)|ereader|droipad/i.test(e)||/android(?!.*mobile)/i.test(t)&&!/dalvik.*miui|pocophone|mi\s+mix|edge\s+\d+|sm-g9\d+|pixel\s+\d|pixel\s+fold|advan\s+\d{4}/i.test(e)?"tablet":/android.+mobile|iphone|ipod|windows phone|blackberry|mobile|phone|kaios/i.test(t)||/^mobile;/i.test(e)||/dalvik.*miui|pocophone|mi\s+mix|pixel\s+\d|pixel\s+fold/i.test(e)?"mobile":"desktop"}();break;case"source":o=z();break;case"utm":o=K(i);break;case"visitor":o="true"===sessionStorage.getItem("eabIsFirstVisit")?"first_time":"repeat";break;case"customer_auth":o=window.eab_data?.environment?.customerData?.loggedIn||!1?"logged_in":"not_logged_in";break;case"utm_source":case"utm_medium":case"utm_campaign":case"utm_content":o=K(t);break;case"url_string":o=window.location.href;break;case"referring_domain":try{const e=a("eabReferrer"),t="string"==typeof e?e:document.referrer||"";if(t){o=new URL(t).hostname.replace("www.","")}else o="direct"}catch(e){console.error("Error parsing referrer:",e),o="unknown"}break;case"entry_page":o=a("eabEntry");break;case"page":case"redirectUrls":o=window.location.pathname;break;default:return!1}switch(r){case"equals":return(Array.isArray(n)&&1===n.length?n[0]:n)===o;case"includes":return Array.isArray(n)&&n.includes(o);case"not_equals":return n!==o;case"not_includes":return Array.isArray(n)&&!n?.includes(o);case"contains":return!!o&&o.includes(n);case"not_contains":return!o||!o.includes(n);case"startsWith":return!!o&&o.startsWith(n);case"ends_with":return!!o&&o.endsWith(n);default:return!1}}function Z(e){return e.some((e=>e.type?"AND"===e.type?e.conditions.every(Y):"OR"===e.type&&e.conditions.some(Y):e.conditions.every(Y)))}y.eabUserPreview&&t("eabUserPreview","true");var Q=function(e){try{var r={};for(var a in N)N[a]&&(r[a]=N[a]);let g=((e,t)=>{let r=!1,n=!1;e.forEach((e=>{const t=T[e];t&&("number"==typeof t.data?.testTrafficPercentage?r=!0:n=!0)}));const a=[],i=[],o=[];let s=0;if(t.forEach((e=>{const t=T[e],r=t.data?.testTrafficPercentage;"number"==typeof r?(a.push(e),s+=r,i.push(s)):o.push(e)})),r)return[];if(n)return o;const c=s,l=Math.max(0,100-c);s+=l,i.push(s);const d=Math.random()*s;var u=q(i,(function(e){return d<e}));return u!==i.length-1&&a[u]?[a[u]]:o})(Object.keys(r),e);for(var i=0;i<g.length;i++){var o=g[i],s=T[o];const e=s.data?.filters||[];if(e?.length>0){if(!Z(e))continue}if("SHIPPING"===s.data.type){const e=s.data.shippingZones,t=e.countriesToInclude||[],r=e.countriesToExclude||[],n=X();let a=!1;if(a=t.length>0?t.includes(n)&&!r.includes(n):!r.includes(n),!a)continue}var c=Object.keys(s).filter((function(e){return"data"!==e&&!s[e].isDone}));if("PRODUCT_GROUP"===o.type){let e={};c=c.filter((function(t){const r=s[t].groupVariationId;return!e[r]&&(e[r]=!0,!0)}))}if(c.length)if(s.data.isPersonalization){var l=c.find((function(e){return!s[e].isControl}));l&&(r[o]=l)}else{var d=!0;for(let e=0;e<c.length;e++)if("number"!=typeof s[c[e]].trafficPercentage){d=!1;break}var u=[],f=0;if(d)for(let e=0;e<c.length;e++){f+=s[c[e]].trafficPercentage,u.push(f)}else{var p=100/c.length;for(let e=0;e<c.length;e++)f+=p,u.push(f)}var h=Math.random()*f,m=c[q(u,(function(e){return h<e}))];r[o]=m}}t("ABTL",JSON.stringify(r)),N=n("ABTL")||{}}catch(e){console.error("Error in handleDecideTests",e)}};function ee(e,t,r){let n=!1;const a=encodeURIComponent(r);return e=e.map((e=>{const[r]=e.split("=");return r===t?(n=!0,`${t}=${a}`):e})),n||e.push(`${t}=${a}`),e}function te(){(y.eabUserId&&t("eabUserId",y.eabUserId),y.eab_tests)&&(decodeURIComponent(y.eab_tests).split("~").forEach((function(e){!function(e){var t=e.split("_"),r=t[0],n=t[1],a="1"===t[2];for(var i in m)if(m[i]&&i.slice(-5)===r){N[i]=n,a&&(V[i]=!0);break}}(e)})),t("ABTL",JSON.stringify(N)),t("ABAU",JSON.stringify(V)))}function re(e){for(var t=e.split("?")[0];"/"===t.charAt(t.length-1);)t=t.slice(0,-1);var r=t.split("/");return r[r.length-1]}function ne(e){if("string"!=typeof e)return null;var t=e.match(/^templates\/(.+)\.(?:json|liquid)$/);if(!t)return null;var r=t[1].split(".");return{type:r[0]||"",suffix:r.slice(1).join(".")}}function ae(){var e=o(G);const t=window?.__st?.rid;for(var r in T)if(T[r]&&N[r]){var n=T[r],a=n.data.type;if("PRODUCT_IMAGE"!==a&&"PRODUCT_TIME"!==a&&"CONTENT"!==a&&"SHIPPING"!==a&&"PRICE_PLUS"!==a&&"CHECKOUT"!==a){if("PAGE"===a){if(h()!==n.data.page)continue;if("templates"===n.data.productSelection&&Array.isArray(n.data.selectedTemplates)&&n.data.selectedTemplates.length>0){var i=window&&window.eab_data&&window.eab_data.environment,s=i&&i.template;if(!s)continue;for(var c=s.type||"",d=s.suffix||"",f=!1,m=0;m<n.data.selectedTemplates.length;m++){var g=ne(n.data.selectedTemplates[m]);if(g&&(g.type===c&&g.suffix===d)){f=!0;break}}if(f)return r;for(var w in n)if("data"!==w){var v=n[w];if(v&&v.templateID&&v.templateID===d)return r}continue}if(n.data.testProducts){var y=re(e),U=decodeURIComponent(y),P=t?.toString(),_=Array.isArray(n.data.testProducts)&&n.data.testProducts.includes(U),S=Array.isArray(n.data.productIds)&&n.data.productIds.includes(P);if("exclude"===n.data.productSelection){if(!_&&!S)return r}else if(_||S)return r}else if(n.data.collections){const t=re(e);if(n.data.collections.includes(t))return r}else{if(!n.data.testPages)return r;{const t=re(e),a=decodeURIComponent(t);if(Array.isArray(n.data.testPages)&&n.data.testPages.includes(a))return r}}}if("PRODUCT"===a||"PRODUCT_GROUP"===a){if(n.data?.filters?.length>0){if(n.data.filters.some((e=>e?.conditions?.some((e=>"redirectUrls"===e.type))))){if(Z(n.data.filters))return r;continue}}if("PRODUCT_GROUP"===a){const e=H(r);if(e&&e.variationId)return r}else{const a=decodeURIComponent(e);for(var I in n){if(!n[I]||"data"===I)continue;if(n[I].link===a)return r;const e=n[I].handle;if(a.endsWith(`products/${e}`))return r;if(Number(n[I].id)===t)return r}}}if("SPLIT_URL"===a){const e="redirectOnlyControlUrl"===n.data?.redirectBehavior,t="redirectOnceControlUrlOnly"===n.data?.redirectBehavior,a=n.data?.settings?.checkVariant||!1;for(let i in n){if(!n[i]||"data"===i)continue;if((e||t)&&!n[i].isControl)continue;let o=[];n[i].splitUrlTestLinks&&n[i].splitUrlTestLinks.length>0?o=n[i].splitUrlTestLinks:n[i].link&&(o=[n[i].link]);for(let e of o)if(l(e,b,a,p))return r}}if("THEME"===a){const e=me(),t=u?.themeId||window?.Shopify?.theme?.id;for(const a in n){if(!n[a]||"data"===a)continue;const i=n[a].themeId;if(i===t)return r;if(e===i)return r}}}}return null}function ie(e,t){if(t.startsWith("*")&&t.endsWith("*")){const r=t.slice(1,-1);return e.includes(r)}if(t.startsWith("*")){const r=t.slice(1);return e.endsWith(r)}if(t.endsWith("*")){const r=t.slice(0,-1);return e.startsWith(r)}return t===e||"*"===t}function oe(){if(g?.disableFbIgUrlParams)return;const e=B(),t=F();("fbclid"in y||e||t)&&function(){var e=n("ABTL"),t=r("eabUserId"),a=Object.keys(e).map((function(t){var r=t.length>=5?t.slice(-5):t,n=V[t]?"1":"0";return r+"_"+e[t]+"_"+n})).join("~"),i=new URL(b),o=new URLSearchParams(i.search);a&&o.set("eab_tests",a),t&&o.set("eabUserId",t),i.search=o.toString(),window.history.replaceState({},"",i.toString())}()}function se(){if(g?.disableNoteAttributes)return void function(){var e=new XMLHttpRequest;e.open("GET","/cart.js"),e.setRequestHeader("Content-Type","application/json"),e.onreadystatechange=function(){if(4===e.readyState&&200===e.status){const t=JSON.parse(e.responseText).attributes||{};(t._eabTestsList||t._eabUserId||t._eabList||t._eabPreviewTest)&&function(){var e=new XMLHttpRequest;e.open("POST","/cart/update.js"),e.setRequestHeader("Content-Type","application/json"),e.onreadystatechange=function(){4===e.readyState&&200===e.status?console.log("Successfully cleaned up note attributes"):4===e.readyState&&200!==e.status&&console.log("Error cleaning up note attributes")};const t={_eabTestsList:null,_eabUserId:null,_eabList:null,_eabPreviewTest:null};e.send(JSON.stringify({attributes:t}))}()}},e.send()}();var e=new XMLHttpRequest;e.open("POST","/cart/update.js"),e.setRequestHeader("Content-Type","application/json"),e.onreadystatechange=function(){4===e.readyState&&200===e.status?console.log("success"):4===e.readyState&&200!==e.status&&console.log("Error getting cart data")};var t={};for(var n in T)V[n]&&(t[n]=N[n]);var a=r("eabUserId"),i="true"===r("eabUserPreview");let o={_eabTestsList:JSON.stringify(t),_eabUserId:a,_eabList:JSON.stringify(N),_eabPreviewTest:i&&U?U:null};e.send(JSON.stringify({attributes:o}))}function ce(e,t){const r=document.createElement("input");return r.type="hidden",r.name=e,r.value=t,r}function le(){if("true"===r("eabUserPreview"))return!1;if(!(window.location.search.includes("preview_theme_id")||window.location.hostname.includes("shopifypreview.com")||u&&"main"!==u.themeRole||window?.Shopify&&window?.Shopify?.theme&&"main"!==window?.Shopify?.theme?.role))return!1;if("1"===y._eab)return!1;const e=me(),t=N&&Object.keys(N).some((t=>{const r=m[t],n=N[t];return"THEME"===r?.data?.type&&r?.data?.isLive&&r[n]?.themeId===e}));if(t)return he(),!1;if(!g?.forcePublishedThemeRedirect){const e=n("eabThemeTests")||{},t=Object.keys(e).some((e=>N&&Object.prototype.hasOwnProperty.call(N,e)));if(!t)return!1}return function(){const e=new URL(window.location.toString());e.searchParams.set("preview_theme_id",""),e.searchParams.set("_eab","1"),window.location.replace(e.toString())}(),!0}var de=-1!==window.location.hostname.indexOf("shopifypreview.com");const ue=(navigator.userAgent||"").toLowerCase(),fe=["googlebot","adsbot","headlesschrome","bingbot","storebot","facebookexternalhit","sebot-wa","amazonproductbot","claudebot","yandexbot","applebot","searchbot","inspectiontool","crawler"].some((e=>ue.includes(e)));var pe="true"===y.elevate_preview;function he(){const e=Object.entries(N).some((([e,t])=>{const r=m[e];return r&&r.data&&"THEME"===r.data.type&&!r[t]?.isControl}));e&&function(e,t=1e4){return new Promise(((r,n)=>{const a=document.querySelector(e);if(a)return void r(a);const i=new MutationObserver((()=>{const t=document.querySelector(e);if(t)return i.disconnect(),void r(t)}));i.observe(document.documentElement,{childList:!0,subtree:!0}),setTimeout((()=>{i.disconnect(),n(new Error(`Element with selector "${e}" not found within ${t}ms`))}),t)}))}("#PBarNextFrameWrapper",1e4).then((e=>e.remove())).catch((e=>console.error(e)))}function me(){const e=new URLSearchParams(window.location.search).get("preview_theme_id");return e?parseInt(e):u?.themeId||window?.Shopify?.theme?.id||null}de||pe||fe||(he(),function(){try{if(le())return;if(e(),localStorage.getItem("eabFirstTimeVisit")||(sessionStorage.setItem("eabIsFirstVisit","true"),localStorage.setItem("eabFirstTimeVisit",(new Date).valueOf().toString())),T&&0===Object.keys(T).length)return;!function(){try{if(y&&(y.eab_tests||y.eabUserId)&&te(),y&&y.gclid){var e=ae();if(!e)return;var r="PRODUCT"===T[e].data.type||"PRODUCT_GROUP"===T[e].data.type||"PRICE_PLUS"===T[e].data.type;const n=g?.excludeGoogleTraffic??!0;e&&!V[e]&&r&&n&&(W[e]=!0,t("eabExcludedTests",JSON.stringify(W)))}}catch(e){console.log("Err url params",e)}}();var a=function(){var e=[];for(var t in T)N&&N[t]||W[t]||e.push(t);return e}();a.length>0&&Q(a);var i=ae();i&&!("abtr"in J)&&!0!==W[i]&&M(i),oe(),function(){try{if(!g?.trackRT)return;const e=n("ABRT")||{};let r=!1;const a={};for(const e in T)if(T[e]){a[e]={name:T[e].data?.name||"Unknown Test",variants:{}};for(const t in T[e]){if("data"===t||!T[e][t])continue;const r=T[e][t].variationName||`Variation ${t}`;a[e].variants[t]=r}}r=JSON.stringify(e)!==JSON.stringify(a),r&&t("ABRT",JSON.stringify(a))}catch(e){console.error("Error in trackRunningTests:",e)}}(),function(){try{if(!g?.hasClarityEnabled)return;if(!N||0===Object.keys(N).length)return;for(var e in window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments)},N)if(N[e]&&T[e]){var t=N[e],r=(T[e].data?.name||"Unknown Test").substring(0,255),n=T[e][t]?.isControl?"Control":(T[e][t]?.variationName||"Variation "+t).substring(0,255);window.clarity("set",r,n)}}catch{}}(),window.addEventListener("load",(function(){!function(){const e=Object.keys(T).filter((e=>"SHIPPING"===T[e].data.type));if(0===e?.length||!e)return;const t=document.querySelectorAll('form[action$="/cart/add"]'),n=r("eabUserId"),a="true"===r("eabUserPreview")&&U?U:null;let i=[];for(let t=0;t<e.length;t++){const r=e[t];let n;if(N[r]&&(n=N[r]),!n)for(let e in T[r])if("data"!==e&&T[r][e].isControl){n=e;break}n&&i.push(n)}const o=i.join(",");t.forEach((t=>{t.querySelector('input[name="properties[_eabVisitorId]"]')||t.appendChild(ce("properties[_eabVisitorId]",n));let r=t.querySelector('input[name="properties[_eabShippingTests]"]');e.length>0?r?r.value=o:t.appendChild(ce("properties[_eabShippingTests]",o)):r&&t.removeChild(r);let i=t.querySelector('input[name="properties[_eabPreviewTest]"]');a?i?i.value=a:t.appendChild(ce("properties[_eabPreviewTest]",a)):i&&t.removeChild(i)})),fetch("/cart.js").then((e=>e.json())).then((async t=>{for(let r=0;r<t.items.length;r++){const i=t.items[r],s=i.key;let c=!1,l={...i.properties};if(e.length>0&&(l._eabVisitorId&&l._eabVisitorId===n||(l._eabVisitorId=n,c=!0)),e.length>0)if(l._eabShippingTests){let t=l._eabShippingTests.split(","),r=t.some((t=>!e.includes(t)))||e.some((e=>!t.includes(e)));r&&(l._eabShippingTests=o,c=!0)}else l._eabShippingTests=o,c=!0;else l._eabShippingTests&&(delete l._eabShippingTests,c=!0);if(a?l._eabPreviewTest!==a&&(l._eabPreviewTest=a,c=!0):l._eabPreviewTest&&(delete l._eabPreviewTest,c=!0),c){const e={id:s,properties:l,quantity:i.quantity};await fetch("/cart/change.js",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(e)}).then((e=>{if(!e.ok)throw new Error(`Failed to update item on line ${s}`);return e.json()})).then((e=>{console.log(`Successfully updated item on line ${s}`)})).catch((e=>{console.error("Error updating cart item:",e)}))}}})).catch((e=>{console.error("Error fetching cart:",e)}))}()})),function(){let e=!1;for(const t in T){if(!N[t]||W[t]||V[t])continue;const r=T[t].data.type;if("PRODUCT_IMAGE"===r||"PRODUCT_TIME"===r||"CONTENT"===r||"PRICE_PLUS"===r||"CHECKOUT"===r||"CUSTOM_CODE"===r||"SHIPPING"===r){if("PRICE_PLUS"===r){const e=u?.activeCurrency||window?.Shopify?.currency?.active;if(!(T[t].data.currencies||[]).includes(e))continue}if("CONTENT"===r||"CUSTOM_CODE"===r){const e=T[t].data.pathnames||[],r=window.location.pathname;if(!e.length)continue;const n=T[t].data.excludePathnames||[];if(n.length&&n.some((e=>ie(r,e))))continue;if(!e.some((e=>ie(r,e))))continue}V[t]=!0,e=!0}}e&&t("ABAU",JSON.stringify(V))}(),se(),o=window?.__st?.rid,o?localStorage.setItem("eabProductPageId",o):localStorage.removeItem("eabProductPageId")}catch(e){console.error("eabos",e)}var o}()),window.addEventListener("load",(function(){if(function(e,t){let r=new URL(window.location.href),n=e[`${r.pathname}::${r.searchParams.get("view")||""}`];n&&t(r.toString(),n)}(function(){const e={},t=window.location.origin,r=window?.eab_data?.allTests||{};return Object.keys(r).forEach((n=>{if("settings"===n)return;const a=r[n],{isLive:i,type:o,page:c}=a.data;i&&Object.keys(a).forEach((r=>{if("data"===r)return;let i=[];if(a[r].splitUrlTestLinks?.length>0?i=a[r].splitUrlTestLinks:a[r].link&&(i=[a[r].link]),"PAGE"===o&&0===i.length){let e;switch(c){case"index":e=`${t}/`;break;case"collection":e=`${t}/collections/all`;break;case"product":e=`${t}/products`;break;case"page":e=`${t}/pages`;break;default:e=t}a[r].templateID&&(e+="?view="+a[r].templateID),i=[e]}i.forEach((t=>{if(!t)return;var a=s(t),i=a.href||("matches"===a.matchCondition?a.matchUrl:null);if(!i)return;let o=new URL(i),c=o.pathname,l=o.searchParams.get("view")||"";e[`${c}::${l}`]={testId:n,variantId:r,pathname:c,view:l,url:i}}))}))})),e}(),((e,t)=>{var r;r=()=>function(e,t){let r={url:e,...t,country:X()};fetch("/apps/elevateab/handle404",{method:"POST",body:JSON.stringify(r)})}(e,t),fetch(e,{method:"HEAD",headers:{"Cache-Control":"no-cache, no-store, must-revalidate",Pragma:"no-cache",Expires:"0"}}).then((e=>{404===e.status&&r()}))})),"true"===r("eabUserPreview")&&U){var e=document.createElement("script");e.src="https://ds0wlyksfn0sb.cloudfront.net/preview_bar.js",e.async=!0,document.head.appendChild(e)}}))}();
+</script>
+
+    
+    <link rel='preconnect dns-prefetch' href='https://api.config-security.com/' crossorigin />
+    <link rel='preconnect dns-prefetch' href='https://conf.config-security.com/' crossorigin />
+    <link rel='preconnect dns-prefetch' href='https://whale.camera/' crossorigin />
+    <script>
+    /* >> TriplePixel :: start*/
+    window.TriplePixelData={TripleName:"byeflakes.myshopify.com",ver:"2.11",plat:"SHOPIFY",isHeadless:false},function(W,H,A,L,E,_,B,N){function O(U,T,P,H,R){void 0===R&&(R=!1),H=new XMLHttpRequest,P?(H.open("POST",U,!0),H.setRequestHeader("Content-Type","application/json")):H.open("GET",U,!0),H.send(JSON.stringify(P||{})),H.onreadystatechange=function(){4===H.readyState&&200===H.status?(R=H.responseText,U.includes(".txt")?eval(R):P||(N[B]=R)):(299<H.status||H.status<200)&&T&&!R&&(R=!0,O(U,T-1,P))}}if(N=window,!N[H+"sn"]){N[H+"sn"]=1,L=function(){return Date.now().toString(36)+"_"+Math.random().toString(36)};try{A.setItem(H,1+(0|A.getItem(H)||0)),(E=JSON.parse(A.getItem(H+"U")||"[]")).push({u:location.href,r:document.referrer,t:Date.now(),id:L()}),A.setItem(H+"U",JSON.stringify(E))}catch(e){}var i,m,p;A.getItem('"!nC`')||(_=A,A=N,A[H]||(E=A[H]=function(t,e,a){return void 0===a&&(a=[]),"State"==t?E.s:(W=L(),(E._q=E._q||[]).push([W,t,e].concat(a)),W)},E.s="Installed",E._q=[],E.ch=W,B="configSecurityConfModel",N[B]=1,O("https://conf.config-security.com/model",5),i=L(),m=A[atob("c2NyZWVu")],_.setItem("di_pmt_wt",i),p={id:i,action:"profile",avatar:_.getItem("auth-security_rand_salt_"),time:m[atob("d2lkdGg=")]+":"+m[atob("aGVpZ2h0")],host:A.TriplePixelData.TripleName,plat:A.TriplePixelData.plat,url:window.location.href,ref:document.referrer,ver:A.TriplePixelData.ver},O("https://api.config-security.com/event",5,p),O("https://whale.camera/live/dot.txt",5)))}}("","TriplePixel",localStorage);
+    /* << TriplePixel :: end*/
+    </script>
+    
+    <script>
+    /* >> TriplePixel :: start*/
+    window.TriplePixelData={TripleName:"byeflakes.myshopify.com",ver:"1.9.0"},function(W,H,A,L,E,_,B,N){function O(U,T,P,H,R){void 0===R&&(R=!1),H=new XMLHttpRequest,P?(H.open("POST",U,!0),H.setRequestHeader("Content-Type","application/json")):H.open("GET",U,!0),H.send(JSON.stringify(P||{})),H.onreadystatechange=function(){4===H.readyState&&200===H.status?(R=H.responseText,U.includes(".txt")?eval(R):P||(N[B]=R)):(299<H.status||H.status<200)&&T&&!R&&(R=!0,O(U,T-1))}}if(N=window,!N[H+"sn"]){N[H+"sn"]=1;try{A.setItem(H,1+(0|A.getItem(H)||0)),(E=JSON.parse(A.getItem(H+"U")||"[]")).push(location.href),A.setItem(H+"U",JSON.stringify(E))}catch(e){}var i,m,p;A.getItem('"!nC`')||(_=A,A=N,A[H]||(L=function(){return Date.now().toString(36)+"_"+Math.random().toString(36)},E=A[H]=function(t,e){return"State"==t?E.s:(W=L(),(E._q=E._q||[]).push([W,t,e]),W)},E.s="Installed",E._q=[],E.ch=W,B="configSecurityConfModel",N[B]=1,O("//conf.config-security.com/model",5),i=L(),m=A[atob("c2NyZWVu")],_.setItem("di_pmt_wt",i),p={id:i,action:"profile",avatar:_.getItem("auth-security_rand_salt_"),time:m[atob("d2lkdGg=")]+":"+m[atob("aGVpZ2h0")],host:A.TriplePixelData.TripleName,url:window.location.href,ref:document.referrer,ver:window.TriplePixelData.ver},O("//api.config-security.com/",5,p),O("//triplewhale-pixel.web.app/dot1.9.txt",5)))}}("","TriplePixel",localStorage);
+    /* << TriplePixel :: end*/
+    </script>
+    
+    
+    
+    
+    
+      
+      
+    
+  
+    
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content=""><link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+    <link rel="preconnect" href="https://static.klaviyo.com" />
+    <link rel="preconnect" href="https://cdn.rebuyengine.com" />
+    <link rel="preconnect" href="connect.facebook.net" />
+    <link rel="preconnect" href="static.rechargecdn.com" />
+    
+
+    <link rel="dns-prefetch" href="https://cdn.shopify.com" />
+    <link rel="dns-prefetch" href="https://static.klaviyo.com" />
+    <link rel="dns-prefetch" href="https://cdn.rebuyengine.com" />
+    <link rel="dns-prefetch" href="connect.facebook.net" />
+    <link rel="dns-prefetch" href="static.rechargecdn.com" />
+    
+
+    
+      <link rel="icon" type="image/png" href="//www.byeflakes.com/cdn/shop/files/flakes-favicon_522f9349-738a-4981-96de-8b02da544687_32x32.png?v=1673454482">
+    
+
+
+    
+
+
+
+
+
+
+
+
+    <script src="//www.byeflakes.com/cdn/shop/t/17/assets/vendors.js?v=31429181805198137211769017149" defer="defer"></script>
+    
+    <script src="//www.byeflakes.com/cdn/shop/t/17/assets/global.js?v=127917510945083193251769017149" defer="defer"></script>
+
+    <script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta name="google-site-verification" content="2J8B8i2jBhDQI-otHaEY6YZZrGMxGqA-P2ZbF3_wEzk">
+<meta name="facebook-domain-verification" content="37czshwntbhnesns4zb2hqcwi1gntd">
+<meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/66591064385/digital_wallets/dialog">
+<meta name="shopify-checkout-api-token" content="f4a3d3020671bb798a01e6f9bd319044">
+<meta id="in-context-paypal-metadata" data-shop-id="66591064385" data-venmo-supported="false" data-environment="production" data-locale="en_US" data-paypal-v4="true" data-currency="USD">
+<script async="async" src="/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=6085771585"></script>
+<link rel="preconnect" href="https://shop.app" crossorigin="anonymous">
+<script async="async" src="https://shop.app/checkouts/internal/preloads.js?locale=en-US&default_configuration_id=6085771585&shop_id=66591064385" crossorigin="anonymous"></script>
+<script id="apple-pay-shop-capabilities" type="application/json">{"shopId":66591064385,"countryCode":"US","currencyCode":"USD","merchantCapabilities":["supports3DS"],"merchantId":"gid:\/\/shopify\/Shop\/66591064385","merchantName":"Flakes","requiredBillingContactFields":["postalAddress","email","phone"],"requiredShippingContactFields":["postalAddress","email","phone"],"shippingType":"shipping","supportedNetworks":["visa","masterCard","amex","discover","elo","jcb"],"total":{"type":"pending","label":"Flakes","amount":"1.00"},"shopifyPaymentsEnabled":true,"supportsSubscriptions":true}</script>
+<script id="shopify-features" type="application/json">{"accessToken":"f4a3d3020671bb798a01e6f9bd319044","betas":["rich-media-storefront-analytics"],"domain":"www.byeflakes.com","predictiveSearch":true,"shopId":66591064385,"locale":"en"}</script>
+<script>var Shopify = Shopify || {};
+Shopify.shop = "byeflakes.myshopify.com";
+Shopify.locale = "en";
+Shopify.currency = {"active":"USD","rate":"1.0"};
+Shopify.country = "US";
+Shopify.theme = {"name":"flakes\/site-edits","id":183732109633,"schema_name":"Custom Theme","schema_version":"1.0.0","theme_store_id":null,"role":"main"};
+Shopify.theme.handle = "null";
+Shopify.theme.style = {"id":null,"handle":null};
+Shopify.cdnHost = "www.byeflakes.com/cdn";
+Shopify.routes = Shopify.routes || {};
+Shopify.routes.root = "/";
+Shopify.shopJsCdnBaseUrl = "https://cdn.shopify.com/shopifycloud/shop-js";
+Shopify.SignInWithShop = Shopify.SignInWithShop || {};
+Shopify.SignInWithShop.User = Shopify.SignInWithShop.User || {};
+Shopify.SignInWithShop.User.recognized = false;</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script>!function(o){function n(){var o=[];function n(){o.push(Array.prototype.slice.apply(arguments))}return n.q=o,n}var t=o.Shopify=o.Shopify||{};t.loadFeatures=n(),t.autoloadFeatures=n()}(window);</script>
+<script>
+  window.ShopifyPay = window.ShopifyPay || {};
+  window.ShopifyPay.apiHost = "shop.app\/pay";
+  window.ShopifyPay.redirectState = null;
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.SignInWithShop = window.Shopify.SignInWithShop || {};
+  window.Shopify.SignInWithShop.assetMetrics = { sampleRate: 0.25 };
+  window.Shopify.SignInWithShop.eligible = true;
+</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"page"}</script>
+<script defer="defer" async type="module" src="//www.byeflakes.com/cdn/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js"></script>
+<script type="module">
+  await import("//www.byeflakes.com/cdn/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js");
+
+  window.Shopify.SignInWithShop?.initShopCartSync?.({"fedCMEnabled":true,"windoidEnabled":true,"experiments":{"f_574743f4a4e7d67652abf981a0b686df":true}});
+
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
+  window.Shopify.featureAssets['shop-js'] = {"shop-toast-manager":["modules/v2/loader.shop-toast-manager.en.esm.js"],"shop-cash-offers":["modules/v2/loader.shop-cash-offers.en.esm.js"],"listener":["modules/v2/loader.listener.en.esm.js"],"shop-button":["modules/v2/loader.shop-button.en.esm.js"],"init-windoid":["modules/v2/loader.init-windoid.en.esm.js"],"init-shop-user-recognition":["modules/v2/loader.init-shop-user-recognition.en.esm.js"],"init-fed-cm":["modules/v2/loader.init-fed-cm.en.esm.js"],"checkout-modal":["modules/v2/loader.checkout-modal.en.esm.js"],"shop-login-button":["modules/v2/loader.shop-login-button.en.esm.js"],"avatar":["modules/v2/loader.avatar.en.esm.js"],"init-shop-cart-sync":["modules/v2/loader.init-shop-cart-sync.en.esm.js"],"init-shop-email-lookup-coordinator":["modules/v2/loader.init-shop-email-lookup-coordinator.en.esm.js"],"init-shop-for-new-customer-accounts":["modules/v2/loader.init-shop-for-new-customer-accounts.en.esm.js"],"shop-login":["modules/v2/loader.shop-login.en.esm.js"],"shop-user-recognition":["modules/v2/loader.shop-user-recognition.en.esm.js"],"init-customer-accounts-sign-up":["modules/v2/loader.init-customer-accounts-sign-up.en.esm.js"],"init-customer-accounts":["modules/v2/loader.init-customer-accounts.en.esm.js"],"pay-button":["modules/v2/loader.pay-button.en.esm.js"],"shop-follow-button":["modules/v2/loader.shop-follow-button.en.esm.js"],"shop-cart-sync":["modules/v2/loader.shop-cart-sync.en.esm.js"],"lead-capture":["modules/v2/loader.lead-capture.en.esm.js"],"payment-terms":["modules/v2/loader.payment-terms.en.esm.js"]};
+</script>
+<script>(function() {
+  var isLoaded = false;
+  function asyncLoad() {
+    if (isLoaded) return;
+    isLoaded = true;
+    var urls = ["https:\/\/static.rechargecdn.com\/assets\/js\/widget.min.js?shop=byeflakes.myshopify.com","https:\/\/app.electricsms.com\/cart-widget\/widget.min.js?shop=byeflakes.myshopify.com","https:\/\/scripts.juniphq.com\/v1\/junip_shopify.js?shop=byeflakes.myshopify.com","https:\/\/enkomion.com\/instantHotjarInstall.js?shop=byeflakes.myshopify.com","https:\/\/d9fvwtvqz2fm1.cloudfront.net\/shop\/js\/discount-on-cart-pro.min.js?shop=byeflakes.myshopify.com","https:\/\/static.shareasale.com\/json\/shopify\/deduplication.js?shop=byeflakes.myshopify.com","https:\/\/static.shareasale.com\/json\/shopify\/shareasale-tracking.js?sasmid=140203\u0026ssmtid=19038\u0026shop=byeflakes.myshopify.com","https:\/\/services.nofraud.com\/js\/device.js?shop=byeflakes.myshopify.com","https:\/\/ds0wlyksfn0sb.cloudfront.net\/elevateab.app.txt?shop=byeflakes.myshopify.com","https:\/\/cdn.shopify.com\/s\/files\/1\/0665\/9106\/4385\/t\/17\/assets\/yoast-active-script.js?v=1769017149\u0026shop=byeflakes.myshopify.com","\/\/cdn.shopify.com\/proxy\/73759f5be30577112f4029244242b2c3133065f97f9fd895121d4e9e60ce36cb\/cdn-scripts.signifyd.com\/shopify\/script-tag.js?shop=byeflakes.myshopify.com\u0026sp-cache-control=cHVibGljLCBtYXgtYWdlPTkwMA","https:\/\/onetext.com\/sdk\/onetext.min.js?onetext-account-token=onetext_account_production_7b28a67e-6a20-4ebc-9c43-bfa76ef74508\u0026timestamp=1785826854318\u0026shop=byeflakes.myshopify.com"];
+    for (var i = 0; i < urls.length; i++) {
+      var s = document.createElement('script');
+      s.type = 'text/javascript';
+      s.async = true;
+      s.src = urls[i];
+      var x = document.getElementsByTagName('script')[0];
+      x.parentNode.insertBefore(s, x);
+    }
+  };
+  if(window.attachEvent) {
+    window.attachEvent('onload', asyncLoad);
+  } else {
+    window.addEventListener('load', asyncLoad, false);
+  }
+})();</script>
+<script id="__st">var __st={"a":66591064385,"offset":-14400,"reqid":"a19325af-f25e-4c58-b62a-11c234d49449-1785907914","pageurl":"www.byeflakes.com\/pages\/about","s":"pages-112378806593","u":"c9a87d432cfd","p":"page","rtyp":"page","rid":112378806593};</script>
+<script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+<script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(','),a=t=>()=>t?[...document.querySelectorAll(t)].map((t=>t.form)):[];function s(){const t=[...o],e=r(t);return a(e)}const i='password',u='form_key',d=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',i],f=()=>{try{return window.sessionStorage}catch{return}},m='__shopify_v',_=t=>t.elements[u];function p(t,e,n=!1){try{const o=window.sessionStorage,c=JSON.parse(o.getItem(e)),{data:r}=function(t){const{data:e,action:n}=t;return t[m]||n?{data:e,action:n}:{data:t,action:n}}(c);for(const[e,n]of Object.entries(r))t.elements[e]&&(t.elements[e].value=n);n&&o.removeItem(e)}catch(o){console.error('form repopulation failed',{error:o})}}const l='form_type',E='cptcha';function T(t){t.dataset[E]=!0}const w=window,h=w.document,L='Shopify',v='ce_forms',y='captcha';let A=!1;((t,e)=>{const n=(g='f06e6c50-85a8-45c8-87d0-21a2b65856fe',I='https://cdn.shopify.com/shopifycloud/storefront-forms-hcaptcha/ce_storefront_forms_captcha_hcaptcha.v1.5.2.iife.js',D={infoText:'Protected by hCaptcha',privacyText:'Privacy',termsText:'Terms'},(t,e,n)=>{const o=w[L][v],c=o.bindForm;if(c)return c(t,g,e,D).then(n);var r;o.q.push([[t,g,e,D],n]),r=I,A||(h.body.append(Object.assign(h.createElement('script'),{id:'captcha-provider',async:!0,src:r})),A=!0)});var g,I,D;w[L]=w[L]||{},w[L][v]=w[L][v]||{},w[L][v].q=[],w[L][y]=w[L][y]||{},w[L][y].protect=function(t,e){n(t,void 0,e),T(t)},Object.freeze(w[L][y]),function(t,e,n,w,h,L){const[v,y,A,g]=function(t,e,n){const i=e?o:[],u=t?c:[],d=[...i,...u],f=r(d),m=r(i),_=r(d.filter((([t,e])=>n.includes(e))));return[a(f),a(m),a(_),s()]}(w,h,L),I=t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form},D=t=>v().includes(t);t.addEventListener('submit',(t=>{const e=I(t);if(!e)return;const n=D(e)&&!e.dataset.hcaptchaBound&&!e.dataset.recaptchaBound,o=_(e),c=g().includes(e)&&(!o||!o.value);(n||c)&&t.preventDefault(),c&&!n&&(function(t){try{if(!f())return;!function(t){const e=f();if(!e)return;const n=_(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){_(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:u})),t.elements[u].value=e}(t,e),function(t,e){const n=f();if(!n)return;const o=[...t.querySelectorAll(`input[type='${i}']`)].map((({name:t})=>t)),c=[...d,...o],r={};for(const[a,s]of new FormData(t).entries())c.includes(a)||(r[a]=s);n.setItem(e,JSON.stringify({[m]:1,action:t.action,data:r}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(e),e.submit())}));const S=(t,e)=>{t&&!t.dataset[E]&&(n(t,e.some((e=>e===t))),T(t))};for(const o of['focusin','change'])t.addEventListener(o,(t=>{const e=I(t);D(e)&&S(e,y())}));const B=e.get('form_key'),M=e.get(l),P=B&&M;t.addEventListener('DOMContentLoaded',(()=>{const t=y();if(P)for(const e of t)e.elements[l].value===M&&p(e,B);[...new Set([...A(),...v().filter((t=>'true'===t.dataset.shopifyCaptcha))])].forEach((e=>S(e,t)))}))}(h,new URLSearchParams(w.location.search),n,t,e,['guest_login'])})(!0,!0)}();</script>
+<script integrity="sha256-JjoPp5ZfB1sSAs5SQaol1x1GgvveM+BgmRzyDexInEQ=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//www.byeflakes.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-1bd60354.js" crossorigin="anonymous"></script>
+<script>(function () {var userAgent = navigator.userAgent;var platform = navigator.platform;var maxTouchPoints = navigator.maxTouchPoints || 0;var isIOS = /iPad|iPhone|iPod/.test(platform) || (platform === 'MacIntel' && maxTouchPoints > 1);var isMacSafari = platform.indexOf('Mac') === 0 && /Safari/.test(userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(userAgent);var isAppleSafari = isIOS || isMacSafari;if (isAppleSafari) {fetch('/sf_private_access_tokens' + location.search).catch(function () {});}function browserMajorVersion(pattern) {var match = userAgent.match(pattern);return match ? parseInt(match[1], 10) : null;}function shouldLoadAutosizesPolyfill() {if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {return false;}var chromeVersion = browserMajorVersion(/Chrome\/(\d+)/);if (chromeVersion !== null) {return chromeVersion < 126;}var firefoxVersion = browserMajorVersion(/Firefox\/(\d+)/);if (firefoxVersion !== null) {return firefoxVersion < 150;}var safariVersion = isAppleSafari ? browserMajorVersion(/Version\/(\d+).*Safari\//) : null;if (safariVersion !== null) {return safariVersion < 27;}return true;}if (shouldLoadAutosizesPolyfill()) {var autosizesScript = document.createElement('script');autosizesScript.async = true;autosizesScript.crossOrigin = 'anonymous';autosizesScript.src = "//www.byeflakes.com/cdn/shopifycloud/storefront/assets/storefront/autosizes-84416378.js";(document.head || document.documentElement).appendChild(autosizesScript);}window.ShopifyAnalytics = window.ShopifyAnalytics || {};window.ShopifyAnalytics.performance = window.ShopifyAnalytics.performance || {};(function () {var LONG_FRAME_THRESHOLD = 50;var longAnimationFrames = [];var activeRafId = null;function collectLongFrames() {var previousTime = null;function rafMonitor(now) {if (activeRafId === null) {return;}var delta = now - previousTime;if (delta > LONG_FRAME_THRESHOLD) {longAnimationFrames.push({startTime: previousTime,endTime: now,});}previousTime = now;activeRafId = requestAnimationFrame(rafMonitor);}previousTime = performance.now();activeRafId = requestAnimationFrame(rafMonitor);}if (!window.PerformanceObserver?.supportedEntryTypes?.includes('long-animation-frame')) {collectLongFrames();var timeoutId = setTimeout(function () {cancelAnimationFrame(activeRafId);}, 10000);window.ShopifyAnalytics.performance.getLongAnimationFrames = function (stopCollection) {if (stopCollection === undefined) {stopCollection = false;}if (stopCollection) {clearTimeout(timeoutId);cancelAnimationFrame(activeRafId);}return longAnimationFrames;};}})();})();</script><script crossorigin="anonymous" defer="defer" src="//www.byeflakes.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-bf1cdb70.js?v=20250812"></script>
+<script id="shopify-origin-trials" async="async" integrity="sha256-mqQjA+yhr1DtPsW5MhDIq3zDu+LghfjNT49r/ttG3eY=" src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-5059b83f.js" crossorigin="anonymous" onload="window.__shopifyOriginTrialsDone = true" onerror="window.__shopifyOriginTrialsDone = true"></script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.MCP = window.Shopify.MCP || {};
+  window.Shopify.MCP.enabled = true;
+  window.Shopify.MCP.shop = "byeflakes.myshopify.com";
+  window.Shopify.MCP.mcpEndpoint = "https:\/\/www.byeflakes.com\/api\/mcp";
+  window.Shopify.MCP.tools = [{"name":"search_shop_policies_and_faqs","description":"Used to get facts about the stores policies, products, or services.\nSome examples of questions you can ask are:\n  - What is your return policy?\n  - What is your shipping policy?\n  - What is your phone number?\n  - What are your hours of operation?\"\n","inputSchema":{"$schema":"https:\/\/json-schema.org\/draft\/2020-12\/schema","type":"object","properties":{"query":{"type":"string","description":"A natural language query."},"context":{"type":"string","description":"Additional information about the request such as user demographics, mood, location, or other relevant details that could help in tailoring the response appropriately."}},"required":["query"]}}];
+</script>
+<script>(()=>{var d="shopify:webmcp_adapter_loaded",n=Symbol.for("shopify.webmcp_adapter_loading");function s(c,a,{win:r=window,doc:o=document}={}){function p(){try{return r.localStorage.getItem(d)==="true"}catch{return!1}}function l(){try{r.localStorage.setItem(d,"true")}catch{}}function u(){return typeof(o.modelContext||r.navigator?.modelContext)?.registerTool=="function"}function f(){if(r[n]||!u())return;let t=o.head||o.getElementsByTagName("head")[0];if(!t)return;let e=o.createElement("script");e.type="module",e.crossOrigin="anonymous",a&&(e.integrity=a),e.src=c,e.addEventListener("load",l,{once:!0}),e.addEventListener("error",()=>{r[n]=!1},{once:!0}),t.appendChild(e),r[n]=!0}function _(t){let e=o.getElementById("shopify-origin-trials");if(!e||r.__shopifyOriginTrialsDone){t();return}e.addEventListener("load",t,{once:!0}),e.addEventListener("error",t,{once:!0})}function i(){_(()=>r.setTimeout(f,0))}function m(){o.addEventListener("DOMContentLoaded",i,{once:!0})}p()?i():m()}s("https:\/\/cdn.shopify.com\/storefront\/webmcp\/webmcp-0.1.0.js","");})();
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.dynamic.init">var Shopify=Shopify||{};Shopify.PaymentButton=Shopify.PaymentButton||{isStorefrontPortableWallets:!0,init:function(){window.Shopify.PaymentButton.init=function(){};var t=document.createElement("script");t.src="https://www.byeflakes.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js",t.type="module",document.head.appendChild(t)}};
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.buyer_consent">
+  function portableWalletsHideBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.add("hidden"),t.setAttribute("aria-hidden","true"),n.removeEventListener("click",e))}function portableWalletsShowBuyerConsent(e){var t=document.getElementById("shopify-buyer-consent"),n=document.getElementById("shopify-subscription-policy-button");t&&n&&(t.classList.remove("hidden"),t.removeAttribute("aria-hidden"),n.addEventListener("click",e))}window.Shopify?.PaymentButton&&(window.Shopify.PaymentButton.hideBuyerConsent=portableWalletsHideBuyerConsent,window.Shopify.PaymentButton.showBuyerConsent=portableWalletsShowBuyerConsent);
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
+</script>
+<link id="shopify-accelerated-checkout-styles" rel="stylesheet" media="screen" href="https://www.byeflakes.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css" crossorigin="anonymous">
+<style id="shopify-accelerated-checkout-cart">
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      </style>
+<script id="sections-script" data-sections="text,product-grid,header" defer="defer" src="//www.byeflakes.com/cdn/shop/t/17/compiled_assets/scripts.js?v=5874404724420076821772001861"></script>
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+
+    <style data-shopify>
+  /* GT Alpina - Light */
+  @font-face {
+    font-family: gt-alpina;
+    src:  url('https://cdn.shopify.com/s/files/1/0665/9106/4385/files/GT-Alpina-Standard-Light.woff2') format('woff2'),
+          url('https://cdn.shopify.com/s/files/1/0665/9106/4385/files/GT-Alpina-Standard-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  /* GT Alpina Typewriter - Regular */
+  @font-face {
+    font-family: gt-alpina-tw;
+    src:  url('https://cdn.shopify.com/s/files/1/0665/9106/4385/files/GT-Alpina-Typewriter-Regular.woff2') format('woff2'),
+          url('https://cdn.shopify.com/s/files/1/0665/9106/4385/files/GT-Alpina-Typewriter-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  /* Banana Grotesk - Regular */
+  @font-face {
+    font-family: banana-grotesk;
+    src:  url('//www.byeflakes.com/cdn/shop/t/17/assets/BananaGrotesk-Regular.woff2?v=75152690404111902121769017149') format('woff2'),
+          url('//www.byeflakes.com/cdn/shop/t/17/assets/BananaGrotesk-Regular.woff?v=96637674465361294741769017148') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  /* Banana Grotesk - Regular Italic */
+  @font-face {
+    font-family: banana-grotesk;
+    src:  url('//www.byeflakes.com/cdn/shop/t/17/assets/BananaGrotesk-RegularItalic.woff2?v=71999477257964466461769017149') format('woff2'),
+          url('//www.byeflakes.com/cdn/shop/t/17/assets/BananaGrotesk-RegularItalic.woff?v=119965162703517182021769017149') format('woff');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  :root {
+    --navy: #0C2340;
+    --navy-2: #172B48;
+    --denim: #003A70;
+    --royal: #0B2F48;
+    --turquoise: #00B0B9;
+    --orange: #EE5E3E;
+    --beige: #F2F1EC;
+
+    --green-1: #71E9F1;
+    --green-2: #204B63;
+    --green-3: #3FB9CB;
+
+    --gray-1: #C6C6C6;
+    --gray-2: #e8e7e3;
+
+    --header-height: 97px;
+    --mobile-header-height: 76px;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: inherit;
+  }
+
+  html {
+    box-sizing: border-box;
+    height: 100%;
+  }
+
+  body {
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-columns: 100%;
+    min-height: 100%;
+    margin: 0;
+    font-family: sans-serif;
+    color: #f2f1ec;
+    background: #0c2340;
+  }
+
+  a {
+    text-decoration: none;
+    color: #f2f1ec;
+  }
+
+  button {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer; 
+    color: #f2f1ec;
+  }
+</style>
+
+    <link rel="preload" href="//www.byeflakes.com/cdn/shop/t/17/assets/swiper-bundle.min.css?v=118673437915638767251769017148" as="style">
+    <link href="//www.byeflakes.com/cdn/shop/t/17/assets/swiper-bundle.min.css?v=118673437915638767251769017148" rel="stylesheet" type="text/css" media="all" />
+
+    <link rel="preload" href="//www.byeflakes.com/cdn/shop/t/17/assets/base.css?v=175619367540159373761771800881" as="style">
+    <link href="//www.byeflakes.com/cdn/shop/t/17/assets/base.css?v=175619367540159373761771800881" rel="stylesheet" type="text/css" media="all" />
+
+    <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "fzcr6dtjp4");
+    </script>
+    
+    
+
+
+
+
+
+<script>
+  function KDStrikeoutSubtotal(subtotalSelector){
+    var subTotalHtml = `$0.00`.replace('"', '\"');
+    var newTotalHtml = `$-0.10`.replace('"', '\"');
+    document.querySelector(subtotalSelector).innerHTML = "<del class='af_del_overwrite'>"+ subTotalHtml + "</del> " + newTotalHtml;
+  }
+</script>
+  
+    
+    
+  
+  
+
+    <!-- Dash.Fi Alpha -->
+    <script async src="https://pixel.dashfi.dev/static/js/pixel.dash.fi.js"></script>
+    <script>window.dashFiTracker = window.dashFiTracker ||
+    {};window.dashFiTracker['siteIdentifier'] = '1efde10e-131b-67a1-873d-e6ded08e8779';
+    </script>
+    <!-- End Dash.Fi Alpha -->
+
+  <!-- BEGIN app block: shopify://apps/intelligems-a-b-testing/blocks/intelligems-script/fa83b64c-0c77-4c0c-b4b2-b94b42f5ef19 --><script>
+  window._template = {
+    directory: "",
+    name: "page",
+    suffix: "about"
+  };
+  window.__productIdFromTemplate = null;
+  window.__plpCollectionIdFromTemplate = null;
+  window.igProductData = (function() {
+    const data = {};return data;
+  })();
+</script>
+
+<script type="module" blocking="render" fetchpriority="high" src="https://cdn.intelligems.io/esm/0f2ff09af262/bundle.js" data-em-disable async></script>
+
+
+<!-- END app block --><!-- BEGIN app block: shopify://apps/yoast-seo/blocks/metatags/7c777011-bc88-4743-a24e-64336e1e5b46 -->
+<!-- This site is optimized with Yoast SEO for Shopify -->
+<title>About - Flakes</title>
+<link rel="canonical" href="https://www.byeflakes.com/pages/about" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta property="og:site_name" content="Flakes" />
+<meta property="og:url" content="https://www.byeflakes.com/pages/about" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="About - Flakes" />
+<meta property="og:image" content="https://www.byeflakes.com/cdn/shop/files/Screen_Shot_2023-03-02_at_5.50.04_PM.png?v=1680805478" />
+<meta property="og:image:height" content="1258" />
+<meta property="og:image:width" content="1750" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json" id="yoast-schema-graph">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.byeflakes.com/#/schema/organization/1",
+      "url": "https://www.byeflakes.com",
+      "name": "Flakes",
+      "alternateName": "Flakes",
+      "logo": {
+        "@id": "https://www.byeflakes.com/#/schema/ImageObject/33273369526593"
+      },
+      "image": [
+        {
+          "@id": "https://www.byeflakes.com/#/schema/ImageObject/33273369526593"
+        }
+      ],
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "merchantReturnLink": "https://www.byeflakes.com/policies/refund-policy"
+      },
+      "sameAs": ["https:\/\/www.instagram.com\/byeflakes\/","https:\/\/www.facebook.com\/byeflakes"]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.byeflakes.com/#/schema/ImageObject/33273369526593",
+      "width": 462,
+      "height": 204,
+      "url": "https:\/\/www.byeflakes.com\/cdn\/shop\/files\/Flakes_Brand-Identity_Logo_0a7f4cab-a68d-412e-b308-2c0501bf21fb.png?v=1680805338",
+      "contentUrl": "https:\/\/www.byeflakes.com\/cdn\/shop\/files\/Flakes_Brand-Identity_Logo_0a7f4cab-a68d-412e-b308-2c0501bf21fb.png?v=1680805338"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.byeflakes.com/#/schema/website/1",
+      "url": "https://www.byeflakes.com",
+      "name": "Flakes | The Best-Smelling Anti-Dandruff Shampoo and Conditioner for Men.",
+      "alternateName": "Flakes Anti-Dandruff Shampoo \u0026 Conditioner",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.byeflakes.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      },
+      "publisher": {
+        "@id": "https://www.byeflakes.com/#/schema/organization/1"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": ["WebPage"],
+      "@id": "https:\/\/www.byeflakes.com\/pages\/about",
+      "name": "About - Flakes",
+      "datePublished": "2023-02-23T16:44:16-05:00",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https:\/\/www.byeflakes.com\/pages\/about"
+      },
+      "breadcrumb": {
+        "@id": "https:\/\/www.byeflakes.com\/pages\/about\/#\/schema\/breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://www.byeflakes.com/#/schema/ImageObject/33273410847041"
+      },
+      "image": [{
+        "@id": "https://www.byeflakes.com/#/schema/ImageObject/33273410847041"
+      }],
+      "isPartOf": {
+        "@id": "https://www.byeflakes.com/#/schema/website/1"
+      },
+      "url": "https:\/\/www.byeflakes.com\/pages\/about"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.byeflakes.com/#/schema/ImageObject/33273410847041",
+      "width": 1750,
+      "height": 1258,
+      "url": "https:\/\/www.byeflakes.com\/cdn\/shop\/files\/Screen_Shot_2023-03-02_at_5.50.04_PM.png?v=1680805478",
+      "contentUrl": "https:\/\/www.byeflakes.com\/cdn\/shop\/files\/Screen_Shot_2023-03-02_at_5.50.04_PM.png?v=1680805478"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https:\/\/www.byeflakes.com\/pages\/about\/#\/schema\/breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "name": "Flakes",
+          "item": "https:\/\/www.byeflakes.com",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "name": "About",
+          "position": 2
+        }
+      ]
+    }
+
+  ]}
+</script>
+<!--/ Yoast SEO -->
+<!-- END app block --><!-- BEGIN app block: shopify://apps/gempages-builder/blocks/embed-gp-script-head/20b379d4-1b20-474c-a6ca-665c331919f3 -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- END app block --><!-- BEGIN app block: shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507 -->
+
+
+
+
+
+
+
+
+
+
+
+
+  <script async src="https://static.klaviyo.com/onsite/js/VPTjd9/klaviyo.js?company_id=VPTjd9"></script>
+  <script>!function(){if(!window.klaviyo){window._klOnsite=window._klOnsite||[];try{window.klaviyo=new Proxy({},{get:function(n,i){return"push"===i?function(){var n;(n=window._klOnsite).push.apply(n,arguments)}:function(){for(var n=arguments.length,o=new Array(n),w=0;w<n;w++)o[w]=arguments[w];var t="function"==typeof o[o.length-1]?o.pop():void 0,e=new Promise((function(n){window._klOnsite.push([i].concat(o,[function(i){t&&t(i),n(i)}]))}));return e}}})}catch(n){window.klaviyo=window.klaviyo||[],window.klaviyo.push=function(){var n;(n=window._klOnsite).push.apply(n,arguments)}}}}();</script>
+
+  
+
+
+
+
+  <script>
+    window.klaviyoReviewsProductDesignMode = false
+  </script>
+
+
+
+
+
+
+
+
+
+<!-- END app block --><!-- BEGIN app block: shopify://apps/abconvert/blocks/app-embed-custom-label/5c6be9a4-14ad-4ad6-a0b5-a41137ce4ddf -->
+<!-- END app block --><script src="https://cdn.shopify.com/extensions/019fcfe3-2359-7818-82dc-1091b4431430/v2.14.84/assets/visitor-label-script.js" type="text/javascript" defer="defer"></script>
+<link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
+<script>(function(){if ("sendBeacon" in navigator && "performance" in window) {try {var session_token_from_headers = performance.getEntriesByType('navigation')[0].serverTiming.find(x => x.name == '_s').description;} catch {var session_token_from_headers = undefined;}var session_cookie_matches = document.cookie.match(/_shopify_s=([^;]*)/);var session_token_from_cookie = session_cookie_matches && session_cookie_matches.length === 2 ? session_cookie_matches[1] : "";var session_token = session_token_from_headers || session_token_from_cookie || "";function handle_abandonment_event(e) {var entries = performance.getEntries().filter(function(entry) {return /monorail-edge.shopifysvc.com/.test(entry.name);});if (!window.abandonment_tracked && entries.length === 0) {window.abandonment_tracked = true;var currentMs = Date.now();var navigation_start = performance.timing.navigationStart;var payload = {shop_id: 66591064385,url: window.location.href,navigation_start,duration: currentMs - navigation_start,session_token,page_type: "page"};window.navigator.sendBeacon("https://monorail-edge.shopifysvc.com/v1/produce", JSON.stringify({schema_id: "online_store_buyer_site_abandonment/1.1",payload: payload,metadata: {event_created_at_ms: currentMs,event_sent_at_ms: currentMs}}));}}window.addEventListener('pagehide', handle_abandonment_event);}}());</script>
+<script>
+  window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
+</script>
+<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,r=/bytedance/i;function o(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var r=0,o=e.split(";");r<o.length;r++){var d=o[r],t=d.indexOf("=");if(-1!==t){var n=d.slice(0,t).trim();if(n){var i=void 0;try{i=decodeURIComponent(n)}catch(e){i=n}if("_shopify_s"===i){var a=d.slice(t+1).trim();try{return decodeURIComponent(a)}catch(e){return a}}}}}return}catch(e){return}}function d(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}return function(t,n,i,a){var s,c,u,l,f=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{},p=(c=(s={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,u=s.legacy,(l=navigator.userAgent).match(e)?"bot":l.match(c)?"modern":l.match(u)?"legacy":l.match(r)?"bot":"unknown"),h=function(e){var r=e.version,t=e.browserTarget,n=e.surface,i=e.shopId,a=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var c,u=e.status,l=e.errorMsg;if(!a)return d("[Web Pixels Manager] No Monorail endpoint provided, skipping logging."),!1;try{var f=(new Date).getTime();c=JSON.stringify({metadata:{event_sent_at_ms:f},events:[{schema_id:"web_pixels_manager_load/3.2",payload:{version:r,bundle_target:t,page_url:s,status:u,surface:n,error_msg:l,shop_id:i,visit_token:o()},metadata:{event_created_at_ms:f}}]})}catch(e){return!1}var p,h=!1;try{"function"==typeof window.navigator.sendBeacon&&-1===(p=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===p.indexOf("iPad; CPU OS 12_")&&-1===p.indexOf("iPod touch; CPU iPhone OS 12_")&&(h=window.navigator.sendBeacon.bind(window.navigator)(a,c))}catch(e){h=!1}if(h)return!0;try{var m=new XMLHttpRequest;return m.open("POST",a,!0),m.setRequestHeader("Content-Type","text/plain"),m.send(c),!0}catch(e){return d("[Web Pixels Manager] Got an unhandled error while logging to Monorail."),!1}}}}({version:i,browserTarget:p,surface:t.surface,shopId:t.shopId,monorailEndpoint:t.monorailEndpoint});if(Boolean(null==(y=null==(m=window.Shopify)?void 0:m.analytics)?void 0:y.replayQueue))h.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var m,y;h.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var g=window.Shopify;g.analytics=g.analytics||{};var v=g.analytics;v.replayQueue=[],v.publish=function(e,r,o){return v.replayQueue.push([e,r,o]),!0};try{self.performance.mark("wpm:start")}catch(e){}var w,b="modern"===p?"modern":"legacy",P=(null!=a?a:{modern:"",legacy:""})[b],S=[(w={baseUrl:n,hashVersion:i,buildTarget:b}).baseUrl,"/wpm","/b",w.hashVersion,"modern"===w.buildTarget?"m":"l",".js"].join("");try{f.browserTarget=p,O(function(){try{O(_)}catch(e){h.emit({status:"failed",errorMsg:U(e)})}}),h.emit({status:"loading"})}catch(e){h.emit({status:"failed",errorMsg:U(e)})}}function C(){if(!function(){var e,r;return Boolean(null==(r=null==(e=window.Shopify)?void 0:e.analytics)?void 0:r.initialized)}()){var e=window.webPixelsManager.init(t)||void 0;if(e){var r=window.Shopify.analytics;r.replayQueue.forEach(function(r){var o=r[0],d=r[1],t=r[2];e.publishCustomEvent(o,d,t)}),r.replayQueue=[],r.publish=e.publishCustomEvent,r.visitor=e.visitor,r.initialized=!0}}}function _(){return h.emit({status:"failed",errorMsg:"".concat(S," has failed to load")})}function O(e){var r;!function(e){var r=e.src,o=e.async,d=void 0===o||o,t=e.onload,n=e.onerror,i=e.sri,a=e.scriptDataAttributes,s=void 0===a?{}:a,c=document.createElement("script"),u=document.querySelector("head"),l=document.querySelector("body");if(c.async=d,c.src=r,i&&(c.integrity=i,c.crossOrigin="anonymous"),s)for(var f in s)if(Object.prototype.hasOwnProperty.call(s,f))try{c.dataset[f]=s[f]}catch(e){}if(t&&c.addEventListener("load",t),n&&c.addEventListener("error",n),u)u.appendChild(c);else{if(!l)throw new Error("Did not find a head or body element to append the script");l.appendChild(c)}}({src:S,async:!0,onload:C,onerror:e,sri:(r=P,"string"==typeof r&&/^sha384-[A-Za-z0-9+/=]+$/.test(r)?P:""),scriptDataAttributes:f})}function U(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: 66591064385,storefrontBaseUrl: "https://www.byeflakes.com",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://www.byeflakes.com/.well-known/shopify/monorail/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["d5bdd5d0","e6e9c274"],webPixelsConfigList: [{"id":"2932900161","configuration":"{\"shop_id\":\"63009f95-17b0-4caf-ae74-be7e5a41f76b\",\"api_key\":\"4e2f5a70-605f-46b4-b66e-fcf719ae0053\",\"batch\":\"false\",\"debug\":\"false\",\"batch_size\":\"10\",\"batch_timeout\":\"1000\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"2875d363806367f55d76db760177d651","type":"APP","apiClientId":298951540737,"privacyPurposes":["ANALYTICS"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"2740617537","configuration":"{\"storeId\":\"76e4fb13-2aca-47d6-a94a-478481361077\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"a669bd97c221b9d4062a448fa387dcbc","type":"APP","apiClientId":274629623809,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_email","read_customer_personal_data"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"2612887873","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"3b358b5a2e9005cbff29471ae4437e64","type":"APP","apiClientId":30400643073,"privacyPurposes":["ANALYTICS"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"2610626881","configuration":"{\"trackingKey\":\"byeflakes-stayai-web-pixel\",\"enabled\":\"true\",\"collectorUrl\":\"https:\\\/\\\/pixel.retextion.com\",\"version\":\"1\",\"debug\":\"false\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"94457fdfcf80b0033e88e322893e2b49","type":"APP","apiClientId":5859381,"privacyPurposes":["ANALYTICS"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"2475786561","configuration":"{\"accountID\":\"abconvert\",\"shopID\":\"byeflakes.myshopify.com\",\"debug\":\"false\",\"apiEndpoint\":\"https:\\\/\\\/app.abconvert.io\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"36811a32618870540a6fb5ebb513f6b2","type":"APP","apiClientId":11583619073,"privacyPurposes":["SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"2461172033","configuration":"{\"storeId\":\"byeflakes.myshopify.com\",\"token\":\"_x_t_bU2FsdGVkX18xIz3T6ApT6SLg7RmqeppVUTq6QjYZ0F8WLRjJA92i+MUgRRUCOMattGa+c91\/iaQZlgEov1K\/Kg==\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"225dc1cef65a889f37503060110384e7","type":"APP","apiClientId":4623321,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"2264564033","configuration":"{\"accountID\":\"VPTjd9\",\"webPixelConfig\":\"eyJlbmFibGVBZGRlZFRvQ2FydEV2ZW50cyI6IHRydWV9\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"524f6c1ee37bacdca7657a665bdca589","type":"APP","apiClientId":123074,"privacyPurposes":["ANALYTICS","MARKETING"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a"]},{"id":"1860043073","configuration":"{\"projectId\":\"fzcr6dtjp4\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"c9c58d3e1dadd54a57d85125d094683b","type":"APP","apiClientId":240074326017,"privacyPurposes":[],"capabilities":["advanced_dom_events"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_personal_data"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"1581384001","configuration":"{\"masterTagID\":\"19038\",\"merchantID\":\"140203\",\"appPath\":\"https:\/\/daedalus.shareasale.com\",\"storeID\":\"NaN\",\"xTypeMode\":\"NaN\",\"xTypeValue\":\"NaN\",\"channelDedup\":\"NaN\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"f300cca684872f2df140f714437af558","type":"APP","apiClientId":4929191,"privacyPurposes":["ANALYTICS","MARKETING"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_personal_data"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"1514733889","configuration":"{\"shopUrl\":\"byeflakes.myshopify.com\",\"apiUrl\":\"https:\\\/\\\/services.nofraud.com\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0cf396a0daab06a8120b15747f89a0e3","type":"APP","apiClientId":1380557,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"1491239233","configuration":"{\"shopId\":\"byeflakes.myshopify.com\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"b86194809e9bbe0b74334b13c8bf4709","type":"APP","apiClientId":2753413,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"1110344001","configuration":"{\"pixelCode\":\"CKRDESBC77U8DLPBA0Q0\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"22e92c2ad45662f435e4801458fb78cc","type":"APP","apiClientId":4383523,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"711262529","configuration":"{\"config\":\"{\\\"google_tag_ids\\\":[\\\"AW-11043541514\\\",\\\"GT-PHX5884\\\"],\\\"target_country\\\":\\\"US\\\",\\\"gtag_events\\\":[{\\\"type\\\":\\\"begin_checkout\\\",\\\"action_label\\\":[\\\"G-S49RTS24Q1\\\",\\\"AW-11043541514\\\/7JiECJrx6osYEIqk_JEp\\\"]},{\\\"type\\\":\\\"search\\\",\\\"action_label\\\":[\\\"G-S49RTS24Q1\\\",\\\"AW-11043541514\\\/8UEfCJTx6osYEIqk_JEp\\\"]},{\\\"type\\\":\\\"remove_from_cart\\\",\\\"action_label\\\":\\\"G-S49RTS24Q1\\\"},{\\\"type\\\":\\\"view_item\\\",\\\"action_label\\\":[\\\"G-S49RTS24Q1\\\",\\\"AW-11043541514\\\/wHNhCM7v6osYEIqk_JEp\\\",\\\"MC-4BS8YRY32D\\\"]},{\\\"type\\\":\\\"add_shipping_info\\\",\\\"action_label\\\":\\\"G-S49RTS24Q1\\\"},{\\\"type\\\":\\\"purchase\\\",\\\"action_label\\\":[\\\"G-S49RTS24Q1\\\",\\\"AW-11043541514\\\/e117CMjv6osYEIqk_JEp\\\",\\\"MC-4BS8YRY32D\\\"]},{\\\"type\\\":\\\"page_view\\\",\\\"action_label\\\":[\\\"G-S49RTS24Q1\\\",\\\"AW-11043541514\\\/GGSGCMvv6osYEIqk_JEp\\\",\\\"MC-4BS8YRY32D\\\"]},{\\\"type\\\":\\\"view_item_list\\\",\\\"action_label\\\":\\\"G-S49RTS24Q1\\\"},{\\\"type\\\":\\\"add_payment_info\\\",\\\"action_label\\\":[\\\"G-S49RTS24Q1\\\",\\\"AW-11043541514\\\/dcncCJ3x6osYEIqk_JEp\\\"]},{\\\"type\\\":\\\"add_to_cart\\\",\\\"action_label\\\":[\\\"G-S49RTS24Q1\\\",\\\"AW-11043541514\\\/QippCJfx6osYEIqk_JEp\\\"]},{\\\"type\\\":\\\"view_cart\\\",\\\"action_label\\\":\\\"G-S49RTS24Q1\\\"}],\\\"enable_monitoring_mode\\\":false}\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"488acc98e4ad3955643a4ec5fb3a4f0c","type":"APP","apiClientId":1780363,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a"]},{"id":"479658305","configuration":"{\"shopDomain\":\"byeflakes.myshopify.com\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"1cc50c06a2fd060c142979e7a3df92db","type":"APP","apiClientId":2436932,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_personal_data"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"373784897","configuration":"{\"pixel_id\":\"657570279410538\",\"pixel_type\":\"facebook_pixel\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"abff2a8add143ccb04deb20f0ebd74a9","type":"APP","apiClientId":2329312,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a"]},{"id":"147620161","configuration":"{\"shopId\":\"byeflakes.myshopify.com\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"31536d5a2ef62c1887054e49fd58dba0","type":"APP","apiClientId":4845829,"privacyPurposes":["ANALYTICS"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"40501569","configuration":"{\"myshopifyDomain\":\"byeflakes.myshopify.com\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"23b97d18e2aa74363140dc29c9284e87","type":"APP","apiClientId":2775569,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_phone","read_customer_personal_data"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized"},{"id":"100467009","eventPayloadVersion":"1","runtimeContext":"LAX","scriptVersion":"18","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"name":"GTM"},{"id":"125206849","eventPayloadVersion":"1","runtimeContext":"LAX","scriptVersion":"1","type":"CUSTOM","privacyPurposes":[],"name":"AXON Shopify Pixel"},{"id":"209813825","eventPayloadVersion":"1","runtimeContext":"LAX","scriptVersion":"1","type":"CUSTOM","privacyPurposes":[],"name":"Device Fingerprint (Signifyd)"},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0501","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0501","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"Flakes","paymentSettings":{"currencyCode":"USD"},"myshopifyDomain":"byeflakes.myshopify.com","countryCode":"US","storefrontUrl":"https:\/\/www.byeflakes.com"},"customer":null,"cart":null,"checkout":null,"productVariants":[],"products":[{"id":"8085430632769","handle":"flakes-complete-bundle","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44669449994561","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]},{"id":"8091683717441","handle":"scalp-brush","title":null,"type":null,"untranslatedTitle":null,"url":null,"vendor":null,"remoteShopId":null,"variants":[{"id":"44360127775041","image":null,"price":null,"sku":null,"title":null,"untranslatedTitle":null}]}],"purchasingCompany":null},},"https://www.byeflakes.com/cdn","68e92515we879d2d3p3d676273me254541c",{"modern":"","legacy":""},{"trekkieShim":true,"agentContext":true,"apiClientId":"580111","facebookCapiEnabled":"true","themeId":"183732109633","themePublished":"true","pageType":"page","resourceId":"112378806593","shopId":"66591064385","storefrontBaseUrl":"https:\/\/www.byeflakes.com","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"d5bdd5d0\", \"e6e9c274\"]","isMerchantRequest":"false","hashVersion":"68e92515we879d2d3p3d676273me254541c","publish":"custom","events":"[[\"page_viewed\",{}]]"});})();</script><script>
+  window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+  window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+  window.ShopifyAnalytics.meta.currency = 'USD';
+  var meta = {"page":{"pageType":"page","resourceType":"page","resourceId":112378806593,"requestId":"a19325af-f25e-4c58-b62a-11c234d49449-1785907914"}};
+  for (var attr in meta) {
+    window.ShopifyAnalytics.meta[attr] = meta[attr];
+  }
+</script>
+<script class="analytics">
+  (function () {
+    var customDocumentWrite = function(content) {
+      var jquery = null;
+
+      if (window.jQuery) {
+        jquery = window.jQuery;
+      } else if (window.Checkout && window.Checkout.$) {
+        jquery = window.Checkout.$;
+      }
+
+      if (jquery) {
+        jquery('body').append(content);
+      }
+    };
+
+    var hasLoggedConversion = function(token) {
+      if (token) {
+        return document.cookie.indexOf('loggedConversion=' + token) !== -1;
+      }
+      return false;
+    }
+
+    var setCookieIfConversion = function(token) {
+      if (token) {
+        var twoMonthsFromNow = new Date(Date.now());
+        twoMonthsFromNow.setMonth(twoMonthsFromNow.getMonth() + 2);
+
+        document.cookie = 'loggedConversion=' + token + '; expires=' + twoMonthsFromNow;
+      }
+    }
+
+    var trekkie = window.ShopifyAnalytics.lib = window.trekkie = window.trekkie || [];
+    window.ShopifyAnalytics.lib.trekkie = window.trekkie;
+    if (trekkie.integrations) {
+      return;
+    }
+    trekkie.methods = [
+      'identify',
+      'page',
+      'ready',
+      'track',
+      'trackForm',
+      'trackLink'
+    ];
+    trekkie.factory = function(method) {
+      return function() {
+        var args = Array.prototype.slice.call(arguments);
+        args.unshift(method);
+        trekkie.push(args);
+        if (window.__TREKKIE_SHIM_QUEUE && (method == 'track' || method == 'page')) {
+          try {
+            window.__TREKKIE_SHIM_QUEUE.push({
+              from: 'trekkie-stub',
+              method: method,
+              args: args.slice(1)
+            });
+          } catch (e) {
+            // no-op
+          }
+        }
+        return trekkie;
+      };
+    };
+    for (var i = 0; i < trekkie.methods.length; i++) {
+      var key = trekkie.methods[i];
+      trekkie[key] = trekkie.factory(key);
+    }
+    trekkie.load = function(config) {
+      trekkie.config = config || {};
+      trekkie.config.initialDocumentCookie = document.cookie;
+      var first = document.getElementsByTagName('script')[0];
+var script = document.createElement('script');
+script.type = 'text/javascript';
+script.onerror = function(e) {
+  var scriptFallback = document.createElement('script');
+  scriptFallback.type = 'text/javascript';
+  scriptFallback.onerror = function(error) {
+          var Monorail = {
+      produce: function produce(monorailDomain, schemaId, payload) {
+        var currentMs = new Date().getTime();
+        var event = {
+          schema_id: schemaId,
+          payload: payload,
+          metadata: {
+            event_created_at_ms: currentMs,
+            event_sent_at_ms: currentMs
+          }
+        };
+        return Monorail.sendRequest("https://" + monorailDomain + "/v1/produce", JSON.stringify(event));
+      },
+      sendRequest: function sendRequest(endpointUrl, payload) {
+        // Try the sendBeacon API
+        if (window && window.navigator && typeof window.navigator.sendBeacon === 'function' && typeof window.Blob === 'function' && !Monorail.isIos12()) {
+          var blobData = new window.Blob([payload], {
+            type: 'text/plain'
+          });
+
+          if (window.navigator.sendBeacon(endpointUrl, blobData)) {
+            return true;
+          } // sendBeacon was not successful
+
+        } // XHR beacon
+
+        var xhr = new XMLHttpRequest();
+
+        try {
+          xhr.open('POST', endpointUrl);
+          xhr.setRequestHeader('Content-Type', 'text/plain');
+          xhr.send(payload);
+        } catch (e) {
+          console.log(e);
+        }
+
+        return false;
+      },
+      isIos12: function isIos12() {
+        return window.navigator.userAgent.lastIndexOf('iPhone; CPU iPhone OS 12_') !== -1 || window.navigator.userAgent.lastIndexOf('iPad; CPU OS 12_') !== -1;
+      }
+    };
+    Monorail.produce('monorail-edge.shopifysvc.com',
+      'trekkie_storefront_load_errors/1.1',
+      {shop_id: 66591064385,
+      theme_id: 183732109633,
+      app_name: "storefront",
+      context_url: window.location.href,
+      source_url: "//www.byeflakes.com/cdn/s/trekkie.storefront.b774fbf9016c7ae104e7bf1de50f6948c31b8acb.min.js"});
+
+  };
+  scriptFallback.async = true;
+  scriptFallback.src = '//www.byeflakes.com/cdn/s/trekkie.storefront.b774fbf9016c7ae104e7bf1de50f6948c31b8acb.min.js';
+  first.parentNode.insertBefore(scriptFallback, first);
+};
+script.async = true;
+script.src = '//www.byeflakes.com/cdn/s/trekkie.storefront.b774fbf9016c7ae104e7bf1de50f6948c31b8acb.min.js';
+first.parentNode.insertBefore(script, first);
+
+    };
+    trekkie.load(
+      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":66591064385,"isMerchantRequest":null,"themeId":183732109633,"themeCityHash":"15786691137366276680","contentLanguage":"en","currency":"USD","eventMetadataId":"a0e5a541-7c8a-45fd-9f9c-58de70c39604"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["b5387b81","d5bdd5d0"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":true,"source":"trekkie-storefront-renderer","apiClientId":580111}}
+    );
+
+    var loaded = false;
+    trekkie.ready(function() {
+      if (loaded) return;
+      loaded = true;
+
+      window.ShopifyAnalytics.lib = window.trekkie;
+
+      var originalDocumentWrite = document.write;
+      document.write = customDocumentWrite;
+      try { window.ShopifyAnalytics.merchantGoogleAnalytics.call(this); } catch(error) {};
+      document.write = originalDocumentWrite;
+
+      var match = window.location.pathname.match(/checkouts\/(.+)\/(thank_you|post_purchase)/)
+      var token = match? match[1]: undefined;
+      if (!hasLoggedConversion(token)) {
+        setCookieIfConversion(token);
+        
+      }
+    });
+
+    window.ShopifyAnalytics.lib.page(null,{"pageType":"page","resourceType":"page","resourceId":112378806593,"requestId":"a19325af-f25e-4c58-b62a-11c234d49449-1785907914","shopifyEmitted":true});
+
+    var eventsListenerScript = document.createElement('script');
+    eventsListenerScript.async = true;
+    eventsListenerScript.src = "//www.byeflakes.com/cdn/shopifycloud/storefront/assets/shop_events_listener-4e26a9ce.js";
+    document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
+})();</script>
+  <script>
+  if (!window.ga || (window.ga && typeof window.ga !== 'function')) {
+    window.ga = function ga() {
+      (window.ga.q = window.ga.q || []).push(arguments);
+      if (window.Shopify && window.Shopify.analytics && typeof window.Shopify.analytics.publish === 'function') {
+        window.Shopify.analytics.publish("ga_stub_called", {}, {sendTo: "google_osp_migration"});
+      }
+      console.error("Shopify's Google Analytics stub called with:", Array.from(arguments), "\nSee https://help.shopify.com/manual/promoting-marketing/pixels/pixel-migration#google for more information.");
+    };
+    if (window.Shopify && window.Shopify.analytics && typeof window.Shopify.analytics.publish === 'function') {
+      window.Shopify.analytics.publish("ga_stub_initialized", {}, {sendTo: "google_osp_migration"});
+    }
+  }
+</script>
+<script
+  defer
+  src="https://www.byeflakes.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.7.0.min.js"
+  data-application="storefront-renderer"
+  data-shop-id="66591064385"
+  data-render-region="gcp-us-east1"
+  data-page-type="page"
+  data-theme-instance-id="183732109633"
+  data-theme-name="Custom Theme"
+  data-theme-version="1.0.0"
+  data-monorail-region="shop_domain"
+  data-resource-timing-sampling-rate="10"
+  data-shs="true"
+  data-shs-beacon="true"
+  data-shs-export-with-fetch="true"
+  data-shs-logs-sample-rate="1"
+  data-shs-beacon-endpoint="https://www.byeflakes.com/api/collect"
+></script>
+<meta name="shopify-y" content="b5c6bb84-a380-4f31-9565-13a3a4bec9f3">
+</head>
+
+  
+  
+
+  <body class="template-page.about transparent-header">
+    <a class="skip-to-content-link button visually-hidden" href="#MainContent">
+      Skip to content
+    </a>
+    <div class="page-overlay"></div>
+    
+    <div id="shopify-section-announcement-bar" class="shopify-section">
+  <div class="announcement-bar">
+    <div class="page-width">
+      <p class="announcement-bar__text bg-12 bg-12--caps m-bg-10"><a href="https://www.byeflakes.com/products/flakes-complete-bundle">END DANDRUFF & GET  30% OFF + Free shipping</a></p>
+    </div>
+  </div>
+
+
+
+</div>
+
+    <div class="outer-header-wrapper">
+      <div id="shopify-section-header" class="shopify-section header-wrapper"><link href="//www.byeflakes.com/cdn/shop/t/17/assets/component-cart-drawer.css?v=163862569554963848151772055036" rel="stylesheet" type="text/css" media="all" />
+<script src="//www.byeflakes.com/cdn/shop/t/17/assets/cart-drawer.js?v=85867373807141570351769017148" defer="defer"></script>
+
+<header class="header page-width">
+
+  
+    <div class="header__mobile-menu" aria-expanded="false">
+      <button type="button" class="js-open-menu header__icon header__icon--menu" aria-label="Open Menu">
+        
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+      <path class="line-1" d="M19 15H1C0.447715 15 0 15.4477 0 16C0 16.5523 0.447715 17 1 17H19C19.5523 17 20 16.5523 20 16C20 15.4477 19.5523 15 19 15Z" fill="currentColor"/>
+      <path class="line-2" d="M19 9H1C0.447715 9 0 9.44772 0 10C0 10.5523 0.447715 11 1 11H19C19.5523 11 20 10.5523 20 10C20 9.44772 19.5523 9 19 9Z" fill="currentColor"/>
+      <path class="line-3" d="M19 3H1C0.447715 3 0 3.44772 0 4C0 4.55228 0.447715 5 1 5H19C19.5523 5 20 4.55228 20 4C20 3.44772 19.5523 3 19 3Z" fill="currentColor"/>
+    </svg>
+
+  
+      </button>
+      <button type="button" class="js-close-menu header__icon header__icon--menu" aria-label="Close Menu"></button>
+    </div>
+  
+
+  <!-- Logo -->
+  <div class="header__logo">
+    <a href="/" class="header__logo-link">
+      <div class="header__logo-wrapper">
+        
+          <div class="header__svg-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100" height="29" viewbox="0 0 100 29" fill="none">
+  <title>Flakes Logo</title>
+  <path d="M0 0V28.3889H3.86111V16.6111H17.9167V13.25H3.86111V3.33333H18.8611V0H0Z" fill="currentColor"></path>
+  <path d="M25.1389 0H21.5V28.3889H25.1389V0Z" fill="currentColor"></path>
+  <path d="M40.5829 19.2221V18.611L36.3329 19.3888C32.9995 20.0276 31.4995 21.0554 31.4995 23.0276C31.4995 24.9721 32.9718 26.0554 34.944 26.0554C38.2495 26.0832 40.5829 23.2221 40.5829 19.2221ZM44.194 15.7221V28.361H40.7773V24.8054C39.4718 27.361 37.2495 28.7776 34.2495 28.7776C30.4718 28.7776 27.8329 26.4999 27.8329 22.9721C27.8329 19.7221 29.9718 17.7499 34.9995 16.8054L40.5551 15.7499C40.444 12.6388 38.5273 10.7499 35.5551 10.7499C32.5551 10.7499 30.8606 12.3332 30.0273 15.2776L27.1384 14.4443C27.9162 10.361 31.194 7.55542 35.7773 7.55542C40.9162 7.55542 44.194 10.8332 44.194 15.7221Z" fill="currentColor"></path>
+  <path d="M46.6665 0V28.3889H50.3054V22.4167L54.4443 18.0833L60.6665 28.3889H64.8609L56.9721 15.5278L64.1943 8.02778H59.6387L50.3054 17.75V0H46.6665Z" fill="currentColor"></path>
+  <path d="M67.1661 16.1707H79.055C78.7772 12.8096 76.6106 10.4485 73.3328 10.4485C70.0272 10.4762 67.5272 12.7818 67.1661 16.1707ZM82.4439 19.0318H67.0272C67.2772 23.504 70.2772 25.8096 73.7217 25.8096C76.3883 25.8096 78.4995 24.3929 79.7217 22.254L82.1939 23.7818C80.5828 26.754 77.5828 28.8096 73.6383 28.8096C67.9995 28.8096 63.4717 24.7262 63.4717 18.254C63.4717 11.9207 67.6383 7.55957 73.4161 7.55957C79.6106 7.55957 83.055 12.6429 82.4439 19.0318Z" fill="currentColor"></path>
+  <path d="M83.6941 22.9167L86.4996 21.9445C87.2774 24.4167 89.1663 25.9167 92.0552 25.9167C94.8608 25.9167 96.583 24.7501 96.583 22.9445C96.583 17.7223 84.583 22.2223 84.583 13.5278C84.583 9.83339 87.6941 7.52783 92.2497 7.52783C95.8885 7.52783 98.5274 9.47228 99.3885 12.5556L96.4996 13.5278C95.8052 11.5834 94.3052 10.3334 91.9997 10.3334C89.5274 10.3334 87.9441 11.4723 87.9441 13.2223C87.9441 18.5834 99.9996 14.0278 99.9996 22.5834C99.9996 26.3612 96.7219 28.7778 91.8052 28.7778C87.583 28.7778 84.5552 26.6945 83.6941 22.9167Z" fill="currentColor"></path>
+</svg>
+          </div>
+        
+      </div>
+    </a>
+  </div>
+
+  <!-- Navigation -->
+  
+    <nav class="header__menu">
+      <ul class="header__menu-list" role="list">
+        
+
+          
+          
+  
+          
+  
+          
+          
+          
+            <li class="header__mega-menu-wrapper">
+              <a href="/" class="header__menu-item header__menu-item--mega bg-16">
+                Shop
+              </a>
+
+              
+                
+                
+                
+                
+                
+                  <div class="header__mega-menu-outer">
+                    <div class="mega-menu">
+                      <div class="mega-menu__container">
+                        <h3 class="mega-menu__title bg-12 bg-12--caps fw-bold">Our Products</h3>
+                        <div class="mega-menu__product-container">
+                          
+                            
+
+                                <a href="https://www.byeflakes.com/products/flakes-complete-bundle?view=complete-bundle&variant=51041094435137" class="mega-menu__product">
+                                  <div class="mega-menu__product-image">
+                                    
+                                      <img src="//www.byeflakes.com/cdn/shop/files/6227edd3545b42d0d0ad0f4f0bd20ec3b778c9b4.jpg?v=1770721031&amp;width=200" alt="" srcset="//www.byeflakes.com/cdn/shop/files/6227edd3545b42d0d0ad0f4f0bd20ec3b778c9b4.jpg?v=1770721031&amp;width=200 200w" width="200" height="200" loading="eager" class="img-fill" sizes="200px">
+                                    
+                                  </div>
+                                  <div class="mega-menu__product-info">
+                                    <h4 class="mega-menu__product-title gt-20">Thicker Hair + Scalp Health Bundle</h4>
+                                    <p class="mega-menu__product-text bg-14">Shampoo, Conditioner & Serum</p>
+                                  </div>
+                                </a>
+                              
+                            
+
+                                <a href="https://www.byeflakes.com/products/flakes-complete-bundle?view=complete-bundle&variant=44669449994561" class="mega-menu__product">
+                                  <div class="mega-menu__product-image">
+                                    
+                                      <img src="//www.byeflakes.com/cdn/shop/files/f2cc94aa379d468be097f3b7da764d9ee2976e66.jpg?v=1770721098&amp;width=200" alt="" srcset="//www.byeflakes.com/cdn/shop/files/f2cc94aa379d468be097f3b7da764d9ee2976e66.jpg?v=1770721098&amp;width=200 200w" width="200" height="200" loading="eager" class="img-fill" sizes="200px">
+                                    
+                                  </div>
+                                  <div class="mega-menu__product-info">
+                                    <h4 class="mega-menu__product-title gt-20">Scalp Health Bundle</h4>
+                                    <p class="mega-menu__product-text bg-14">Shampoo & Conditioner</p>
+                                  </div>
+                                </a>
+                              
+                            
+
+                                <a href="https://www.byeflakes.com/products/night-shift-hair-growth-scalp-health-serum?view=night-shift" class="mega-menu__product">
+                                  <div class="mega-menu__product-image">
+                                    
+                                      <img src="//www.byeflakes.com/cdn/shop/files/8e4612834b37eddcc294ec8cdaf35f1e42f54a37.jpg?v=1770720930&amp;width=200" alt="" srcset="//www.byeflakes.com/cdn/shop/files/8e4612834b37eddcc294ec8cdaf35f1e42f54a37.jpg?v=1770720930&amp;width=200 200w" width="200" height="200" loading="eager" class="img-fill" sizes="200px">
+                                    
+                                  </div>
+                                  <div class="mega-menu__product-info">
+                                    <h4 class="mega-menu__product-title gt-20">Night Shift</h4>
+                                    <p class="mega-menu__product-text bg-14">Hair & Scalp Serum</p>
+                                  </div>
+                                </a>
+                              
+                            
+                          
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                
+              
+            </li>
+          
+        
+
+          
+          
+  
+          
+  
+          
+          
+          
+            <li>
+              
+                <a href="/pages/about" class="header__menu-item bg-16" aria-current="page">
+                  About
+                </a>
+              
+            </li>
+            
+        
+
+          
+          
+  
+          
+  
+          
+          
+          
+            <li>
+              
+                <a href="/pages/faq" class="header__menu-item bg-16">
+                  FAQs
+                </a>
+              
+            </li>
+            
+        
+      </ul>
+    </nav>
+  
+
+  <!-- Icons -->
+  <div class="header__right">
+    
+      <a href="/account/login" class="header__menu-item bg-16 hide-mobile">
+        Account
+      </a>
+    
+
+    
+      <button class="js-open-cart header__menu-item header__menu-item--cart bg-16" id="cart-icon-bubble" aria-label="Open Cart Drawer">
+        <span class="hide-mobile">Cart</span>
+        <div class="cart-count-bubble">0</div>
+      </button>
+    
+  </div>
+
+  
+</header>
+
+
+
+
+
+</div>
+    </div>
+
+    <div id="shopify-section-mobile-menu" class="shopify-section"><menu-drawer>
+  <div class="menu-drawer" id="menu-drawer" aria-hidden="true" aria-modal="true" aria-label="Menu Drawer" role="dialog" tabindex="-1">
+    <div class="menu-drawer__inner">
+      <div class="menu-drawer__content">
+        <div class="menu-drawer__tabs">
+          <button class="menu-drawer__tab bg-14 bg-14--caps fw-bold active" data-tab="shop">Shop</button>
+          <button class="menu-drawer__tab bg-14 bg-14--caps fw-bold" data-tab="about">About</button>
+        </div>
+        <div class="menu-drawer__collection menu-drawer__section active" data-tab="shop">
+          <p class="menu-drawer__collection-title bg-14 bg-14--caps fw-bold">Our Products</p>
+          
+            
+
+                <a href="https://www.byeflakes.com/products/flakes-complete-bundle?view=complete-bundle&variant=51041094435137" class="menu-drawer__product">
+                  <div class="menu-drawer__product-image">
+                    
+                      <img src="//www.byeflakes.com/cdn/shop/files/6227edd3545b42d0d0ad0f4f0bd20ec3b778c9b4.jpg?v=1770721031&amp;width=200" alt="" srcset="//www.byeflakes.com/cdn/shop/files/6227edd3545b42d0d0ad0f4f0bd20ec3b778c9b4.jpg?v=1770721031&amp;width=100 100w, //www.byeflakes.com/cdn/shop/files/6227edd3545b42d0d0ad0f4f0bd20ec3b778c9b4.jpg?v=1770721031&amp;width=200 200w" width="200" height="200" sizes="200px" class="img-fill">
+                    
+                  </div>
+                  <div class="menu-drawer__product-content">
+                    <p class="menu-drawer__product-title gt-30 m-gt-20">Hair & Scalp Health Bundle</p>
+                    <p class="mega-menu__product-text bg-14">Shampoo, Conditioner & Serum</p>
+                  </div>
+                </a>
+              
+            
+
+                <a href="https://www.byeflakes.com/products/flakes-complete-bundle?view=complete-bundle&variant=44669449994561" class="menu-drawer__product">
+                  <div class="menu-drawer__product-image">
+                    
+                      <img src="//www.byeflakes.com/cdn/shop/files/f2cc94aa379d468be097f3b7da764d9ee2976e66.jpg?v=1770721098&amp;width=200" alt="" srcset="//www.byeflakes.com/cdn/shop/files/f2cc94aa379d468be097f3b7da764d9ee2976e66.jpg?v=1770721098&amp;width=100 100w, //www.byeflakes.com/cdn/shop/files/f2cc94aa379d468be097f3b7da764d9ee2976e66.jpg?v=1770721098&amp;width=200 200w" width="200" height="200" sizes="200px" class="img-fill">
+                    
+                  </div>
+                  <div class="menu-drawer__product-content">
+                    <p class="menu-drawer__product-title gt-30 m-gt-20">Scalp Health Bundle</p>
+                    <p class="mega-menu__product-text bg-14">Shampoo & Conditioner</p>
+                  </div>
+                </a>
+              
+            
+
+                <a href="https://www.byeflakes.com/products/night-shift-hair-growth-scalp-health-serum?view=night-shift" class="menu-drawer__product">
+                  <div class="menu-drawer__product-image">
+                    
+                      <img src="//www.byeflakes.com/cdn/shop/files/8e4612834b37eddcc294ec8cdaf35f1e42f54a37.jpg?v=1770720930&amp;width=200" alt="" srcset="//www.byeflakes.com/cdn/shop/files/8e4612834b37eddcc294ec8cdaf35f1e42f54a37.jpg?v=1770720930&amp;width=100 100w, //www.byeflakes.com/cdn/shop/files/8e4612834b37eddcc294ec8cdaf35f1e42f54a37.jpg?v=1770720930&amp;width=200 200w" width="200" height="200" sizes="200px" class="img-fill">
+                    
+                  </div>
+                  <div class="menu-drawer__product-content">
+                    <p class="menu-drawer__product-title gt-30 m-gt-20">Night Shift</p>
+                    <p class="mega-menu__product-text bg-14">Hair & Scalp Serum</p>
+                  </div>
+                </a>
+              
+            
+          
+        </div>
+        <div class="menu-drawer__about menu-drawer__section" data-tab="about">
+          <ul class="menu-drawer__about-menu list-unstyled" role="list">
+            
+              <li>
+                <a class="menu-drawer__menu-button gt-20" href="/pages/about">About Us</a>
+              </li>
+            
+              <li>
+                <a class="menu-drawer__menu-button gt-20" href="/pages/faq">FAQ</a>
+              </li>
+            
+              <li>
+                <a class="menu-drawer__menu-button gt-20" href="/account">Account</a>
+              </li>
+            
+          </ul>
+          <div class="menu-drawer__footer">
+            <div class="menu-drawer__social">
+              <p class="menu-drawer__footer-title bg-18">Social</p>
+              
+
+<ul class="list list-social list-unstyled list-social--text" role="list">
+  
+    <li class="list-social__item">
+      <a href="https://www.instagram.com/byeflakes/" class="link link--text list-social__link" aria-describedby="a11y-external-message">
+        
+    <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-instagram" viewBox="0 0 18 18">
+      <path fill="currentColor" d="M8.77 1.58c2.34 0 2.62.01 3.54.05.86.04 1.32.18 1.63.3.41.17.7.35 1.01.66.3.3.5.6.65 1 .12.32.27.78.3 1.64.05.92.06 1.2.06 3.54s-.01 2.62-.05 3.54a4.79 4.79 0 01-.3 1.63c-.17.41-.35.7-.66 1.01-.3.3-.6.5-1.01.66-.31.12-.77.26-1.63.3-.92.04-1.2.05-3.54.05s-2.62 0-3.55-.05a4.79 4.79 0 01-1.62-.3c-.42-.16-.7-.35-1.01-.66-.31-.3-.5-.6-.66-1a4.87 4.87 0 01-.3-1.64c-.04-.92-.05-1.2-.05-3.54s0-2.62.05-3.54c.04-.86.18-1.32.3-1.63.16-.41.35-.7.66-1.01.3-.3.6-.5 1-.65.32-.12.78-.27 1.63-.3.93-.05 1.2-.06 3.55-.06zm0-1.58C6.39 0 6.09.01 5.15.05c-.93.04-1.57.2-2.13.4-.57.23-1.06.54-1.55 1.02C1 1.96.7 2.45.46 3.02c-.22.56-.37 1.2-.4 2.13C0 6.1 0 6.4 0 8.77s.01 2.68.05 3.61c.04.94.2 1.57.4 2.13.23.58.54 1.07 1.02 1.56.49.48.98.78 1.55 1.01.56.22 1.2.37 2.13.4.94.05 1.24.06 3.62.06 2.39 0 2.68-.01 3.62-.05.93-.04 1.57-.2 2.13-.41a4.27 4.27 0 001.55-1.01c.49-.49.79-.98 1.01-1.56.22-.55.37-1.19.41-2.13.04-.93.05-1.23.05-3.61 0-2.39 0-2.68-.05-3.62a6.47 6.47 0 00-.4-2.13 4.27 4.27 0 00-1.02-1.55A4.35 4.35 0 0014.52.46a6.43 6.43 0 00-2.13-.41A69 69 0 008.77 0z"/>
+      <path fill="currentColor" d="M8.8 4a4.5 4.5 0 100 9 4.5 4.5 0 000-9zm0 7.43a2.92 2.92 0 110-5.85 2.92 2.92 0 010 5.85zM13.43 5a1.05 1.05 0 100-2.1 1.05 1.05 0 000 2.1z">
+    </svg>    
+
+  
+        <span class="">Instagram</span>
+      </a>
+    </li>
+  
+  
+    <li class="list-social__item">
+      <a href="https://www.facebook.com/byeflakes" class="link link--text list-social__link" aria-describedby="a11y-external-message">
+        
+    <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-facebook" viewBox="0 0 18 18">
+      <path fill="currentColor" d="M16.42.61c.27 0 .5.1.69.28.19.2.28.42.28.7v15.44c0 .27-.1.5-.28.69a.94.94 0 01-.7.28h-4.39v-6.7h2.25l.31-2.65h-2.56v-1.7c0-.4.1-.72.28-.93.18-.2.5-.32 1-.32h1.37V3.35c-.6-.06-1.27-.1-2.01-.1-1.01 0-1.83.3-2.45.9-.62.6-.93 1.44-.93 2.53v1.97H7.04v2.65h2.24V18H.98c-.28 0-.5-.1-.7-.28a.94.94 0 01-.28-.7V1.59c0-.27.1-.5.28-.69a.94.94 0 01.7-.28h15.44z">
+    </svg>
+    
+  
+        <span class="">Facebook</span>
+      </a>
+    </li>
+  
+  
+  
+  
+  
+  
+  
+</ul>
+            </div>
+            <div class="menu-drawer__support">
+              <p class="menu-drawer__footer-title bg-18">Support</p>
+              <p class="menu-drawer__support-text bg-16">hello@byeflakes.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</menu-drawer>
+
+</div>
+
+    
+      <div id="shopify-section-cart-drawer" class="shopify-section"><cart-drawer>
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-modal="true" aria-label="Cart Drawer" role="dialog" tabindex="-1">
+    <form id="cart-drawer__form" action="/cart" method="post" class="cart-drawer__form">
+      <div class="cart-drawer__inner">
+        <div class="cart-drawer__header">
+          <h2 class="cart-drawer__title gt-30">Your Cart</h2>
+          <button type="button" class="cart-drawer__close modal__close-button link link--text focus-inset" id="cart-drawer__close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <circle opacity="0.3" cx="20" cy="20" r="19.5" stroke="#F2F1EC"/>
+              <rect x="24.5562" y="13.9497" width="1" height="15" transform="rotate(45 24.5562 13.9497)" fill="#F2F1EC"/>
+              <rect x="25.2632" y="24.5564" width="1" height="15" transform="rotate(135 25.2632 24.5564)" fill="#F2F1EC"/>
+            </svg>
+          </button>
+        </div>
+        <div class="cart-drawer__content" id="cart-drawer__content" data-id="cart-drawer">
+          
+            <div class="cart-drawer__empty">
+              <div class="cart-drawer__empty-image">
+                <img src="//www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Product_Blue_059_Suds-2-5.jpg?v=1673560544&amp;width=600" alt="" srcset="//www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Product_Blue_059_Suds-2-5.jpg?v=1673560544&amp;width=300 300w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Product_Blue_059_Suds-2-5.jpg?v=1673560544&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Product_Blue_059_Suds-2-5.jpg?v=1673560544&amp;width=500 500w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Product_Blue_059_Suds-2-5.jpg?v=1673560544&amp;width=600 600w" width="5064" class="img-fill" sizes="600px" style="object-position:81.7127% 48.1619%;">
+              </div>
+              <div class="cart-drawer__empty-container">
+                <h2 class="cart-drawer__empty-text gt-40 m-gt-30">Your cart doesn’t look right</h2>
+                <a href="/products/flakes-complete-bundle" class="button button--full">Shop Flakes Complete Bundle</a>
+              </div>
+            </div>
+          
+        </div>
+      </div>
+    </form> 
+  </div>
+</cart-drawer>
+
+</div>
+    
+
+    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+      <div id="shopify-section-template--25960862482753__93ed477b-df41-4904-925c-7e2f655734ed" class="shopify-section text-section"><link href="//www.byeflakes.com/cdn/shop/t/17/assets/section-text.css?v=127324449603705091231769017150" rel="stylesheet" type="text/css" media="all" />
+
+<section class="text">
+  <div class="text__bg" style="background-image: url('//www.byeflakes.com/cdn/shop/files/speckle_2000x.png?v=1673471450')"></div>
+  <div class="page-width">
+    <div class="text__container">
+      
+        
+          <p class="text__text width--large gt-60 m-gt-36" >Flakes started as a personal problem that has grown into a dermatologist-tested solution.</p>
+        
+      
+        
+          <div class="text__image">
+            
+              
+              <img src="//www.byeflakes.com/cdn/shop/files/220824_MP_FLAKES_Portrait_Jason_019_da4c380c-7b7b-4aee-98fd-5ff5da20e8cc.jpg?v=1677191037&amp;width=600" alt="" srcset="//www.byeflakes.com/cdn/shop/files/220824_MP_FLAKES_Portrait_Jason_019_da4c380c-7b7b-4aee-98fd-5ff5da20e8cc.jpg?v=1677191037&amp;width=200 200w, //www.byeflakes.com/cdn/shop/files/220824_MP_FLAKES_Portrait_Jason_019_da4c380c-7b7b-4aee-98fd-5ff5da20e8cc.jpg?v=1677191037&amp;width=300 300w, //www.byeflakes.com/cdn/shop/files/220824_MP_FLAKES_Portrait_Jason_019_da4c380c-7b7b-4aee-98fd-5ff5da20e8cc.jpg?v=1677191037&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/220824_MP_FLAKES_Portrait_Jason_019_da4c380c-7b7b-4aee-98fd-5ff5da20e8cc.jpg?v=1677191037&amp;width=500 500w, //www.byeflakes.com/cdn/shop/files/220824_MP_FLAKES_Portrait_Jason_019_da4c380c-7b7b-4aee-98fd-5ff5da20e8cc.jpg?v=1677191037&amp;width=600 600w" width="660" sizes="(min-width: 769px) 600px, 400px">
+            
+
+            
+              <p class="text__image-caption color--light gt-30">Jason G.<br />
+Founder & CEO</p>
+            
+
+            
+              <p class="sub__image-caption m-gt-16 hide-desktop">From flakes to Flakes</p>
+            
+          </div>
+        
+      
+        
+          <p class="text__text width--small gt-30 m-gt-24" >Flakes’ founder and CEO, Jason G., had been <span><span class="left" style="background-image: url('https://cdn.shopify.com/s/files/1/0665/9106/4385/files/giphy_2.webp')"></span>battling dandruff</span> and seborrheic dermatitis for over a decade and getting either mediocre improvement or harsh <span><span class="right" style="background-image: url('https://cdn.shopify.com/s/files/1/0665/9106/4385/files/will-smith.webp?v=1679333055')"></span>reactions from “market leading” products</span>. And in mid-2020, his scalp took a turn for the worse and he started losing his hair (even with no family history of male pattern baldness).</p>
+        
+      
+        
+          <div class="text__star" >
+            
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <path d="M7.405 23.5095L12.025 17.2695L16.585 23.5095L17.125 23.2695L15.565 15.6495L23.125 17.2695L23.365 16.7295L17.125 12.1095L23.365 7.54953L23.125 7.00953L15.565 8.56953L17.125 1.00953L16.585 0.769531L12.025 7.00953L7.405 0.769531L6.865 1.00953L8.485 8.56953L0.865 7.00953L0.625 7.54953L6.865 12.1095L0.625 16.7295L0.865 17.2695L8.485 15.6495L6.865 23.2695L7.405 23.5095Z" fill="currentColor" />
+    </svg>
+    
+  
+          </div>
+        
+      
+        
+          <p class="text__text width--small gt-30 m-gt-24" >After a consultation with a dermatologist, it turns out that dandruff / seborrheic dermatitis was a cause of his hair loss. Fortunately, this was a temporary issue but he decided to make a cleaner, more effective, and better smelling product with the goal of making sure <span><span class="left" style="background-image: url('https://cdn.shopify.com/s/files/1/0665/9106/4385/files/bald.webp?v=1679333119')"></span>other guys did not go through the same experience</span>.</p>
+        
+      
+        
+          <div class="text__image">
+            
+              
+              <img src="//www.byeflakes.com/cdn/shop/files/Rectangle_498_a7bcab29-2cdc-491c-a90c-b74dcb1d574f.jpg?v=1677191023&amp;width=600" alt="" srcset="//www.byeflakes.com/cdn/shop/files/Rectangle_498_a7bcab29-2cdc-491c-a90c-b74dcb1d574f.jpg?v=1677191023&amp;width=200 200w, //www.byeflakes.com/cdn/shop/files/Rectangle_498_a7bcab29-2cdc-491c-a90c-b74dcb1d574f.jpg?v=1677191023&amp;width=300 300w, //www.byeflakes.com/cdn/shop/files/Rectangle_498_a7bcab29-2cdc-491c-a90c-b74dcb1d574f.jpg?v=1677191023&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/Rectangle_498_a7bcab29-2cdc-491c-a90c-b74dcb1d574f.jpg?v=1677191023&amp;width=500 500w, //www.byeflakes.com/cdn/shop/files/Rectangle_498_a7bcab29-2cdc-491c-a90c-b74dcb1d574f.jpg?v=1677191023&amp;width=600 600w" width="660" sizes="(min-width: 769px) 600px, 400px">
+            
+
+            
+              <p class="text__image-caption color--dark gt-30">Dr. Bobby Buka<br />
+Chief Science Officer</p>
+            
+
+            
+              <p class="sub__image-caption m-gt-16 hide-desktop">The Doctor is In</p>
+            
+          </div>
+        
+      
+        
+          <p class="text__text width--small gt-30 m-gt-24" >In order to create the best smelling, clean, safe, and most effective product possible, Jason teamed up with one of the top dermatologists in the country, Dr. Bobby Buka. Dr. Buka is the founder and CEO of The Dermatology Specialists, a full-service dermatology practice with over 40 locations across NYC and the Chief Science Officer at Flakes.</p>
+        
+      
+    </div>
+  </div>
+</section>
+
+
+
+</div><div id="shopify-section-template--25960862482753__da404298-aae3-445f-90c9-e7cbd9b505d6" class="shopify-section"><link href="//www.byeflakes.com/cdn/shop/t/17/assets/section-text-marquee.css?v=146322950402965571941769017149" rel="stylesheet" type="text/css" media="all" />
+
+<section class="text-marquee">
+  <div class="text-marquee__container">
+    
+      <p class="text-marquee__item bg-18 m-bg-16 caps">Dermatologist designed and tested&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>✷</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    
+      <p class="text-marquee__item bg-18 m-bg-16 caps">No sulfates or harsh ingredients&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>✷</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    
+      <p class="text-marquee__item bg-18 m-bg-16 caps">100% Natural Fragrance&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>✷</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    
+      <p class="text-marquee__item bg-18 m-bg-16 caps">2% Pyrithione Zinc&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>✷</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    
+  </div>
+  <div class="text-marquee__container">
+    
+      <p class="text-marquee__item bg-18 m-bg-16 caps">Dermatologist designed and tested&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>✷</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    
+      <p class="text-marquee__item bg-18 m-bg-16 caps">No sulfates or harsh ingredients&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>✷</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    
+      <p class="text-marquee__item bg-18 m-bg-16 caps">100% Natural Fragrance&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>✷</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    
+      <p class="text-marquee__item bg-18 m-bg-16 caps">2% Pyrithione Zinc&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>✷</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+    
+  </div>
+</section>
+
+</div><div id="shopify-section-template--25960862482753__e3a1b375-8e65-4d5c-ad8d-94dd3027dfa7" class="shopify-section"><link href="//www.byeflakes.com/cdn/shop/t/17/assets/section-product-grid.css?v=106392988127758919451769017151" rel="stylesheet" type="text/css" media="all" />
+
+<section class="product-grid">
+  <div class="page-width">
+    
+      <h2 class="product-grid__heading gt-40 m-gt-40"></h2>
+    
+    <div class="product-grid__container swiper">
+      <div class="swiper-wrapper">
+        
+          
+          <div class="product-grid__item swiper-slide" >
+            <div class="product-grid__item-container">
+              
+                
+                <img src="//www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Shampoo_088.jpg?v=1675889342&amp;width=900" alt="" srcset="//www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Shampoo_088.jpg?v=1675889342&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Shampoo_088.jpg?v=1675889342&amp;width=500 500w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Shampoo_088.jpg?v=1675889342&amp;width=600 600w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Shampoo_088.jpg?v=1675889342&amp;width=700 700w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Shampoo_088.jpg?v=1675889342&amp;width=800 800w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Shampoo_088.jpg?v=1675889342&amp;width=900 900w" width="800" sizes="(min-width: 769px) 900px, 500px" class="hover-image img-fill">
+              
+              <div class="product-grid__header">
+                <h2 class="product-grid__title gt-30">Anti-Dandruff Shampoo</h2>
+                <p class="product-grid__info bg-14 bg-14--caps">9 fl oz</p>
+              </div>
+              <div class="product-grid__image">
+                
+                  
+                  <img src="//www.byeflakes.com/cdn/shop/files/product-shampoo.png?v=1675875020&amp;width=500" alt="" srcset="//www.byeflakes.com/cdn/shop/files/product-shampoo.png?v=1675875020&amp;width=200 200w, //www.byeflakes.com/cdn/shop/files/product-shampoo.png?v=1675875020&amp;width=300 300w, //www.byeflakes.com/cdn/shop/files/product-shampoo.png?v=1675875020&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/product-shampoo.png?v=1675875020&amp;width=500 500w" width="600" sizes="(min-width: 769px) 500px, 200px">
+                
+              </div>
+              <div class="product-grid__bottom">
+                
+                  <a href="/products/flakes-complete-bundle" class="product-grid__button button">Shop Now</a>
+                
+              </div>
+            </div>
+          </div>
+        
+          
+          <div class="product-grid__item swiper-slide" >
+            <div class="product-grid__item-container">
+              
+                
+                <img src="//www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Conditioner_127.jpg?v=1675889352&amp;width=900" alt="" srcset="//www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Conditioner_127.jpg?v=1675889352&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Conditioner_127.jpg?v=1675889352&amp;width=500 500w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Conditioner_127.jpg?v=1675889352&amp;width=600 600w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Conditioner_127.jpg?v=1675889352&amp;width=700 700w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Conditioner_127.jpg?v=1675889352&amp;width=800 800w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Conditioner_127.jpg?v=1675889352&amp;width=900 900w" width="800" sizes="(min-width: 769px) 900px, 500px" class="hover-image img-fill">
+              
+              <div class="product-grid__header">
+                <h2 class="product-grid__title gt-30">Moisturizing Conditioner</h2>
+                <p class="product-grid__info bg-14 bg-14--caps">9 FL OZ</p>
+              </div>
+              <div class="product-grid__image">
+                
+                  
+                  <img src="//www.byeflakes.com/cdn/shop/files/product-conditioner.png?v=1675875020&amp;width=500" alt="" srcset="//www.byeflakes.com/cdn/shop/files/product-conditioner.png?v=1675875020&amp;width=200 200w, //www.byeflakes.com/cdn/shop/files/product-conditioner.png?v=1675875020&amp;width=300 300w, //www.byeflakes.com/cdn/shop/files/product-conditioner.png?v=1675875020&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/product-conditioner.png?v=1675875020&amp;width=500 500w" width="600" sizes="(min-width: 769px) 500px, 200px">
+                
+              </div>
+              <div class="product-grid__bottom">
+                
+                  <a href="/products/flakes-complete-bundle" class="product-grid__button button">Shop Now</a>
+                
+              </div>
+            </div>
+          </div>
+        
+          
+          <div class="product-grid__item swiper-slide" >
+            <div class="product-grid__item-container">
+              
+                
+                <img src="//www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Massager_148.jpg?v=1675889383&amp;width=900" alt="" srcset="//www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Massager_148.jpg?v=1675889383&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Massager_148.jpg?v=1675889383&amp;width=500 500w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Massager_148.jpg?v=1675889383&amp;width=600 600w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Massager_148.jpg?v=1675889383&amp;width=700 700w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Massager_148.jpg?v=1675889383&amp;width=800 800w, //www.byeflakes.com/cdn/shop/files/220823_MP_FLAKES_PDP_Hand_Massager_148.jpg?v=1675889383&amp;width=900 900w" width="800" sizes="(min-width: 769px) 900px, 500px" class="hover-image img-fill">
+              
+              <div class="product-grid__header">
+                <h2 class="product-grid__title gt-30">Scalp Brush</h2>
+                <p class="product-grid__info bg-14 bg-14--caps"></p>
+              </div>
+              <div class="product-grid__image">
+                
+                  
+                  <img src="//www.byeflakes.com/cdn/shop/files/product-brush.png?v=1675875153&amp;width=500" alt="" srcset="//www.byeflakes.com/cdn/shop/files/product-brush.png?v=1675875153&amp;width=200 200w, //www.byeflakes.com/cdn/shop/files/product-brush.png?v=1675875153&amp;width=300 300w, //www.byeflakes.com/cdn/shop/files/product-brush.png?v=1675875153&amp;width=400 400w, //www.byeflakes.com/cdn/shop/files/product-brush.png?v=1675875153&amp;width=500 500w" width="990" sizes="(min-width: 769px) 500px, 200px">
+                
+              </div>
+              <div class="product-grid__bottom">
+                
+                  <a href="/products/flakes-complete-bundle" class="product-grid__button button">Shop Now</a>
+                
+              </div>
+            </div>
+          </div>
+        
+      </div>
+      <div class="product-grid__pagination swiper-pagination hide-desktop"></div>
+    </div>
+  </div>
+</section>
+
+
+
+</div>
+    </main>
+
+    
+    <div id="shopify-section-footer" class="shopify-section"><footer class="footer">
+  <div class="page-width">
+    <div class="footer__top">
+
+      
+        <div class="footer__block">
+          <h2 class="footer__heading bg-18 caps">Shop</h2>
+
+          <ul class="footer__menu list-unstyled">
+            
+              <li>
+                <a href="/products/flakes-complete-bundle" class="footer__menu-link bg-16">
+                  Flakes Complete Bundle
+                </a>
+              </li>
+            
+          </ul>
+        </div>
+      
+        <div class="footer__block">
+          <h2 class="footer__heading bg-18 caps">Company</h2>
+
+          <ul class="footer__menu list-unstyled">
+            
+              <li>
+                <a href="/pages/about" class="footer__menu-link bg-16 footer__menu-link--active">
+                  About Us
+                </a>
+              </li>
+            
+              <li>
+                <a href="/pages/faq" class="footer__menu-link bg-16">
+                  FAQ / Contact Us
+                </a>
+              </li>
+            
+          </ul>
+        </div>
+      
+
+      <div class="footer__social">
+        <div class="footer__block">
+          <h2 class="footer__heading bg-18 caps">Social</h2>
+          
+
+<ul class="list list-social list-unstyled list-social--text" role="list">
+  
+    <li class="list-social__item">
+      <a href="https://www.instagram.com/byeflakes/" class="link link--text list-social__link" aria-describedby="a11y-external-message">
+        
+    <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-instagram" viewBox="0 0 18 18">
+      <path fill="currentColor" d="M8.77 1.58c2.34 0 2.62.01 3.54.05.86.04 1.32.18 1.63.3.41.17.7.35 1.01.66.3.3.5.6.65 1 .12.32.27.78.3 1.64.05.92.06 1.2.06 3.54s-.01 2.62-.05 3.54a4.79 4.79 0 01-.3 1.63c-.17.41-.35.7-.66 1.01-.3.3-.6.5-1.01.66-.31.12-.77.26-1.63.3-.92.04-1.2.05-3.54.05s-2.62 0-3.55-.05a4.79 4.79 0 01-1.62-.3c-.42-.16-.7-.35-1.01-.66-.31-.3-.5-.6-.66-1a4.87 4.87 0 01-.3-1.64c-.04-.92-.05-1.2-.05-3.54s0-2.62.05-3.54c.04-.86.18-1.32.3-1.63.16-.41.35-.7.66-1.01.3-.3.6-.5 1-.65.32-.12.78-.27 1.63-.3.93-.05 1.2-.06 3.55-.06zm0-1.58C6.39 0 6.09.01 5.15.05c-.93.04-1.57.2-2.13.4-.57.23-1.06.54-1.55 1.02C1 1.96.7 2.45.46 3.02c-.22.56-.37 1.2-.4 2.13C0 6.1 0 6.4 0 8.77s.01 2.68.05 3.61c.04.94.2 1.57.4 2.13.23.58.54 1.07 1.02 1.56.49.48.98.78 1.55 1.01.56.22 1.2.37 2.13.4.94.05 1.24.06 3.62.06 2.39 0 2.68-.01 3.62-.05.93-.04 1.57-.2 2.13-.41a4.27 4.27 0 001.55-1.01c.49-.49.79-.98 1.01-1.56.22-.55.37-1.19.41-2.13.04-.93.05-1.23.05-3.61 0-2.39 0-2.68-.05-3.62a6.47 6.47 0 00-.4-2.13 4.27 4.27 0 00-1.02-1.55A4.35 4.35 0 0014.52.46a6.43 6.43 0 00-2.13-.41A69 69 0 008.77 0z"/>
+      <path fill="currentColor" d="M8.8 4a4.5 4.5 0 100 9 4.5 4.5 0 000-9zm0 7.43a2.92 2.92 0 110-5.85 2.92 2.92 0 010 5.85zM13.43 5a1.05 1.05 0 100-2.1 1.05 1.05 0 000 2.1z">
+    </svg>    
+
+  
+        <span class="">Instagram</span>
+      </a>
+    </li>
+  
+  
+    <li class="list-social__item">
+      <a href="https://www.facebook.com/byeflakes" class="link link--text list-social__link" aria-describedby="a11y-external-message">
+        
+    <svg aria-hidden="true" focusable="false" role="presentation" class="icon icon-facebook" viewBox="0 0 18 18">
+      <path fill="currentColor" d="M16.42.61c.27 0 .5.1.69.28.19.2.28.42.28.7v15.44c0 .27-.1.5-.28.69a.94.94 0 01-.7.28h-4.39v-6.7h2.25l.31-2.65h-2.56v-1.7c0-.4.1-.72.28-.93.18-.2.5-.32 1-.32h1.37V3.35c-.6-.06-1.27-.1-2.01-.1-1.01 0-1.83.3-2.45.9-.62.6-.93 1.44-.93 2.53v1.97H7.04v2.65h2.24V18H.98c-.28 0-.5-.1-.7-.28a.94.94 0 01-.28-.7V1.59c0-.27.1-.5.28-.69a.94.94 0 01.7-.28h15.44z">
+    </svg>
+    
+  
+        <span class="">Facebook</span>
+      </a>
+    </li>
+  
+  
+  
+  
+  
+  
+  
+</ul>
+        </div>
+      </div>
+
+      <div class="footer__support">
+        <div class="footer__block">
+          <h2 class="footer__heading bg-18 caps">Support</h2>
+          <p class="footer__text bg-16"><a href="mailto:hello@byeflakes.com">hello@byeflakes.com</a></p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__logo">
+      <svg xmlns="http://www.w3.org/2000/svg" width="1361" height="393" viewBox="0 0 1361 393" fill="none">
+        <path d="M0 0V386.345H52.546V226.061H243.828V180.32H52.546V45.3634H256.681V0H0Z" fill="white" fill-opacity="0.06"/>
+        <path d="M342.117 0H292.595V386.345H342.117V0Z" fill="white" fill-opacity="0.06"/>
+        <path d="M552.296 261.594V253.277L494.458 263.862C449.094 272.557 428.681 286.544 428.681 313.384C428.681 339.846 448.716 354.589 475.556 354.589C520.542 354.967 552.296 316.03 552.296 261.594ZM601.44 213.962V385.965H554.942V337.578C537.175 372.356 506.933 391.636 466.105 391.636C414.694 391.636 378.781 360.637 378.781 312.628C378.781 268.398 407.889 241.558 476.312 228.705L551.918 214.34C550.406 172.001 524.322 146.295 483.873 146.295C443.046 146.295 419.986 167.843 408.645 207.914L369.33 196.573C379.915 141.003 424.522 102.822 486.897 102.822C556.832 102.822 601.44 147.429 601.44 213.962Z" fill="white" fill-opacity="0.06"/>
+        <path d="M635.086 0V386.345H684.608V305.069L740.934 246.097L825.612 386.345H882.695L775.335 211.318L873.622 109.25H811.625L684.608 241.56V0H635.086Z" fill="white" fill-opacity="0.06"/>
+        <path d="M914.063 220.065H1075.86C1072.08 174.323 1042.59 142.191 997.985 142.191C953 142.569 918.977 173.945 914.063 220.065ZM1121.98 259.002H912.173C915.575 319.864 956.402 351.241 1003.28 351.241C1039.57 351.241 1068.3 331.961 1084.93 302.853L1118.58 323.645C1096.65 364.094 1055.82 392.068 1002.14 392.068C925.404 392.068 863.785 336.498 863.785 248.417C863.785 162.226 920.489 102.876 999.119 102.876C1083.42 102.876 1130.3 172.055 1121.98 259.002Z" fill="white" fill-opacity="0.06"/>
+        <path d="M1139 311.873L1177.18 298.642C1187.76 332.287 1213.47 352.7 1252.78 352.7C1290.97 352.7 1314.4 336.823 1314.4 312.251C1314.4 241.182 1151.09 302.423 1151.09 184.1C1151.09 133.822 1193.43 102.445 1255.43 102.445C1304.95 102.445 1340.86 128.907 1352.58 170.869L1313.27 184.1C1303.82 157.638 1283.4 140.626 1252.03 140.626C1218.38 140.626 1196.84 156.125 1196.84 179.941C1196.84 252.901 1360.9 190.904 1360.9 307.337C1360.9 358.749 1316.29 391.637 1249.38 391.637C1191.92 391.637 1150.72 363.285 1139 311.873Z" fill="white" fill-opacity="0.06"/>
+      </svg>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__bottom-item">2026 Flakes. All Rights Reserved</p>
+      <div class="footer__bottom-right">
+        <a href="/pages/terms-of-service" class="footer__bottom-item">Terms of Service</a>
+        <a href="/pages/privacy-policy" class="footer__bottom-item">Privacy Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+</div>
+
+    <ul hidden>
+      <li id="a11y-refresh-page-message">Choosing a selection results in a full page refresh.</li>
+    </ul>
+
+    
+
+    
+    
+    <script>
+      window.shopUrl = 'https://www.byeflakes.com';
+      window.routes = {
+        cart_add_url: '/cart/add',
+        cart_change_url: '/cart/change',
+        cart_update_url: '/cart/update',
+        predictive_search_url: '/search/suggest'
+      };
+
+      window.cartStrings = {
+        error: `There was an error while updating your cart. Please try again.`,
+        quantityError: `You can only add [quantity] of this item to your cart.`
+      }
+
+      window.variantStrings = {
+        addToCart: `Add to cart`,
+        soldOut: `Sold out`,
+        unavailable: `Unavailable`,
+      }
+
+      window.accessibilityStrings = {
+        shareSuccess: `Link copied to clipboard`,
+      }
+    </script>
+    <script type="text/javascript" async="true" src="https://scripts.juniphq.com/v1/junip_shopify.js"></script>
+    <span
+  class="junip-store-key"
+  data-store-key="ZyUitqbKvZTnQSXsx9juhrut"
+  data-onsite-enabled="true"
+  data-review-count-enabled="true"
+  data-star-color="#EE5E3E"
+  data-star-template-url="https://api.juniphq.com/images/star_options/2/template">
+</span>
+
+    
+    <script async type="text/javascript" src="https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=VPTjd9"></script>
+    <script type="text/javascript" src="https://s.skimresources.com/js/236641X1719572.skimlinks.js"></script>
+
+    
+    
+  <div id="shopify-block-AVElYbHJnemxjbVVrN__10840395464443086010" class="shopify-block shopify-app-block">
+
+
+<script>
+  console.log("[Alia app extension] v1.0.5");
+
+  const BACKEND_URL = "https://backend.alia-prod.com";
+
+  window.ALIA_SHOPIFY_EXTENSION_INFO = {
+    customerID: "",
+    country: "US",
+    market: "us",
+    language: "en"
+  }
+
+  if (document.readyState !== "loading") {
+    initAlia();
+  } else {
+    document.addEventListener("DOMContentLoaded", () => initAlia(), { once: true });
+  }
+
+  async function initAlia() {
+    if (window.Shopify.designMode) {
+      console.log("[Alia app extension] Not showing in Shopify theme editor");
+      return;
+    }
+    const url = BACKEND_URL + "/public/launcher.js?shop=byeflakes.myshopify.com";
+    const script = document.createElement("script");
+    script.src = url;
+    script.async = true;
+    document.head.appendChild(script);
+  }
+</script>
+
+</div><div id="shopify-block-AYU1uNGdwRjVma1l1U__16017602894386113438" class="shopify-block shopify-app-block"><!-- BEGIN app snippet: junip-store-key --><span
+  class="junip-store-key"
+  data-supports-theme-extensions="true"
+  data-shopify-preview-mode="true"
+  data-store-key="ZyUitqbKvZTnQSXsx9juhrut"
+  data-onsite-enabled="true"
+  data-review-count-enabled="true"
+  data-star-color="#EE5E3E"
+  data-star-template-url="https://api.juniphq.com/images/star_options/2/template">
+</span>
+<!-- END app snippet -->
+
+
+</div><script src="https://cdn.shopify.com/storefront/standard-actions.js" type="module" data-source-attribution="shopify.standard_actions"></script>
+</body>
+</html>
