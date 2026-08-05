@@ -1,0 +1,143 @@
+{% comment %}
+  LP Engine — Listicle archetype skeleton.
+  Per-page copy: replace every [BRACKETED] token. Brand tokens: fill :root vars from brand.md.
+  Buy box: set VARIANT_ID / SELLING_PLAN_ID numeric ids from catalog.json.
+  This file is generated per page as sections/lp-{slug}.liquid — it is self-contained.
+{% endcomment %}
+
+<div id="lp-root">
+  <style>
+    #lp-root {
+      /* ===== BRAND TOKENS (from brands/{brand}/brand.md) ===== */
+      --lp-accent: [#EE5E3E];
+      --lp-accent-2: [#00B0B9];
+      --lp-bg: [#F2F1EC];
+      --lp-text: [#0C2340];
+      --lp-radius: [6px];
+      --lp-font-body: ['banana-grotesk', system-ui, sans-serif];
+      --lp-font-display: ['gt-alpina', Georgia, serif];
+      /* ======================================================= */
+      font-family: var(--lp-font-body);
+      color: var(--lp-text);
+      background: var(--lp-bg);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    #lp-root * { box-sizing: border-box; margin: 0; }
+    #lp-root img { max-width: 100%; height: auto; display: block; border-radius: var(--lp-radius); }
+    #lp-root .lp-wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+    #lp-root .lp-bar { background: var(--lp-text); color: var(--lp-bg); text-align: center; padding: 10px 16px; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+    #lp-root .lp-hero { padding: 32px 0 24px; text-align: center; }
+    #lp-root .lp-hero h1 { font-family: var(--lp-font-display); font-size: clamp(30px, 7vw, 44px); line-height: 1.12; margin-bottom: 12px; }
+    #lp-root .lp-hero p.lp-sub { font-size: 18px; opacity: .85; margin-bottom: 14px; }
+    #lp-root .lp-stars { color: var(--lp-accent); font-size: 15px; font-weight: 600; margin-bottom: 18px; }
+    #lp-root .lp-reason { padding: 26px 0; border-top: 1px solid color-mix(in srgb, var(--lp-text) 12%, transparent); }
+    #lp-root .lp-reason h2 { font-family: var(--lp-font-display); font-size: 24px; line-height: 1.2; margin-bottom: 10px; }
+    #lp-root .lp-reason h2 .lp-num { color: var(--lp-accent); }
+    #lp-root .lp-reason p { margin-bottom: 14px; font-size: 16.5px; }
+    #lp-root .lp-offer { background: #fff; border-radius: calc(var(--lp-radius) * 2); padding: 24px; margin: 30px 0; text-align: center; box-shadow: 0 4px 24px rgb(0 0 0 / 7%); }
+    #lp-root .lp-price { font-size: 26px; font-weight: 700; margin: 10px 0 2px; }
+    #lp-root .lp-compare { text-decoration: line-through; opacity: .5; font-weight: 400; font-size: 19px; margin-left: 8px; }
+    #lp-root .lp-cta { display: block; width: 100%; padding: 18px 24px; margin-top: 14px; background: var(--lp-accent); color: var(--lp-bg); font-family: var(--lp-font-body); font-size: 17px; font-weight: 700; border: 0; border-radius: var(--lp-radius); cursor: pointer; text-align: center; text-decoration: none; }
+    #lp-root .lp-cta:hover { filter: brightness(1.06); }
+    #lp-root .lp-guarantee { font-size: 13.5px; opacity: .7; margin-top: 10px; }
+    #lp-root .lp-review { background: #fff; border-radius: var(--lp-radius); padding: 18px; margin: 12px 0; font-size: 15.5px; }
+    #lp-root .lp-review .lp-name { font-weight: 700; font-size: 13.5px; margin-top: 8px; opacity: .75; }
+    #lp-root details { background: #fff; border-radius: var(--lp-radius); padding: 14px 18px; margin: 8px 0; }
+    #lp-root details summary { font-weight: 700; cursor: pointer; font-size: 15.5px; }
+    #lp-root details p { padding-top: 10px; font-size: 15px; }
+    #lp-root .lp-sticky { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); display: flex; gap: 12px; align-items: center; box-shadow: 0 -4px 16px rgb(0 0 0 / 10%); z-index: 50; transform: translateY(110%); transition: transform .25s; }
+    #lp-root .lp-sticky.lp-show { transform: none; }
+    #lp-root .lp-sticky .lp-cta { margin: 0; padding: 14px 18px; flex: 1; }
+    #lp-root .lp-sticky .lp-sticky-price { font-weight: 700; font-size: 16px; white-space: nowrap; }
+    #lp-root .lp-section-title { font-family: var(--lp-font-display); font-size: 26px; text-align: center; margin: 34px 0 8px; }
+    @media (min-width: 768px) {
+      #lp-root .lp-hero { padding-top: 48px; }
+      #lp-root .lp-reason { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+      #lp-root .lp-reason:nth-child(even) .lp-reason-img { order: -1; }
+    }
+  </style>
+
+  <div class="lp-bar">[OFFER VERBATIM — e.g. END DANDRUFF &amp; GET 30% OFF + FREE SHIPPING]</div>
+
+  <header class="lp-hero lp-wrap">
+    <h1>[N] Reasons [AUDIENCE] Are Switching To [PRODUCT]</h1>
+    <p class="lp-sub">[MECHANISM PROMISE — one sentence, the angle's payoff]</p>
+    <div class="lp-stars">★★★★★ [REVIEW COUNT]+ verified reviews</div>
+    <img src="[HERO IMAGE URL]&width=1200" alt="[PRODUCT]" width="1200" height="800">
+  </header>
+
+  <main class="lp-wrap">
+    {% comment %} Repeat .lp-reason 5-7x. Reason 1 = the angle's pain point verbatim. {% endcomment %}
+    <section class="lp-reason">
+      <div>
+        <h2><span class="lp-num">1.</span> [CLAIM — benefit-first, scannable alone]</h2>
+        <p>[PROOF — ingredient / stat / authority / review quote. 2-3 sentences, grade-6 reading level.]</p>
+      </div>
+      <img class="lp-reason-img" src="[IMAGE URL]&width=800" alt="" width="800" height="600" loading="lazy">
+    </section>
+
+    <section class="lp-offer" id="lp-buy">
+      <img src="[PRODUCT IMAGE URL]&width=800" alt="[PRODUCT]" width="800" height="600" style="margin:0 auto 8px;max-width:320px">
+      <h2 class="lp-section-title" style="margin:6px 0">[PRODUCT NAME]</h2>
+      <div class="lp-price">$[PRICE]<span class="lp-compare">$[COMPARE AT]</span></div>
+      <div style="font-size:14.5px;opacity:.8">[OFFER RESTATED — identical wording to the bar]</div>
+      <button class="lp-cta" data-lp-atc data-variant="[VARIANT_ID]" data-selling-plan="[SELLING_PLAN_ID or empty]">
+        [CTA — OUTCOME VERB, e.g. End The Flakes]
+      </button>
+      <div class="lp-guarantee">[GUARANTEE / SHIPPING LINE — only if verified in brand.md]</div>
+    </section>
+
+    <h2 class="lp-section-title">Real reviews. Real scalps.</h2>
+    <section>
+      {% comment %} 3-5 verbatim reviews from brand.md/reference — keep texture, keep typos. {% endcomment %}
+      <div class="lp-review">"[REVIEW VERBATIM]"<div class="lp-name">— [NAME], Verified Buyer</div></div>
+    </section>
+
+    <h2 class="lp-section-title">Questions, answered</h2>
+    <section style="padding-bottom:110px">
+      <details><summary>[TOP OBJECTION AS QUESTION]</summary><p>[ANSWER]</p></details>
+    </section>
+  </main>
+
+  <div class="lp-sticky" data-lp-sticky>
+    <div class="lp-sticky-price">$[PRICE] <span class="lp-compare" style="font-size:13px">$[COMPARE AT]</span></div>
+    <button class="lp-cta" data-lp-atc data-variant="[VARIANT_ID]" data-selling-plan="[SELLING_PLAN_ID or empty]">[SHORT CTA]</button>
+  </div>
+
+  <script>
+    (function () {
+      var offer = document.getElementById('lp-buy');
+      var sticky = document.querySelector('[data-lp-sticky]');
+      new IntersectionObserver(function (entries) {
+        sticky.classList.toggle('lp-show', !entries[0].isIntersecting && window.scrollY > 400);
+      }, { threshold: 0 }).observe(offer);
+
+      document.querySelectorAll('[data-lp-atc]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btn.disabled = true; btn.textContent = 'Adding…';
+          var item = { id: Number(btn.dataset.variant), quantity: 1 };
+          if (btn.dataset.sellingPlan) item.selling_plan = Number(btn.dataset.sellingPlan);
+          fetch('/cart/add.js', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ items: [item] })
+          }).then(function (r) {
+            if (!r.ok) throw new Error('cart');
+            window.location.href = '/checkout';
+          }).catch(function () {
+            btn.disabled = false; btn.textContent = 'Try again';
+          });
+        });
+      });
+    })();
+  </script>
+</div>
+
+{% schema %}
+{
+  "name": "LP Listicle",
+  "settings": [],
+  "presets": []
+}
+{% endschema %}

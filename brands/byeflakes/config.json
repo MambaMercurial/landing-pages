@@ -1,0 +1,10 @@
+{
+  "brand": "byeflakes",
+  "displayName": "Flakes",
+  "storeDomain": "byeflakes.myshopify.com",
+  "primaryDomain": "https://www.byeflakes.com",
+  "shopId": 66591064385,
+  "liveThemeIdAtAudit": 183732109633,
+  "auditDate": "2026-08-05",
+  "notes": "Theme id must be re-queried at push time (push-page.mjs does this); value here is a reference from the audit only. No secrets in this file — token lives in .env."
+}
