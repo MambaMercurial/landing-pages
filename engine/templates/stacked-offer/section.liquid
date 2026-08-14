@@ -1,0 +1,117 @@
+{% comment %}
+  LP Engine — Stacked-offer archetype skeleton (Obvi-style PDP-as-LP chassis).
+  Per-page copy: replace every [BRACKETED] token. Brand tokens from brand.md.
+  3-tier buy box: catalog variants only. Selling plan on data-selling-plan only.
+{% endcomment %}
+
+<div id="lp-root">
+  <style>
+    #lp-root {
+      --lp-accent: #EE5E3E;
+      --lp-accent-2: #00B0B9;
+      --lp-bg: #F2F1EC;
+      --lp-text: #0C2340;
+      --lp-royal: #0B2F48;
+      --lp-aqua: #71E9F1;
+      --lp-gray: #E8E7E3;
+      --lp-radius: 6px;
+      --lp-font-body: 'banana-grotesk', system-ui, sans-serif;
+      --lp-font-display: 'gt-alpina', Georgia, serif;
+      font-family: var(--lp-font-body);
+      color: var(--lp-text);
+      background: var(--lp-bg);
+      line-height: 1.5;
+    }
+    #lp-root * { box-sizing: border-box; margin: 0; }
+    #lp-root img { max-width: 100%; height: auto; display: block; }
+    #lp-root .lp-bar { background: var(--lp-text); color: var(--lp-bg); text-align: center; padding: 10px 16px; font-size: 13px; font-weight: 600; }
+    #lp-root .lp-bar-sticky { position: sticky; top: 0; z-index: 40; }
+    #lp-root .lp-stack-hero { display: flex; flex-direction: column; background: var(--lp-royal); color: var(--lp-bg); padding: 28px 20px 36px; gap: 22px; }
+    #lp-root .lp-stack-copy h1 { font-family: var(--lp-font-display); font-size: clamp(30px, 7vw, 46px); line-height: 1.1; color: #fff; }
+    #lp-root .lp-stack-copy h1 .lp-accent { color: var(--lp-accent); }
+    #lp-root .lp-cta { display: block; width: 100%; padding: 18px 24px; margin-top: 14px; background: var(--lp-accent); color: var(--lp-bg); font-weight: 700; border: 0; border-radius: 6px; cursor: pointer; }
+    #lp-root .lp-wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    #lp-root .lp-grid-3 { display: grid; gap: 10px; margin: 18px 0; }
+    #lp-root .lp-grid-3 > div { background: #fff; border-radius: var(--lp-radius); padding: 16px; }
+    #lp-root .lp-tier { border: 2px solid var(--lp-gray); border-radius: var(--lp-radius); padding: 12px 14px; cursor: pointer; background: #fff; }
+    #lp-root .lp-tier.lp-on { border-color: var(--lp-accent); }
+    #lp-root .lp-tier-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lp-accent); color: var(--lp-bg); border-radius: 100px; padding: 3px 8px; }
+    #lp-root .lp-section-title { font-family: var(--lp-font-display); font-size: 26px; text-align: center; margin: 34px 0 8px; }
+    #lp-root .lp-offer { background: #fff; border-radius: 12px; padding: 24px; margin: 30px 0; text-align: center; }
+    @media (min-width: 900px) {
+      #lp-root .lp-stack-hero { flex-direction: row; align-items: center; padding: 48px 56px; gap: 48px; }
+      #lp-root .lp-stack-visual, #lp-root .lp-stack-copy { width: 50%; }
+      #lp-root .lp-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+    }
+  </style>
+
+  <div class="lp-bar lp-bar-sticky">[OFFER VERBATIM — in the bar]</div>
+
+  <header class="lp-stack-hero">
+    <div class="lp-stack-visual">
+      <img src="[PRODUCT CLUSTER URL]&width=1200" alt="[PRODUCT]" width="1200" height="900">
+      <div class="lp-stack-proof">“[VERBATIM REVIEW]”<div class="lp-name">— [NAME]</div></div>
+    </div>
+    <div class="lp-stack-copy">
+      <div class="lp-stars">★★★★★ 4.39 · 1,524+ reviews</div>
+      <h1>[OUTCOME H1] <span class="lp-accent">[ACCENT PHRASE]</span></h1>
+      <p class="lp-sub">[MECHANISM / OFFER LINE]</p>
+      <a class="lp-cta" href="#lp-buy">[OFFER CTA]</a>
+      <div class="lp-guarantee">Not pleased? Email hello@byeflakes.com.</div>
+    </div>
+  </header>
+
+  <main class="lp-wrap">
+    <div class="lp-grid-3">
+      <div><h3>[BENEFIT 1]</h3><p>[VERIFIED FACT]</p></div>
+      <div><h3>[BENEFIT 2]</h3><p>[VERIFIED FACT]</p></div>
+      <div><h3>[BENEFIT 3]</h3><p>[VERIFIED FACT]</p></div>
+    </div>
+
+    <h2 class="lp-section-title">How it works</h2>
+    <div class="lp-step"><strong>1. [STEP]</strong><p>[PROOF]</p></div>
+    <div class="lp-step"><strong>2. [STEP]</strong><p>[PROOF]</p></div>
+    <div class="lp-step"><strong>3. [STEP]</strong><p>[PROOF]</p></div>
+
+    <section class="lp-offer" id="lp-buy">
+      <h2 class="lp-section-title" style="margin:6px 0">[PRODUCT NAME]</h2>
+      <div class="lp-price">$[PRICE]<span class="lp-compare">$[COMPARE]</span></div>
+      <div>[OFFER RESTATED]</div>
+      <div class="lp-tiers">
+        <div class="lp-tier lp-on" data-variant="[TWO_BOTTLES_ID]" data-selling-plan="[PLAN]" data-price="39" data-compare="49">
+          <span class="lp-tier-badge">SAVE</span>
+          <strong>Two Bottles — $39 <span class="lp-compare">$49</span></strong>
+          <span>Shampoo + conditioner · 60-day</span>
+        </div>
+        <div class="lp-tier" data-variant="[FOUR_BOTTLES_ID]" data-selling-plan="[PLAN]" data-price="68" data-compare="98">
+          <span class="lp-tier-badge">MOST POPULAR</span>
+          <strong>Four Bottles — $68 <span class="lp-compare">$98</span></strong>
+          <span>120-day supply</span>
+        </div>
+        <div class="lp-tier" data-variant="[SYSTEM_ID]" data-selling-plan="[PLAN]" data-price="86" data-compare="124">
+          <span class="lp-tier-badge">BEST VALUE</span>
+          <strong>Complete system — $86 <span class="lp-compare">$124</span></strong>
+          <span>Shampoo + conditioner + Night Shift</span>
+        </div>
+      </div>
+      <button class="lp-cta" data-lp-atc data-variant="[TWO_BOTTLES_ID]" data-selling-plan="[PLAN]">[OFFER CTA]</button>
+      <div class="lp-guarantee">Not pleased? Email hello@byeflakes.com. Skip, modify, or cancel anytime.</div>
+    </section>
+
+    <div class="lp-repeat">
+      <p>[OFFER RESTATED AGAIN]</p>
+      <a class="lp-cta" href="#lp-buy">[OFFER CTA]</a>
+    </div>
+
+    <h2 class="lp-section-title">Questions, answered</h2>
+    <details><summary>[FIRST-PERSON OBJECTION]</summary><p>[ANSWER FROM brand.md / FAQ]</p></details>
+  </main>
+</div>
+
+{% schema %}
+{
+  "name": "LP Stacked Offer",
+  "settings": [],
+  "presets": []
+}
+{% endschema %}

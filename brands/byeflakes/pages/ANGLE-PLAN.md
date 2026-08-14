@@ -76,6 +76,11 @@ Flakes (`facebook.com/byeflakes/`), The Dandruff Guy (`61581533080681`), MaxNoSl
 | `seb-derm-decade` | A decade of seb derm. Then a derm and a better bottle. | Quiz (chronic) | Not in this headline set |
 | `system-routine` | Auto-Renew = Dandruff Free. | Bundle PDP **only** as a 3-tier experiment | **No sub language in the scrape — do not use for winners** |
 | `so-effective` | So effective, we almost feel bad for dandruff. | Site / retarget only | **No 30% in the scrape — do not use for winners** |
+| **`hero-split-home`** | **End Dandruff Forever.** | Homepage format test vs `ten-reasons` | Same Apr 17 cluster; hero-split chassis (not a listicle) |
+| `hero-split-black-shirt` | Wear the black shirt again. | Format test vs `black-shirt` listicle | Confidence / black-shirt UGC |
+| `hero-split-zinc` | 2x more pyrithione zinc than leading brands | Format test vs `2x-zinc-derm` | Winner body line 2 |
+| **`stacked-brush-gwp`** | **20% off + Free Scalp Brush** | Format test vs `gwp-brush-hero` | Offer-led; 3-tier buy box; CTA “Get the free brush” |
+| **`stacked-so-effective`** | **So effective, we almost feel bad for dandruff.** | Site / retarget only | **Only format-variety page that uses 30% + free shipping** |
 
 ## Offer source of truth
 
@@ -97,7 +102,7 @@ Flakes (`facebook.com/byeflakes/`), The Dandruff Guy (`61581533080681`), MaxNoSl
 4. Hair-growth: Scotty ad is scalp/follicles/thinning + 20% → quiz. No minox/fin replacement claims.
 5. `/pages/enddandruff-lp` and `/pages/10-reasons` 404’d Aug 14 2026.
 6. Intelligems 30% vs $39 — site only.
-7. Advertorial / hybrid / performance adapted from `listicle/`.
+7. Advertorial / hybrid / performance adapted from `listicle/`. **Format variety (not listicle clones):** `hero-split/` and `stacked-offer/` templates + `hero-split-home`, `hero-split-black-shirt`, `hero-split-zinc`, `stacked-brush-gwp`, `stacked-so-effective`. `stacked-so-effective` is the only format-variety page on the 30% + free shipping site offer.
 8. 25 cards ≠ the full ~350. Beard, itch, timeline, contrarian static may still exist lower in the library — keep those pages; don’t send the proven cluster to them.
 
 ## Doctrine

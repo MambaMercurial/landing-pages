@@ -1,0 +1,105 @@
+{% comment %}
+  LP Engine — Hero-split archetype skeleton (Gruns-style homepage chassis).
+  Per-page copy: replace every [BRACKETED] token. Brand tokens from brand.md.
+  Buy box: VARIANT_ID from catalog.json. Selling plan on data-selling-plan only.
+{% endcomment %}
+
+<div id="lp-root">
+  <style>
+    #lp-root {
+      --lp-accent: #EE5E3E;
+      --lp-accent-2: #00B0B9;
+      --lp-bg: #F2F1EC;
+      --lp-text: #0C2340;
+      --lp-royal: #0B2F48;
+      --lp-gray: #E8E7E3;
+      --lp-radius: 6px;
+      --lp-font-body: 'banana-grotesk', system-ui, sans-serif;
+      --lp-font-display: 'gt-alpina', Georgia, serif;
+      font-family: var(--lp-font-body);
+      color: var(--lp-text);
+      background: var(--lp-bg);
+      line-height: 1.5;
+    }
+    #lp-root * { box-sizing: border-box; margin: 0; }
+    #lp-root img { max-width: 100%; height: auto; display: block; }
+    #lp-root .lp-bar { background: var(--lp-text); color: var(--lp-bg); text-align: center; padding: 10px 16px; font-size: 13px; font-weight: 600; }
+    #lp-root .lp-split { display: flex; flex-direction: column; }
+    #lp-root .lp-split-photo { order: -1; }
+    #lp-root .lp-split-photo img { width: 100%; height: 46vh; object-fit: cover; }
+    #lp-root .lp-split-copy { padding: 28px 22px 36px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+    #lp-root .lp-split-copy h1 { font-family: var(--lp-font-display); font-size: clamp(32px, 8vw, 48px); line-height: 1.08; margin: 0 0 14px; }
+    #lp-root .lp-split-copy h1 .lp-accent { color: var(--lp-accent); }
+    #lp-root .lp-stars { color: var(--lp-accent); font-size: 14.5px; font-weight: 600; margin-bottom: 12px; }
+    #lp-root .lp-cta { display: block; width: 100%; max-width: 440px; padding: 18px 24px; margin-top: 8px; background: var(--lp-accent); color: var(--lp-bg); font-family: var(--lp-font-body); font-size: 17px; font-weight: 700; border: 0; border-radius: 100px; cursor: pointer; }
+    #lp-root .lp-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+    #lp-root .lp-chip { font-size: 11.5px; background: #fff; border-radius: 100px; padding: 7px 12px; }
+    #lp-root .lp-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; width: 100%; max-width: 520px; margin-top: 26px; }
+    #lp-root .lp-stat { background: #fff; border-radius: var(--lp-radius); padding: 12px 8px; }
+    #lp-root .lp-stat strong { display: block; font-family: var(--lp-font-display); font-size: 20px; }
+    #lp-root .lp-wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+    #lp-root .lp-section-title { font-family: var(--lp-font-display); font-size: 26px; text-align: center; margin: 34px 0 8px; }
+    #lp-root .lp-step { background: #fff; border-radius: var(--lp-radius); padding: 14px 16px; margin: 8px 0; }
+    #lp-root .lp-offer { background: #fff; border-radius: 12px; padding: 24px; margin: 30px 0; text-align: center; }
+    #lp-root .lp-sticky { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; padding: 10px 16px; display: flex; gap: 12px; align-items: center; z-index: 50; }
+    @media (min-width: 900px) {
+      #lp-root .lp-split { flex-direction: row; min-height: calc(100vh - 42px); }
+      #lp-root .lp-split-copy { order: 0; width: 50%; justify-content: center; padding: 48px 56px; }
+      #lp-root .lp-split-photo { order: 0; width: 50%; }
+      #lp-root .lp-split-photo img { height: 100%; min-height: calc(100vh - 42px); }
+    }
+  </style>
+
+  <div class="lp-bar" data-lp-bar-rotate="[OFFER]|[OFFER ALT]">[OFFER VERBATIM]</div>
+
+  <div class="lp-split">
+    <div class="lp-split-copy">
+      <img class="lp-logo" src="[LOGO URL]" alt="Flakes" width="184" height="60">
+      <div class="lp-stars">★★★★★ 4.39 · 1,524+ reviews</div>
+      <h1>[HEADLINE] <span class="lp-accent">[LAST PHRASE]</span></h1>
+      <p class="lp-sub">[ONE-SENTENCE MECHANISM]</p>
+      <a class="lp-cta" href="#lp-buy">[OFFER AS CTA — not Shop Now]</a>
+      <div class="lp-chips">
+        <div class="lp-chip">Not pleased? Email hello@byeflakes.com</div>
+        <div class="lp-chip">Skip or cancel anytime</div>
+      </div>
+      <div class="lp-stats">
+        <div class="lp-stat"><strong>[STAT 1]</strong><span>[LABEL]</span></div>
+        <div class="lp-stat"><strong>[STAT 2]</strong><span>[LABEL]</span></div>
+        <div class="lp-stat"><strong>[STAT 3]</strong><span>[LABEL]</span></div>
+      </div>
+    </div>
+    <div class="lp-split-photo">
+      <img src="[LIFESTYLE / PRODUCT-IN-HAND URL]&width=1400" alt="[ALT]" width="1400" height="1600">
+    </div>
+  </div>
+
+  <main class="lp-wrap">
+    <h2 class="lp-section-title">How it works</h2>
+    <div class="lp-step"><strong>1. [STEP]</strong><p>[PROOF]</p></div>
+    <div class="lp-step"><strong>2. [STEP]</strong><p>[PROOF]</p></div>
+    <div class="lp-step"><strong>3. [STEP]</strong><p>[PROOF]</p></div>
+
+    <section class="lp-offer" id="lp-buy">
+      <img src="[PRODUCT IMAGE]&width=800" alt="[PRODUCT]" width="800" height="600" style="margin:0 auto 8px;max-width:320px">
+      <h2 class="lp-section-title" style="margin:6px 0">[PRODUCT NAME]</h2>
+      <div class="lp-price">$[PRICE]<span class="lp-compare">$[COMPARE]</span></div>
+      <div>[OFFER RESTATED — identical to the bar]</div>
+      <button class="lp-cta" data-lp-atc data-variant="[VARIANT_ID]" data-selling-plan="[SELLING_PLAN_ID or TODO on this attribute only]">[OFFER AS CTA]</button>
+      <div class="lp-guarantee">Not pleased? Email hello@byeflakes.com. Skip, modify, or cancel anytime.</div>
+    </section>
+  </main>
+
+  <div class="lp-sticky" data-lp-sticky>
+    <div class="lp-sticky-price">$[PRICE]</div>
+    <button class="lp-cta" data-lp-atc data-variant="[VARIANT_ID]" data-selling-plan="[SELLING_PLAN_ID]">[SHORT OFFER CTA]</button>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "LP Hero Split",
+  "settings": [],
+  "presets": []
+}
+{% endschema %}
