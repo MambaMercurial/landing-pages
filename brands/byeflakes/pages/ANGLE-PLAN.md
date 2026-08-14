@@ -1,75 +1,113 @@
 # ByeFlakes — 20-page angle plan (Aug 2026)
 
-Maps each lander to a **live Meta/Motion angle** (not invented pillars). One page = one pillar. Ad headline language = page H1. Judge later on net-new spend unlocked, not CVR. **Do not publish** (`push-page.mjs` not run).
+One page = one pillar. Ad headline language = page H1. **Do not publish** (`push-page.mjs` not run).
 
-Live account snapshot from the build brief: ~185 active ads, ~27 new creatives/week. Dominant formats: UGC/demo, expert explainer, split screen.
+They are **not using dedicated angle LPs today.** These 20 pages are the missing congruent destinations.
+
+## Primary source: Meta Ad Library (Aug 14 2026)
+
+Public US library, keyword `byeflakes.com`, ~350 results, **first 25 unique cards**, sorted by impressions.
+
+### Destinations they actually use
+
+| Live dest | What hits it | Our replacement |
+|---|---|---|
+| `https://www.byeflakes.com/` or `http://byeflakes.com/` | **Most ads** — blended winner body | **`ten-reasons`** first. Split later: `2x-zinc-derm`, `scent-cedar-mint`, `clean-no-sulfates`, `partner-gifting` |
+| `https://www.byeflakes.com/pages/quiz` | **Learn more** cluster | Presell listicles/advertorials (see table). Hair-loss UGC → **`skip-minox`** |
+| `https://www.byeflakes.com/products/flakes-complete-bundle` | Bundle push **Jul 7+** | **`gwp-brush-hero`** first (offer 1:1). Alt: `2x-zinc-derm`, `two-washes` |
+
+No 30% dest and no subscription dest in this sample. `so-effective` (30%+FS) and `system-routine` (Auto-Renew) stay **off** cold Meta until an ad actually says those words.
+
+### Dominant copy (21 of 25 ads — identical)
+
+> Say goodbye to dandruff and hello to confidence / 2x more pyrithione zinc than leading brands for powerfully effective results / Naturally safe formula with zero harsh ingredients / Smells like a forest, not like a locker room
+
+Headlines/offers in the sample (verbatim):
+
+- **End Dandruff Forever.**
+- **Get 20% Off Today**
+- **Get 20% Off + Free Gift**
+- **20% off + Free Scalp Brush**
+
+**Not in the 25 cards:** 30% off, subscription/Auto-Renew, 30-day money-back. An earlier Motion brief claimed 20%+brush+30-day — unverified vs this scrape. Site-bar 30% remains a *site* offer only.
+
+**GAP:** “End Dandruff Forever.” is the winning H1. FAQ (`reference/faq.html`): dandruff is **treatable, not curable**. `ten-reasons` uses the ad H1 for congruence and states the FAQ in the sub.
+
+### Winner cluster (started Apr 17 2026, still live ~4 months)
+
+Treat as winners. Point **homepage traffic** at `ten-reasons` (H1 = End Dandruff Forever.):
+
+`958263149932549`, `1439689670712990`, `726258757176132`, `940259845468019`, `1430493068824350`, `1589773632080446`, `1571159043982659`, `1710257316627799`
+
+High-reuse creatives:
+
+- `953989024154265` / `965296302755152` — 7 ads (blended body → homepage today → **`ten-reasons`**)
+- `1343850007863715` — 7 ads to **complete-bundle PDP** (Jul 7+) → **`gwp-brush-hero`**
+
+### One distinct hair-loss UGC
+
+Scotty Scheller, `4661713860714901`, Jun 15: scalp care / clogged follicles / thinning. Still **20% off → `/pages/quiz`**. Replace quiz with **`skip-minox`** (same offer, no invented hair-growth, no Night Shift). `hair-loss-scalp` is the buy-box variant only if they want to leave the quiz.
+
+### Whitelist / Spark pages (pair creative, don’t build a 21st LP)
+
+Flakes (`facebook.com/byeflakes/`), The Dandruff Guy (`61581533080681`), MaxNoSleeves, Wellness With Wade (`100063660572175`), Scotty Scheller, Andrew Hill.
+
+## Which of the 20 replaces which dest
+
+| Slug | Chosen H1 (1:1 where the scrape has the line) | Replaces | Ad cluster |
+|---|---|---|---|
+| **`ten-reasons`** | **End Dandruff Forever.** | **Homepage (primary)** + quiz if Learn more | Apr 17 winners + 7-ad reuse `953989024154265` / `965296302755152` |
+| **`gwp-brush-hero`** | **20% off + Free Scalp Brush** | **Bundle PDP (primary)** + homepage offer cards | Jul 7+ `1343850007863715` ×7; “Get 20% Off + Free Gift” |
+| **`skip-minox`** | Clogged follicles. Thinning. Start with the scalp. | **Quiz (primary) for hair-loss UGC** | Scotty `4661713860714901` |
+| `2x-zinc-derm` | 2x more pyrithione zinc than leading brands | Homepage zinc-split **or** bundle PDP | Winner body line 2 |
+| `scent-cedar-mint` | Smells like a forest, not like a locker room. | Homepage scent-split or quiz | Winner body line 4 |
+| `clean-no-sulfates` | Naturally safe formula with zero harsh ingredients | Homepage clean-split or quiz | Winner body line 3 |
+| `partner-gifting` | Say goodbye to dandruff and hello to confidence | Homepage confidence-split or quiz | Winner body line 1; partner UGC / Wade / MaxNoSleeves |
+| `cheaper-than-derm` | Get 20% Off Today | Homepage or quiz when the card is offer-only | “Get 20% Off Today” |
+| `fungus-not-dryness` | You’ve been told dandruff is dryness. It’s a fungus. | Quiz (mechanism presell) | Not a 25-card headline — keep for fungus explainer splits |
+| `oils-feed-fungus` | Your coconut oil is feeding the fungus. | Quiz | Oils line (not in this headline set) |
+| `black-shirt` | Wear the black shirt again. | Quiz or homepage if black-shirt creative is isolated | Confidence-adjacent; not the blended dump |
+| `dont-buy-this` | DON’T BUY THIS SHAMPOO unless you want to wear black shirts. | Homepage **only** for that static | Not in this 25-card pull |
+| `hair-loss-scalp` | I thought I was going bald. It was my scalp. | Quiz **only if** they want a buy box | Same Scotty ad; prefer `skip-minox` |
+| `vs-legacy` | Head & Shoulders masks it. This kills it. | Quiz or homepage if H&S creative is isolated | Not in this headline set |
+| `two-washes` | 2 washes. That’s the first checkpoint. | Bundle PDP if they run a speed ad | Not in this headline set |
+| `itch-scratch` | Stop scratching in the meeting. | Quiz | Not in this headline set |
+| `beard-druff` | Beard-druff is still Malassezia. | Bundle PDP if beard UGC is the ad | Not in this headline set |
+| `seb-derm-decade` | A decade of seb derm. Then a derm and a better bottle. | Quiz (chronic) | Not in this headline set |
+| `system-routine` | Auto-Renew = Dandruff Free. | Bundle PDP **only** as a 3-tier experiment | **No sub language in the scrape — do not use for winners** |
+| `so-effective` | So effective, we almost feel bad for dandruff. | Site / retarget only | **No 30% in the scrape — do not use for winners** |
 
 ## Offer source of truth
 
-| Source | Number | Used? |
+| Source | Number | Used on Meta pages? |
 |---|---|---|
-| `reference/products.json` / `catalog.json` | Two Bottles **$39 sub / $49 one-time**; Four **$68 / compare $98**; +Night Shift **$86 / $124**; brush **$15** | **Yes** |
-| `offers.md` site bar | **30% off + free shipping** | `so-effective` only |
-| Live Meta (Aug 2026) | **20% + free $15 brush + 30-day money-back** | Most cold pages |
-| Brief conflict | Bundle ~$39–$41.50 sub vs ~$49–$84 one-time | **Rejected.** $41.50 / $84 are not in brand files. Flagged in `offers.md` + `catalog.json`. |
+| Ad Library 25-card sample | **20% off + Free Scalp Brush** / Get 20% Off Today / Get 20% Off + Free Gift | **Yes** — bar/box/sticky on cold pages |
+| `catalog.json` | Two Bottles **$39 / $49**; system **$86 / $124**; brush **$15** | Price display only |
+| Site bar / `/pages/so-effective` | 30% + free shipping | `so-effective` only |
+| Earlier Motion brief | 20%+brush+**30-day** | **Not in this scrape.** Dropped from Meta bars. FAQ still: email hello@byeflakes.com |
+| Brief conflict $41.50 / $84 | Not in brand files | Still rejected |
 
-65¢/day = $39 ÷ 60-day Recharge. Not a new price — catalog math.
+65¢/day = $39 ÷ 60-day Recharge (catalog math, not an ad line in this sample).
 
-## Shared gaps (every brief)
+## Shared gaps
 
-1. **`catalog.json` selling plans:** Recharge 60-day numeric IDs are not in the storefront snapshot. Pages wire real **variant** IDs and mark `TODO_SELLING_PLAN_BUNDLE_60DAY`. Run `list-products.mjs` before any push.
-2. **30-day money-back:** live ads say it. `brand.md` lists guarantee terms **UNVERIFIED**. FAQ only: email `hello@byeflakes.com` if not pleased. Pages that pair with those ads restate the ad offer and flag the FAQ.
-3. **Star average:** `brand.md` said unverified; homepage Junip widget in `reference/home.html` is **4.39 / 1,524**. We used the widget.
-4. **Hair-growth:** Night Shift site lines only (“thicker-looking hair,” “shedding down and density up”). No minox/fin replacement claims. Founder 2020 story is on About + FAQ.
-5. **Timeline 2 washes / 2 weeks / 1 month:** from **ads**, not a clinical claim in `brand.md`. `two-washes` says so on-page.
-6. **Partner + beard verbatims:** none in `brand.md` / `reference/`. Do not invent. Mine Junip before scaling those two.
-7. **`/pages/enddandruff-lp` and `/pages/10-reasons`:** 404 as of Aug 14 2026. Structure stolen from homepage + `so-effective` language + `reference/`, not those URLs.
-8. **Intelligems:** 30% bar vs $39 catalog may already be a price test. Coordinate before launch.
-9. **Archetype folders:** only `listicle/` shipped. Advertorial / hybrid / performance **adapted from listicle** (`engine/templates/{advertorial,hybrid,performance}/README.md`).
+1. Selling-plan IDs still `TODO` until `list-products.mjs`.
+2. “Forever” vs FAQ treatable/not curable.
+3. No beard or partner Junip quotes.
+4. Hair-growth: Scotty ad is scalp/follicles/thinning + 20% → quiz. No minox/fin replacement claims.
+5. `/pages/enddandruff-lp` and `/pages/10-reasons` 404’d Aug 14 2026.
+6. Intelligems 30% vs $39 — site only.
+7. Advertorial / hybrid / performance adapted from `listicle/`.
+8. 25 cards ≠ the full ~350. Beard, itch, timeline, contrarian static may still exist lower in the library — keep those pages; don’t send the proven cluster to them.
 
-## The 20
+## Doctrine
 
-| # | Slug | Pillar | Archetype | Offer | Avatar | Catch this ad |
-|---|------|--------|-----------|-------|--------|----------------|
-| 1 | `fungus-not-dryness` | 3 mechanism | 10-reasons advertorial | 20%+brush+30day | H&S cyclers | Fungus not dryness / Malassezia explainer |
-| 2 | `oils-feed-fungus` | 3 oils | Advertorial | Trio+brush | Guys oiling a fungal scalp | Oils/moisturizers feed the fungus |
-| 3 | `2x-zinc-derm` | 3 dose | Hybrid | 20%+brush | “Nothing works” | 2% = 2× drugstore / Dr. Bobby Buka |
-| 4 | `black-shirt` | 1 | Listicle | 20%+brush+30day | Retired dark shirts | Black shirts / wear dark clothes again |
-| 5 | `dont-buy-this` | 1 contrarian | Hybrid | 20%+brush | Static clickers | “DON’T BUY THIS SHAMPOO unless you want to wear black shirts” |
-| 6 | `hair-loss-scalp` | 4 | Performance + 3-tier | System+Night Shift | “I thought I was going bald” | Hair loss is a scalp problem |
-| 7 | `skip-minox` | 4 | Listicle | Bundle+brush | Considering minox/fin | Try this before minox/fin (no medical advice) |
-| 8 | `vs-legacy` | 5 | Hybrid comparison | 20%+brush | H&S / Nizoral | Kill vs mask; sulfates make it worse |
-| 9 | `scent-cedar-mint` | 2 | Listicle | 20% | Hate medicinal smell | Cedar-mint vs tar |
-| 10 | `clean-no-sulfates` | 6 | Listicle | 20% | Ingredient buyers | Sulfates / clean formula |
-| 11 | `two-washes` | 10 timeline | Performance | 20%+brush | Fast relief | 2 washes / 2 weeks / 1 month |
-| 12 | `itch-scratch` | 10 itch | Listicle | 20%+brush | Public-scratch shame | Itch / stop scratching |
-| 13 | `beard-druff` | **11 NEW** | Performance | Bundle | Bearded men | Beard-druff UGC |
-| 14 | `partner-gifting` | 8 | Listicle | 20% | She noticed / bought for him | Partner/confidence outdoor-shower UGC |
-| 15 | `seb-derm-decade` | 7 | Advertorial (founder) | 20%+guarantee | 10-year sufferers | Discovery / founder story |
-| 16 | `cheaper-than-derm` | 3 price | Listicle | 20% | Derm-avoidant | 65¢ a day / cheaper than a copay |
-| 17 | `system-routine` | 9 | Performance 3-tier | Sub bundle | Wants a system | Trio + Night Shift system ads |
-| 18 | `gwp-brush-hero` | 9 offer | Performance | **Free brush hero** | Offer testers | GWP-led brush ads (Plofker) |
-| 19 | `ten-reasons` | 3 classic | 10-reasons advertorial | 20%+brush | Cold Meta | Classic 10-reasons / mechanism stack |
-| 20 | `so-effective` | Brand line | Hybrid | **30%+FS** | Warm / retarget | Match live so-effective + site bar |
-
-## Congruence rules for media buying
-
-- Do **not** send a Malassezia explainer to `black-shirt` or `scent-cedar-mint`.
-- Contrarian static → `dont-buy-this` only.
-- Hair-loss UGC → `hair-loss-scalp` (system) or `skip-minox` (presell). Never to `so-effective`.
-- GWP brush creative → `gwp-brush-hero`. If the ad leads 20%+brush, use a 20% page instead (Plofker: match the live offer).
-- Warm/retarget / site-bar creative → `so-effective`.
-- Beard UGC → `beard-druff` only (new pillar 11 in `angles.md`).
-- Advertorials (`fungus-not-dryness`, `oils-feed-fungus`, `seb-derm-decade`, `ten-reasons`): no hard CTA in the first screen (Georgi). Soft mid-link only.
-
-## Doctrine (also in every `brief.md`)
-
-Stuck · Plofker · Georgi (RMBC) · Weische · J for Jacob — full text copied into each brief. Hormozi strip on every page: outcome / proof / timeline / 65¢. Strongest reviews pinned (Kyle “completely gone”, then Colin).
+Stuck · Plofker · Georgi · Weische · Jacob — in every `brief.md`. Hormozi strip on every page. Strongest reviews pinned (Kyle, then Colin).
 
 ## After store access
 
-1. `node engine/scripts/list-products.mjs byeflakes` → replace TODO selling plans.
-2. Confirm 30-day guarantee legal copy with the brand.
-3. Mine Junip for beard + partner verbatims; swap onto those two pages.
-4. Human gate → `push-page.mjs {slug}` as **draft** only.
-5. 48h kill windows per ad-set/page combo.
+1. `list-products.mjs` → selling plans.
+2. Confirm guarantee legal copy (scrape does not prove 30-day).
+3. Mine Junip for beard + partner.
+4. Draft-push **`ten-reasons`** and **`gwp-brush-hero`** first (homepage + PDP replacements for the actual spend).
+5. 48h kill per ad-set/page combo. Winner = net-new spend at target ROAS.

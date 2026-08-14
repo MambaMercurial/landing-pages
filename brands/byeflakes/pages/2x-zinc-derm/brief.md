@@ -1,16 +1,17 @@
 # 2x-zinc-derm — Brief
 
 - **Angle / pillar:** 3 / 2x zinc + Dr. Buka
-- **Offer (verbatim on page ≥3×):** 20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK
+- **Offer (verbatim on page ≥3×):** 20% OFF + FREE SCALP BRUSH
 - **Avatar:** Skeptics who say “nothing works”
 - **Awareness:** Solution-aware, burned
 - **Archetype:** hybrid (listicle + comparison + buy box)
-- **Ad this page is built to catch:** 2% zinc = 2x drugstore / derm-designed (Dr. Bobby Buka)
-- **H1 candidates (from ad language):**
-  1. 2% zinc. That’s 2× the drugstore.
-  2. Derm-designed. 2% pyrithione zinc. Not 1%.
-  3. Dr. Bobby Buka put 2% in the bottle on purpose.
-- **Chosen H1:** #1 (congruence with the mapped live ad)
+- **Ad this page is built to catch:** Winner-cluster line: “2x more pyrithione zinc than leading brands for powerfully effective results”
+- **Replaces this live dest:** Homepage (zinc split) or /products/flakes-complete-bundle (Jul 7+ creative 1343850007863715).
+- **H1 candidates (1:1 from Ad Library / mapped ad language):**
+  1. 2x more pyrithione zinc than leading brands
+  2. 2% zinc. That’s 2× the drugstore.
+  3. End Dandruff Forever.
+- **Chosen H1:** #1 (iron congruence — ad headline language = page H1)
 - **Mechanism spine:** Malassezia fungus feeding on oil — not dryness; 2% pyrithione zinc (2× typical 1%) kills it; MCT conditioner moisturizes without coconut-oil’s buffet.
 - **Buy box:** Complete Bundle variant `44669449994561` @ $39 / $49 unless the page is the Night Shift system (`51041094435137` @ $86 / $124). Selling plan: `TODO_SELLING_PLAN_BUNDLE_60DAY`.
 - **Reviews:** Homepage verbatims only (Kyle, Colin, Roger, Francis). Strongest relevant pinned first. No invented partner/beard quotes.
@@ -30,5 +31,14 @@
 **J for Jacob (@jforjacob):** Hormozi value equation on every page — dream outcome, perceived likelihood (stats/reviews/guarantee), time delay (2 washes / 1 week / 1 month timeline they already use in ads), effort/sacrifice (65¢/day from $39 ÷ 60-day sub, less than a derm copay). Pin the strongest relevant reviews at the top of any review block so they don't shuffle.
 
 
+## Live Ad Library (Aug 14 2026 scrape)
+
+Public US, keyword byeflakes.com, ~350 results, first 25 unique cards, impressions-sorted. **They are not using angle LPs.** Ads go to homepage, `/pages/quiz`, or `/products/flakes-complete-bundle`. This page is a missing congruent dest — see `ANGLE-PLAN.md` for which URL it replaces.
+
+Dominant body (21/25, identical): “Say goodbye to dandruff and hello to confidence / 2x more pyrithione zinc than leading brands for powerfully effective results / Naturally safe formula with zero harsh ingredients / Smells like a forest, not like a locker room.”
+
+Headlines in sample: “End Dandruff Forever.” / “Get 20% Off Today” / “Get 20% Off + Free Gift” / “20% off + Free Scalp Brush.” No 30% and no subscription language in the sample. Winner cluster started Apr 17 2026 (IDs in ANGLE-PLAN).
+
+
 ## Gaps flagged
-See `ANGLE-PLAN.md` (shared) plus page-specific notes in the liquid `lp-todo` / FAQ. Do not invent prices, review counts, or guarantee terms to fill holes.
+See `ANGLE-PLAN.md` (shared) plus page-specific notes in the liquid `lp-todo` / FAQ. Do not invent prices, review counts, or guarantee terms to fill holes. Ad headline “End Dandruff Forever.” is used for congruence only — FAQ: dandruff is treatable, not curable.

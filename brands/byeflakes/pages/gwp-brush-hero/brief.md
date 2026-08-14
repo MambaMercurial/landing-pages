@@ -5,12 +5,13 @@
 - **Avatar:** Offer testers
 - **Awareness:** Solution-aware
 - **Archetype:** performance LP
-- **Ad this page is built to catch:** GWP-led: free $15 brush as the hero offer
-- **H1 candidates (from ad language):**
-  1. Free $15 scalp brush with your first order.
-  2. The noogies-from-an-angel offer
-  3. Don’t come for the discount. Come for the brush.
-- **Chosen H1:** #1 (congruence with the mapped live ad)
+- **Ad this page is built to catch:** Offer headlines in the 25-card sample — exact strings
+- **Replaces this live dest:** **Primary PDP replacement** for Jul 7+ bundle push (creative 1343850007863715, 7 ads) and any “20% + Free Scalp Brush” card now hitting homepage.
+- **H1 candidates (1:1 from Ad Library / mapped ad language):**
+  1. 20% off + Free Scalp Brush
+  2. Get 20% Off + Free Gift
+  3. Get 20% Off Today
+- **Chosen H1:** #1 (iron congruence — ad headline language = page H1)
 - **Mechanism spine:** Malassezia fungus feeding on oil — not dryness; 2% pyrithione zinc (2× typical 1%) kills it; MCT conditioner moisturizes without coconut-oil’s buffet.
 - **Buy box:** Complete Bundle variant `44669449994561` @ $39 / $49 unless the page is the Night Shift system (`51041094435137` @ $86 / $124). Selling plan: `TODO_SELLING_PLAN_BUNDLE_60DAY`.
 - **Reviews:** Homepage verbatims only (Kyle, Colin, Roger, Francis). Strongest relevant pinned first. No invented partner/beard quotes.
@@ -30,5 +31,14 @@
 **J for Jacob (@jforjacob):** Hormozi value equation on every page — dream outcome, perceived likelihood (stats/reviews/guarantee), time delay (2 washes / 1 week / 1 month timeline they already use in ads), effort/sacrifice (65¢/day from $39 ÷ 60-day sub, less than a derm copay). Pin the strongest relevant reviews at the top of any review block so they don't shuffle.
 
 
+## Live Ad Library (Aug 14 2026 scrape)
+
+Public US, keyword byeflakes.com, ~350 results, first 25 unique cards, impressions-sorted. **They are not using angle LPs.** Ads go to homepage, `/pages/quiz`, or `/products/flakes-complete-bundle`. This page is a missing congruent dest — see `ANGLE-PLAN.md` for which URL it replaces.
+
+Dominant body (21/25, identical): “Say goodbye to dandruff and hello to confidence / 2x more pyrithione zinc than leading brands for powerfully effective results / Naturally safe formula with zero harsh ingredients / Smells like a forest, not like a locker room.”
+
+Headlines in sample: “End Dandruff Forever.” / “Get 20% Off Today” / “Get 20% Off + Free Gift” / “20% off + Free Scalp Brush.” No 30% and no subscription language in the sample. Winner cluster started Apr 17 2026 (IDs in ANGLE-PLAN).
+
+
 ## Gaps flagged
-See `ANGLE-PLAN.md` (shared) plus page-specific notes in the liquid `lp-todo` / FAQ. Do not invent prices, review counts, or guarantee terms to fill holes.
+See `ANGLE-PLAN.md` (shared) plus page-specific notes in the liquid `lp-todo` / FAQ. Do not invent prices, review counts, or guarantee terms to fill holes. Ad headline “End Dandruff Forever.” is used for congruence only — FAQ: dandruff is treatable, not curable.

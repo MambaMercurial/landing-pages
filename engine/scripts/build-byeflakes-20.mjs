@@ -11,17 +11,25 @@ import {
 } from './_lp-kit.mjs';
 
 const ROOT = join(import.meta.dirname, '../../brands/byeflakes/pages');
-const OFFER_20 = 'END DANDRUFF · 20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK';
-const OFFER_20_SHORT = '20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK';
+const OFFER_20 = '20% OFF + FREE SCALP BRUSH';
+const OFFER_20_SHORT = '20% OFF + FREE SCALP BRUSH';
 const OFFER_30 = 'END DANDRUFF & GET 30% OFF + FREE SHIPPING';
-const OFFER_GWP = 'FREE $15 SCALP BRUSH WITH YOUR FIRST ORDER';
-const OFFER_TRIO = 'SHAMPOO + MCT CONDITIONER + FREE $15 SCALP BRUSH';
-const OFFER_SYS = 'COMPLETE SYSTEM: SHAMPOO + CONDITIONER + NIGHT SHIFT + BRUSH';
-const OFFER_20_ONLY = 'END DANDRUFF · 20% OFF';
+const OFFER_GWP = '20% OFF + FREE SCALP BRUSH';
+const OFFER_TRIO = '20% OFF + FREE SCALP BRUSH';
+const OFFER_SYS = '20% OFF + FREE SCALP BRUSH';
+const OFFER_20_ONLY = 'GET 20% OFF TODAY';
 const CTA = 'End the flakes';
 const STARS = '★★★★★ 4.39 · 1,524+ verified reviews';
-const GUAR_AD = 'Ads: 30-day money-back. FAQ: email hello@byeflakes.com if you’re not pleased. Ships every 60 days; skip/cancel anytime.';
+const GUAR_AD = 'Ad Library sample (Aug 14): 20% off + free scalp brush. No 30-day line in that 25-card pull. FAQ: email hello@byeflakes.com if you’re not pleased.';
 const GUAR_FAQ = 'Not pleased? Email hello@byeflakes.com. Ships every 60 days; skip, modify, or cancel anytime.';
+const ADLIB = `## Live Ad Library (Aug 14 2026 scrape)
+
+Public US, keyword byeflakes.com, ~350 results, first 25 unique cards, impressions-sorted. **They are not using angle LPs.** Ads go to homepage, \`/pages/quiz\`, or \`/products/flakes-complete-bundle\`. This page is a missing congruent dest — see \`ANGLE-PLAN.md\` for which URL it replaces.
+
+Dominant body (21/25, identical): “Say goodbye to dandruff and hello to confidence / 2x more pyrithione zinc than leading brands for powerfully effective results / Naturally safe formula with zero harsh ingredients / Smells like a forest, not like a locker room.”
+
+Headlines in sample: “End Dandruff Forever.” / “Get 20% Off Today” / “Get 20% Off + Free Gift” / “20% off + Free Scalp Brush.” No 30% and no subscription language in the sample. Winner cluster started Apr 17 2026 (IDs in ANGLE-PLAN).
+`;
 const PLAN = V.plan;
 const DEFAULT_BUY = {
   productName: 'Flakes Complete Bundle',
@@ -171,10 +179,11 @@ add({
   awareness: 'Problem-aware',
   h1s: [
     'You’ve been told dandruff is dryness. It’s a fungus.',
-    'It’s not a dry scalp. It’s Malassezia.',
-    'Stop moisturizing a fungal problem.',
+    'End Dandruff Forever.',
+    '2x more pyrithione zinc than leading brands',
   ],
-  ad: 'Fungus not dryness / Malassezia expert explainer + UGC',
+  ad: 'Winner-cluster body (2x zinc) when they split off the fungus line; else Learn-more vs quiz',
+  replaces: '/pages/quiz (Learn more) — mechanism presell. Not the Apr 17 homepage dump (that’s ten-reasons).',
 }, renderAdvertorial({
   slug: 'fungus-not-dryness',
   bar: OFFER_20,
@@ -227,7 +236,8 @@ add({
     'Moisturizer is a buffet for Malassezia.',
     'Stop oiling a yeast problem.',
   ],
-  ad: 'Oils and moisturizers feed the fungus',
+  ad: 'Oils/moisturizers feed the fungus (split from winner body, not in 25-card headlines)',
+  replaces: '/pages/quiz (Learn more) — oils mechanism advertorial.',
 }, renderAdvertorial({
   slug: 'oils-feed-fungus',
   bar: OFFER_TRIO,
@@ -271,16 +281,17 @@ add({
   avatar: 'Skeptics who say “nothing works”',
   awareness: 'Solution-aware, burned',
   h1s: [
+    '2x more pyrithione zinc than leading brands',
     '2% zinc. That’s 2× the drugstore.',
-    'Derm-designed. 2% pyrithione zinc. Not 1%.',
-    'Dr. Bobby Buka put 2% in the bottle on purpose.',
+    'End Dandruff Forever.',
   ],
-  ad: '2% zinc = 2x drugstore / derm-designed (Dr. Bobby Buka)',
+  ad: 'Winner-cluster line: “2x more pyrithione zinc than leading brands for powerfully effective results”',
+  replaces: 'Homepage (zinc split) or /products/flakes-complete-bundle (Jul 7+ creative 1343850007863715).',
 }, renderHybrid({
   slug: '2x-zinc-derm',
   bar: OFFER_20,
-  kicker: '2% — not the 1% you already tried',
-  h1: '2% zinc. That’s 2× the drugstore.',
+  kicker: '2x more than leading brands',
+  h1: '2x more pyrithione zinc than leading brands',
   sub: 'Designed with Dr. Bobby Buka. Feared by dandruff. The dose is the difference.',
   hero: IMG.bundle,
   heroAlt: 'Complete Bundle',
@@ -323,10 +334,11 @@ add({
   awareness: 'Problem-aware',
   h1s: [
     'Wear the black shirt again.',
-    '7 reasons the flakes on your shoulders aren’t a style choice',
-    'Dark clothes are not the problem. The fungus is.',
+    'Say goodbye to dandruff and hello to confidence',
+    'End Dandruff Forever.',
   ],
-  ad: 'Black shirts / wear dark clothes again',
+  ad: 'Black-shirt / confidence UGC; winner-body “hello to confidence” split',
+  replaces: '/pages/quiz (Learn more) or homepage if they isolate black-shirt creative.',
 }, renderListicle({
   slug: 'black-shirt',
   bar: OFFER_20,
@@ -368,7 +380,8 @@ add({
     'Don’t buy this unless you’re done lint-rolling your collar.',
     'Not for people who like flakes on navy.',
   ],
-  ad: 'Contrarian static: “DON’T BUY THIS SHAMPOO unless you want to wear black shirts”',
+  ad: 'Contrarian static (not in this 25-card pull — keep for when that creative is live)',
+  replaces: 'Homepage only if that static is the ad. Do not use for the Apr 17 winner cluster.',
 }, renderHybrid({
   slug: 'dont-buy-this',
   bar: OFFER_20,
@@ -412,10 +425,11 @@ add({
   awareness: 'Problem-aware, high anxiety',
   h1s: [
     'I thought I was going bald. It was my scalp.',
-    'Hair loss can start as a scalp problem.',
-    'Try the scalp before you try the big guns.',
+    'Clogged follicles. Thinning. Start with the scalp.',
+    'End Dandruff Forever.',
   ],
-  ad: 'Hair loss is a scalp problem; try this before minox/fin',
+  ad: 'Scotty Scheller UGC 4661713860714901 (Jun 15): scalp care / clogged follicles / thinning — live dest is /pages/quiz at 20% off',
+  replaces: '/pages/quiz for that hair-loss UGC **only if** they want a buy-box dest. Prefer skip-minox as the quiz replacement (same 20%+brush, no system claim the ad doesn’t make).',
 }, renderPerformance({
   slug: 'hair-loss-scalp',
   bar: OFFER_SYS,
@@ -482,16 +496,17 @@ add({
   avatar: 'Considering minox/fin',
   awareness: 'Solution-aware, researching',
   h1s: [
+    'Clogged follicles. Thinning. Start with the scalp.',
     'Try the scalp before you try minox.',
-    'Before the big guns: is it even a scalp problem?',
-    '6 reasons guys check the fungus first',
+    'Get 20% Off + Free Gift',
   ],
-  ad: 'Hair loss is a scalp problem; try this before minox/fin',
+  ad: 'Scotty Scheller 4661713860714901 — scalp / clogged follicles / thinning, 20% off → /pages/quiz',
+  replaces: '**Primary quiz replacement** for the hair-loss UGC. Same 20%+brush the ad already runs. No Night Shift / system claim.',
 }, renderListicle({
   slug: 'skip-minox',
   bar: OFFER_TRIO,
-  kicker: 'Scalp check first',
-  h1: 'Try the scalp before you try minox.',
+  kicker: 'Scalp care first',
+  h1: 'Clogged follicles. Thinning. Start with the scalp.',
   sub: 'If the shed started with flakes and itch, the first job is Malassezia — not a forum stack.',
   hero: IMG.jason,
   heroAlt: 'Jason G., founder',
@@ -500,7 +515,7 @@ add({
   time: 'Treatable with consistency — not a drug timeline',
   effort: '$39 bundle + free brush',
   reasons: [
-    { h: 'Jason thought the same thing in 2020', p: 'No family history of male pattern baldness. A dermatologist tied the loss to dandruff / seb derm. Temporary — and he built a cleaner bottle so other guys didn’t repeat it.', img: IMG.jason, alt: 'Jason' },
+    { h: 'Clogged follicles and thinning can start as a scalp problem', p: 'Scotty Scheller’s ad (4661713860714901) is scalp care / clogged follicles / thinning. FAQ: inflammation, follicle damage, and scratching can contribute to hair loss. Founder Jason: no family history; a derm tied 2020 shedding to seb derm. Temporary. We will not claim this replaces minox.', img: IMG.jason, alt: 'Jason' },
     { h: 'Itch-scratch is mechanical loss', p: 'FAQ: scratching can lead to hair breakage and loss. Peppermint is there to calm the hand, not to decorate the label.', img: IMG.showerT, alt: 'Shower' },
     { h: '2% zinc is the fungus job. That’s it.', p: 'We will not claim Flakes is minoxidil. We will claim 2% pyrithione zinc vs 1% legacy, designed with Dr. Buka. Stay in the verified lane.', img: IMG.bundle, alt: 'Bundle' },
     { h: 'Night Shift exists if you want the night side', p: '“Thicker-looking hair.” Saw palmetto, biotin, copper peptides. Optional. This page’s offer is the bundle + brush — the scalp check.', img: IMG.ns, alt: 'Night Shift' },
@@ -531,7 +546,8 @@ add({
     'Nizoral’s smell vs 2% zinc that doesn’t stink like a pharmacy',
     'Why 1% and sulfates keep you in the aisle',
   ],
-  ad: 'Kill vs mask; drugstore sulfates make it worse',
+  ad: 'Kill vs mask / H&S (not a headline in this 25-card pull)',
+  replaces: '/pages/quiz (Learn more) or homepage if they isolate a legacy-brand creative.',
 }, renderHybrid({
   slug: 'vs-legacy',
   bar: OFFER_20,
@@ -575,16 +591,17 @@ add({
   avatar: 'Hate medicinal smell',
   awareness: 'Problem-aware',
   h1s: [
+    'Smells like a forest, not like a locker room.',
     'Cedar-mint. Not medicinal tar.',
-    'The anti-dandruff that doesn’t smell like a clinic',
-    'Sweet, woodsy and warm — and it still kills flakes',
+    'Get 20% Off Today',
   ],
-  ad: 'Cedar-mint scent vs medicinal tar',
+  ad: 'Winner-cluster body line, 21/25 ads: “Smells like a forest, not like a locker room”',
+  replaces: 'Homepage when they isolate the forest line; else /pages/quiz Learn-more.',
 }, renderListicle({
   slug: 'scent-cedar-mint',
-  bar: OFFER_20_ONLY,
+  bar: OFFER_20,
   kicker: '100% NATUrAl FRAGRANCE',
-  h1: 'Cedar-mint. Not medicinal tar.',
+  h1: 'Smells like a forest, not like a locker room.',
   sub: 'Sweet, woodsy and warm. There’s a reason cedar closets are the gold standard.',
   hero: IMG.grey,
   dream: 'A shower that doesn’t announce “I have dandruff”',
@@ -616,16 +633,17 @@ add({
   avatar: 'Clean / ingredient buyers',
   awareness: 'Solution-aware',
   h1s: [
+    'Naturally safe formula with zero harsh ingredients',
     'No sulfates. No junk. Still 2% zinc.',
-    'A formula cleaner than a monk’s conscience.',
-    'Anti-dandruff does not have to be harsh.',
+    'Get 20% Off Today',
   ],
-  ad: 'Kill vs mask / sulfates make it worse + clean buyers',
+  ad: 'Winner-cluster body line: “Naturally safe formula with zero harsh ingredients”',
+  replaces: 'Homepage (clean split) or /pages/quiz Learn-more.',
 }, renderListicle({
   slug: 'clean-no-sulfates',
-  bar: OFFER_20_ONLY,
-  kicker: 'Anti-junk',
-  h1: 'No sulfates. No junk. Still 2% zinc.',
+  bar: OFFER_20,
+  kicker: 'Zero harsh ingredients',
+  h1: 'Naturally safe formula with zero harsh ingredients',
   sub: 'A formula cleaner than a monk’s conscience — and it still kills Malassezia.',
   hero: IMG.grey,
   dream: 'Clean bottle, fungus dead',
@@ -661,7 +679,8 @@ add({
     'Itch down in two washes. Flakes follow.',
     '2 washes / 2 weeks / 1 month.',
   ],
-  ad: 'Timeline: 2 washes / 2 weeks / 1 month',
+  ad: 'Timeline creatives (not in this 25-card headline set)',
+  replaces: '/products/flakes-complete-bundle (performance buy box) if they run a speed creative.',
 }, renderPerformance({
   slug: 'two-washes',
   bar: OFFER_20,
@@ -710,7 +729,8 @@ add({
     'The itch is the fungus asking for a snack.',
     '7 reasons your hand keeps going to your head',
   ],
-  ad: 'Itch / stop scratching',
+  ad: 'Itch / stop scratching (not in this 25-card headline set)',
+  replaces: '/pages/quiz (Learn more).',
 }, renderListicle({
   slug: 'itch-scratch',
   bar: OFFER_20,
@@ -751,7 +771,8 @@ add({
     'The flakes in the beard are the same fungus.',
     'Your beard is just a more honest scalp.',
   ],
-  ad: 'Beard-druff UGC / demo',
+  ad: 'Beard-druff UGC (not in this 25-card headline set)',
+  replaces: '/products/flakes-complete-bundle if beard UGC is the ad. Do not use for the Apr 17 winner cluster.',
 }, renderPerformance({
   slug: 'beard-druff',
   bar: 'THE COMPLETE BUNDLE · $39 SUB / $49 ONE-TIME',
@@ -794,16 +815,17 @@ add({
   avatar: 'Bought for boyfriend / she noticed',
   awareness: 'Problem-aware (partner) / solution-aware',
   h1s: [
+    'Say goodbye to dandruff and hello to confidence',
     'She noticed the flakes. Then she noticed they stopped.',
-    'Buy it for him. Keep the black shirts in rotation.',
-    'The girlfriend-to-checkout listicle',
+    'Get 20% Off + Free Gift',
   ],
-  ad: 'Partner/confidence (outdoor shower UGC)',
+  ad: 'Winner-cluster opener: “Say goodbye to dandruff and hello to confidence” + partner/outdoor-shower UGC',
+  replaces: 'Homepage (confidence split) or /pages/quiz Learn-more. Whitelist: Flakes page, MaxNoSleeves, Wellness With Wade if they run partner UGC.',
 }, renderListicle({
   slug: 'partner-gifting',
-  bar: OFFER_20_ONLY,
-  kicker: 'For the guy — from the person who sees the collar',
-  h1: 'She noticed the flakes. Then she noticed they stopped.',
+  bar: OFFER_20,
+  kicker: 'Hello to confidence',
+  h1: 'Say goodbye to dandruff and hello to confidence',
   sub: 'Partner-POV ads already run this. The page stays on the notice — not a second pillar.',
   hero: IMG.showerT,
   dream: 'He stops thinking about his shoulders',
@@ -838,7 +860,8 @@ add({
     'Jason’s scalp took a decade to get this angry.',
     'For guys who have already tried the aisle.',
   ],
-  ad: 'Founder / discovery + chronic sufferers (maps to pillar 7)',
+  ad: 'Founder / discovery (not a headline in this 25-card pull)',
+  replaces: '/pages/quiz (Learn more) for chronic/seb-derm traffic.',
 }, renderAdvertorial({
   slug: 'seb-derm-decade',
   bar: OFFER_20,
@@ -883,16 +906,17 @@ add({
   avatar: 'Price-sensitive, derm-avoidant',
   awareness: 'Problem-aware',
   h1s: [
+    'Get 20% Off Today',
     '65¢ a day. Less than a derm copay.',
-    'Cheaper than the appointment you keep canceling',
-    'Derm-designed zinc without the waiting room',
+    '20% off + Free Scalp Brush',
   ],
-  ad: 'Cheaper than a derm copay / 65¢ a day',
+  ad: 'Offer-headline cluster: “Get 20% Off Today” (price-sensitive)',
+  replaces: 'Homepage or /pages/quiz when the card is offer-led (no mechanism hook).',
 }, renderListicle({
   slug: 'cheaper-than-derm',
   bar: OFFER_20_ONLY,
-  kicker: '65¢ a day',
-  h1: '65¢ a day. Less than a derm copay.',
+  kicker: '65¢ a day · catalog math',
+  h1: 'Get 20% Off Today',
   sub: '$39 every 60 days is the catalog math. Designed with Dr. Buka. You still skip the waiting room.',
   hero: IMG.bundle,
   dream: 'Derm-grade zinc, grocery-store effort',
@@ -900,7 +924,7 @@ add({
   time: 'Ships every 60 days',
   effort: '65¢/day · 20% off vs $49',
   reasons: [
-    { h: 'The copay is why you stayed in the H&amp;S aisle', p: 'This page is the price pillar. Not the fungus essay. 2% zinc is why the cheap thing isn’t a toy.', img: IMG.bundle, alt: 'Bundle' },
+    { h: 'The ad said Get 20% Off Today. That’s this page.', p: 'Exact offer headline from the Ad Library sample. Catalog math: $39 vs $49 is the 20%. 65¢/day is $39 ÷ 60. 2% zinc is why the cheap thing isn’t a toy.', img: IMG.bundle, alt: 'Bundle' },
     { h: '65¢ is $39 ÷ 60. We will not round it to a vibe.', p: 'Complete Bundle subscribe: $39. 60-day Recharge. One-time is $49. 20% is that spread. No $41.50 in this repo.', img: IMG.onetime, alt: 'Bottles' },
     { h: 'A named derm is already in the formula', p: 'Dr. Bobby Buka. 40+ NYC locations. You are not paying his front desk. You are using the dose he designed.', img: IMG.jason, alt: 'Jason / brand' },
     { h: 'Cancel anytime so the “subscription tax” objection dies', p: 'Skip, modify, cancel via text or portal. FAQ. Not a trap.', img: IMG.group, alt: 'System' },
@@ -928,7 +952,8 @@ add({
     'The system: shampoo, MCT, brush, Night Shift',
     'One routine. Three ways to start.',
   ],
-  ad: 'Trio system: shampoo + MCT conditioner + free brush / Night Shift',
+  ad: 'System/bundle — **no subscription language in the Aug 14 Ad Library sample.** Do not point the Apr 17 winner cluster here.',
+  replaces: '/products/flakes-complete-bundle only if they want a 3-tier buy box instead of the PDP. Not a quiz or homepage replacement for the blended winner ads.',
 }, renderPerformance({
   slug: 'system-routine',
   bar: 'PICK YOUR SYSTEM · SUBSCRIBE &amp; SAVE · SKIP ANYTIME',
@@ -989,16 +1014,17 @@ add({
   avatar: 'Offer testers',
   awareness: 'Solution-aware',
   h1s: [
-    'Free $15 scalp brush with your first order.',
-    'The noogies-from-an-angel offer',
-    'Don’t come for the discount. Come for the brush.',
+    '20% off + Free Scalp Brush',
+    'Get 20% Off + Free Gift',
+    'Get 20% Off Today',
   ],
-  ad: 'GWP-led: free $15 brush as the hero offer',
+  ad: 'Offer headlines in the 25-card sample — exact strings',
+  replaces: '**Primary PDP replacement** for Jul 7+ bundle push (creative 1343850007863715, 7 ads) and any “20% + Free Scalp Brush” card now hitting homepage.',
 }, renderPerformance({
   slug: 'gwp-brush-hero',
   bar: OFFER_GWP,
-  kicker: 'Gift first. Percent second.',
-  h1: 'Free $15 scalp brush with your first order.',
+  kicker: 'The offer they already wrote',
+  h1: '20% off + Free Scalp Brush',
   sub: 'It’s like getting “noogies” from an angel. The 20% is still in the catalog ($39 vs $49). It is not the headline.',
   hero: IMG.brush,
   heroAlt: 'Scalp brush',
@@ -1043,18 +1069,19 @@ add({
   avatar: 'Cold Meta, classic listicle graduates',
   awareness: 'Problem-aware',
   h1s: [
-    '10 reasons guys are ditching Head & Shoulders this year',
-    '10 reasons the 1% bottle lost',
-    '10 reasons to stop treating dryness that isn’t dryness',
+    'End Dandruff Forever.',
+    '2x more pyrithione zinc than leading brands',
+    '20% off + Free Scalp Brush',
   ],
-  ad: 'Classic 10-reasons / mechanism stack (pairs with fungus + 2x zinc creatives)',
+  ad: 'Apr 17 2026 winner cluster (still live ~4 months). IDs: 958263149932549, 1439689670712990, 726258757176132, 940259845468019, 1430493068824350, 1589773632080446, 1571159043982659, 1710257316627799. High-reuse creatives 953989024154265 / 965296302755152 (7 ads).',
+  replaces: '**Primary homepage replacement** for the blended winner ads (21/25 identical body → `/` today). Also a quiz replacement if the CTA is Learn more.',
 }, renderAdvertorial({
   slug: 'ten-reasons',
   bar: OFFER_20,
   mast: '10 reasons · a shower briefing · August 2026',
-  kicker: 'The classic',
-  h1: '10 reasons guys are ditching Head &amp; Shoulders this year',
-  sub: 'Not because a brand said “new.” Because 1% zinc, sulfates, and a clinic smell finally got boring.',
+  kicker: 'The winning headline, written out',
+  h1: 'End Dandruff Forever.',
+  sub: 'Say goodbye to dandruff and hello to confidence. 2x more pyrithione zinc than leading brands. Smells like a forest, not like a locker room. (Ad body, 21 of 25 cards — FAQ: treatable, not curable.)',
   hero: IMG.og,
   lede: [
     'There is a man in your office who has tried the green bottle, the blue bottle, and the one that smells like a wound clinic. He still owns a lint roller. He still thinks the problem is winter.',
@@ -1099,7 +1126,8 @@ add({
     'So effective we almost feel bad for dandruff',
     'The line from the homepage, with a buy box',
   ],
-  ad: 'Retarget / warmer — match /pages/so-effective offer (30% + FS)',
+  ad: 'Site bar /pages/so-effective — **30% is not in the Aug 14 Meta sample.** Do not send the winner cluster here.',
+  replaces: 'Not a Meta dest from this scrape. Keep for site/retarget only. Cold Meta → ten-reasons or gwp-brush-hero.',
 }, renderHybrid({
   slug: 'so-effective',
   bar: OFFER_30,
@@ -1144,11 +1172,12 @@ for (const { meta, html } of PAGES) {
 - **Awareness:** ${meta.awareness}
 - **Archetype:** ${meta.archetype}
 - **Ad this page is built to catch:** ${meta.ad}
-- **H1 candidates (from ad language):**
+- **Replaces this live dest:** ${meta.replaces}
+- **H1 candidates (1:1 from Ad Library / mapped ad language):**
   1. ${meta.h1s[0]}
   2. ${meta.h1s[1]}
   3. ${meta.h1s[2]}
-- **Chosen H1:** #1 (congruence with the mapped live ad)
+- **Chosen H1:** #1 (iron congruence — ad headline language = page H1)
 - **Mechanism spine:** Malassezia fungus feeding on oil — not dryness; 2% pyrithione zinc (2× typical 1%) kills it; MCT conditioner moisturizes without coconut-oil’s buffet.
 - **Buy box:** Complete Bundle variant \`44669449994561\` @ $39 / $49 unless the page is the Night Shift system (\`51041094435137\` @ $86 / $124). Selling plan: \`TODO_SELLING_PLAN_BUNDLE_60DAY\`.
 - **Reviews:** Homepage verbatims only (Kyle, Colin, Roger, Francis). Strongest relevant pinned first. No invented partner/beard quotes.
@@ -1157,8 +1186,10 @@ for (const { meta, html } of PAGES) {
 
 ${DOCTRINE}
 
+${ADLIB}
+
 ## Gaps flagged
-See \`ANGLE-PLAN.md\` (shared) plus page-specific notes in the liquid \`lp-todo\` / FAQ. Do not invent prices, review counts, or guarantee terms to fill holes.
+See \`ANGLE-PLAN.md\` (shared) plus page-specific notes in the liquid \`lp-todo\` / FAQ. Do not invent prices, review counts, or guarantee terms to fill holes. Ad headline “End Dandruff Forever.” is used for congruence only — FAQ: dandruff is treatable, not curable.
 `;
   writeFileSync(join(dir, 'brief.md'), brief);
   writeFileSync(join(dir, 'section.liquid'), html);

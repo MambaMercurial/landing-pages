@@ -2,10 +2,10 @@
 
 | Date | Slug | Pillar | Archetype | Offer | Status | Spend | Verdict |
 |------|------|--------|-----------|-------|--------|-------|---------|
-| 2026-08-14 | fungus-not-dryness | 3 / mechanism (Malassezia) | 10-reasons advertorial (adapted from listicle/) | 20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | fungus-not-dryness | 3 / mechanism (Malassezia) | 10-reasons advertorial (adapted from listicle/) | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | oils-feed-fungus | 3 / oils feed Malassezia | advertorial (adapted from listicle/) | Trio + free brush | repo draft — not pushed | — | awaiting ads |
-| 2026-08-14 | 2x-zinc-derm | 3 / 2x zinc + Dr. Buka | hybrid (listicle + comparison + buy box) | 20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK | repo draft — not pushed | — | awaiting ads |
-| 2026-08-14 | black-shirt | 1 / black-shirt embarrassment | listicle | 20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | 2x-zinc-derm | 3 / 2x zinc + Dr. Buka | hybrid (listicle + comparison + buy box) | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | black-shirt | 1 / black-shirt embarrassment | listicle | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | dont-buy-this | 1 / contrarian black-shirt | hybrid | 20% + brush | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | hair-loss-scalp | 4 / hair-loss adjacency | performance LP (adapted from listicle/) | System + Night Shift | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | skip-minox | 4 / try scalp before minox/fin | listicle | Bundle + brush | repo draft — not pushed | — | awaiting ads |
