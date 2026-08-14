@@ -1,0 +1,11 @@
+{
+  "layout": "theme",
+  "sections": {
+    "main": {
+      "type": "lp-hero-split-home"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

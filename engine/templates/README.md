@@ -1,6 +1,6 @@
 # Archetype Library
 
-Five page archetypes. Each entry: when to use, structure, copy framework. The listicle ships as a complete Liquid skeleton (`listicle/`); build the others from it by rearranging blocks — the skeleton's block classes are archetype-agnostic.
+Seven page archetypes. Each entry: when to use, structure, copy framework. The listicle ships as a complete Liquid skeleton (`listicle/`). Hero-split and stacked-offer are first-class chassis (`hero-split/`, `stacked-offer/`) — do not fake them by restyling a listicle.
 
 Deployment ladder (Stuck): listicle first, always → advertorial only after listicles are optimized → hybrid as the scale format → enhanced PDP as the control-beater → quiz later (Phase 3).
 
@@ -44,6 +44,20 @@ Deployment ladder (Stuck): listicle first, always → advertorial only after lis
 **Structure:** listicle top (3-5 reasons) → comparison chart (us vs 2 named alternatives, 6-8 rows) → shoppable buy box → review wall → FAQ → sticky CTA. One page that lets Meta find multiple audiences.
 
 ---
+
+## 6. Hero-split — `hero-split/`
+
+**Use:** homepage-style performance LP when listicles already exist and you need format variety. Cold or homepage traffic.
+**Headline pattern:** outcome or mechanism, last phrase accented (coral/aqua). Proof (stars + count) sits *above* the H1.
+**Structure:** offer bar → 50/50 split (copy left / photo right on desktop; photo first on mobile) → pill CTA that *is* the offer → two trust chips → three stat columns → 3-step how-it-works → buy box → sticky CTA.
+**Copy rules:** not a listicle. One pillar. Verified stats only. No invented MBG.
+
+## 7. Stacked-offer — `stacked-offer/`
+
+**Use:** offer-led or warmer PDP-as-LP. GWP or site-bar percent tests.
+**Headline pattern:** numbered or outcome H1 + offer CTA. Trust line glued under the first CTA.
+**Structure:** sticky offer bar → product+proof / H1+CTA split → benefit grid → how-it-works → 3-tier buy box (SAVE / MOST POPULAR / BEST VALUE from catalog tiers) → repeat offer + CTA → FAQ → sticky CTA.
+**Copy rules:** offer stated identically in bar, box, sticky. Catalog prices only — do not invent a discounted dollar amount.
 
 ## Shared block conventions (all archetypes)
 

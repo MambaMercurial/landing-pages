@@ -90,6 +90,59 @@ export const CSS = `
   #lp-root .lp-value { grid-template-columns: repeat(4, 1fr); }
   #lp-root .lp-benefits { grid-template-columns: 1fr 1fr 1fr; }
 }
+
+/* —— hero-split (Gruns-style homepage chassis, Flakes tokens) —— */
+#lp-root .lp-cta-pill { border-radius: 100px; }
+#lp-root .lp-split { display: flex; flex-direction: column; background: var(--lp-bg); }
+#lp-root .lp-split-photo { order: -1; position: relative; background: var(--lp-gray); }
+#lp-root .lp-split-photo img { width: 100%; height: 46vh; object-fit: cover; border-radius: 0; }
+#lp-root .lp-split-copy { padding: 28px 22px 36px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+#lp-root .lp-split-copy .lp-logo { margin: 0 0 18px; }
+#lp-root .lp-split-copy h1 { font-family: var(--lp-font-display); font-size: clamp(32px, 8vw, 48px); line-height: 1.08; margin: 0 0 14px; }
+#lp-root .lp-split-copy h1 .lp-accent { color: var(--lp-accent); }
+#lp-root .lp-split-copy h1 .lp-accent-2 { color: var(--lp-accent-2); }
+#lp-root .lp-split-copy .lp-sub { font-size: 16.5px; opacity: .82; margin-bottom: 18px; max-width: 36em; }
+#lp-root .lp-split-copy .lp-stars { margin-bottom: 12px; }
+#lp-root .lp-split-copy .lp-cta { max-width: 440px; }
+#lp-root .lp-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+#lp-root .lp-chip { font-size: 11.5px; line-height: 1.3; opacity: .78; background: #fff; border-radius: 100px; padding: 7px 12px; }
+#lp-root .lp-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; width: 100%; max-width: 520px; margin-top: 26px; }
+#lp-root .lp-stat { background: #fff; border-radius: var(--lp-radius); padding: 12px 8px; }
+#lp-root .lp-stat strong { display: block; font-family: var(--lp-font-display); font-size: 20px; line-height: 1.15; margin-bottom: 4px; }
+#lp-root .lp-stat span { display: block; font-size: 12px; opacity: .7; }
+#lp-root .lp-how { padding: 36px 0 8px; }
+#lp-root .lp-repeat { text-align: center; padding: 8px 0 40px; }
+#lp-root .lp-repeat .lp-cta { max-width: 480px; margin: 12px auto 0; }
+
+/* —— stacked-offer (Obvi-style PDP-as-LP chassis, Flakes tokens) —— */
+#lp-root .lp-bar-sticky { position: sticky; top: 0; z-index: 40; }
+#lp-root .lp-stack-hero { display: flex; flex-direction: column; background: var(--lp-royal); color: var(--lp-bg); padding: 28px 20px 36px; gap: 22px; }
+#lp-root .lp-stack-visual { position: relative; }
+#lp-root .lp-stack-visual img { width: 100%; border-radius: 12px; background: var(--lp-gray); }
+#lp-root .lp-stack-proof { position: absolute; left: 12px; bottom: 12px; background: #fff; color: var(--lp-text); border-radius: var(--lp-radius); padding: 10px 12px; max-width: 72%; font-size: 12.5px; box-shadow: 0 6px 20px rgb(0 0 0 / 18%); }
+#lp-root .lp-stack-proof .lp-name { font-size: 11px; margin-top: 4px; opacity: .7; font-weight: 700; }
+#lp-root .lp-stack-copy { text-align: left; }
+#lp-root .lp-stack-copy h1 { font-family: var(--lp-font-display); font-size: clamp(30px, 7vw, 46px); line-height: 1.1; color: #fff; margin: 0 0 12px; }
+#lp-root .lp-stack-copy h1 .lp-accent { color: var(--lp-accent); }
+#lp-root .lp-stack-copy h1 .lp-accent-2 { color: var(--lp-aqua); }
+#lp-root .lp-stack-copy .lp-sub { font-size: 16.5px; opacity: .88; margin-bottom: 16px; }
+#lp-root .lp-stack-copy .lp-stars { color: var(--lp-accent); margin-bottom: 14px; }
+#lp-root .lp-stack-copy .lp-guarantee { color: #fff; opacity: .8; }
+#lp-root .lp-tier { position: relative; }
+#lp-root .lp-tier-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lp-accent); color: var(--lp-bg); border-radius: 100px; padding: 3px 8px; margin-bottom: 6px; }
+#lp-root .lp-tier.lp-on .lp-tier-badge { background: var(--lp-accent); }
+#lp-root .lp-grid-3 { display: grid; gap: 10px; margin: 18px 0; }
+#lp-root .lp-grid-3 > div { background: #fff; border-radius: var(--lp-radius); padding: 16px; }
+#lp-root .lp-grid-3 h3 { font-size: 16px; margin-bottom: 6px; }
+@media (min-width: 900px) {
+  #lp-root .lp-split { flex-direction: row; min-height: calc(100vh - 42px); }
+  #lp-root .lp-split-copy { order: 0; width: 50%; justify-content: center; padding: 48px 56px; }
+  #lp-root .lp-split-photo { order: 0; width: 50%; }
+  #lp-root .lp-split-photo img { height: 100%; min-height: calc(100vh - 42px); }
+  #lp-root .lp-stack-hero { flex-direction: row; align-items: center; padding: 48px 56px; gap: 48px; }
+  #lp-root .lp-stack-visual, #lp-root .lp-stack-copy { width: 50%; }
+  #lp-root .lp-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+}
 `;
 
 export const JS = `
@@ -145,6 +198,17 @@ export const JS = `
       if (stickyP) stickyP.innerHTML = '$' + tier.dataset.price + (tier.dataset.compare ? ' <span class="lp-compare" style="font-size:13px">$' + tier.dataset.compare + '</span>' : '');
     });
   });
+  var bar = document.querySelector('[data-lp-bar-rotate]');
+  if (bar) {
+    var phrases = (bar.getAttribute('data-lp-bar-rotate') || '').split('|').map(function (s) { return s.trim(); }).filter(Boolean);
+    if (phrases.length > 1) {
+      var i = 0;
+      setInterval(function () {
+        i = (i + 1) % phrases.length;
+        bar.textContent = phrases[i];
+      }, 3800);
+    }
+  }
 })();
 `;
 
@@ -263,6 +327,40 @@ export function offerBlock(p) {
     </section>`;
 }
 
+/** Customer-facing buy box. Selling-plan TODO stays on the data attribute only. */
+export function buyBox(p) {
+  const tiers = p.tiers ? `<div class="lp-tiers">
+    ${p.tiers.map((t, i) => `<div class="lp-tier${i === (p.defaultTier || 0) ? ' lp-on' : ''}" data-variant="${t.variant}" data-selling-plan="${t.plan || ''}" data-price="${t.price}" data-compare="${t.compare || ''}">
+      ${t.badge ? `<span class="lp-tier-badge">${esc(t.badge)}</span>` : ''}
+      <strong>${esc(t.name)} — $${t.price}${t.compare ? ` <span class="lp-compare">$${t.compare}</span>` : ''}</strong>
+      <span>${esc(t.blurb)}</span>
+    </div>`).join('')}
+  </div>` : '';
+  const compare = p.compare ? `<span class="lp-compare" data-lp-compare>$${p.compare}</span>` : '';
+  return `
+    <section class="lp-offer" id="lp-buy">
+      ${img(p.productImg, p.productName, 800, 600, true).replace('class="lp-reason-img"', 'style="margin:0 auto 8px;max-width:320px"')}
+      <h2 class="lp-section-title" style="margin:6px 0">${esc(p.productName)}</h2>
+      <div class="lp-price">$<span data-lp-price>${p.price}</span>${compare}</div>
+      <div style="font-size:14.5px;opacity:.8">${esc(p.bar)}</div>
+      ${tiers}
+      <button class="lp-cta${p.pill ? ' lp-cta-pill' : ''}" data-lp-atc data-variant="${p.variant}" data-selling-plan="${p.plan || ''}">${esc(p.cta)}</button>
+      <div class="lp-guarantee">${p.guarantee}</div>
+    </section>`;
+}
+
+export function howSteps(steps) {
+  return `<div class="lp-steps">${steps.map((s) => `<div class="lp-step"><strong>${esc(s.h)}</strong><p>${s.p}</p></div>`).join('')}</div>`;
+}
+
+export function statsHtml(stats) {
+  return `<div class="lp-stats">${stats.map((s) => `<div class="lp-stat"><strong>${esc(s.n)}</strong><span>${esc(s.l)}</span></div>`).join('')}</div>`;
+}
+
+export function chipsHtml(chips) {
+  return `<div class="lp-chips">${chips.map((c) => `<div class="lp-chip">${esc(c)}</div>`).join('')}</div>`;
+}
+
 export function sticky(p) {
   const compare = p.compare ? ` <span class="lp-compare" style="font-size:13px">$${p.compare}</span>` : '';
   return `<div class="lp-sticky" data-lp-sticky>
@@ -299,6 +397,30 @@ export function wrap(inner, schemaName) {
 }
 {% endschema %}
 `;
+}
+
+/** Customer-facing FAQs. Answers restated from brand.md / reference/faq.html — no operator notes. */
+export const CLEAN_FAQS = [
+  { q: "What's actually causing the flakes?", a: "A fungus called Malassezia. Flakes keeps it at bay with 2% pyrithione zinc — twice as much as the leading brands — which also treats a wider severity of dandruff." },
+  { q: "Is this just another 1% zinc shampoo?", a: "No. Most other shampoos use 1%. Flakes uses 2% so the job gets done. Designed with Dr. Bobby Buka, founder and CEO of The Dermatology Specialists (40+ NYC locations) and Chief Science Officer at Flakes." },
+  { q: "Can I skip or cancel?", a: "Yes. Skip, modify, or cancel anytime. Subscriptions ship every 60 days." },
+  { q: "What if I'm not pleased?", a: "If you’re not seeing the results, don’t like it, or just are not pleased, email hello@byeflakes.com." },
+  { q: "Does it smell like medicine?", a: "Cedar-mint, not tar. Sweet, woodsy and warm. There’s a reason cedar closets are the gold standard." },
+];
+
+export function assertNoLeakage(html, slug) {
+  const visible = html
+    .replace(/\{% comment %\}[\s\S]*?\{% endcomment %\}/g, '')
+    .replace(/<style>[\s\S]*?<\/style>/g, '')
+    .replace(/<script>[\s\S]*?<\/script>/g, '')
+    .replace(/data-selling-plan="[^"]*"/g, '');
+  const banned = [
+    /brand\.md/i, /Ad Library/i, /Junip/i, /UNVERIFIED/i, /Plofker/i, /\bStuck\b/,
+    /TODO/i, /we will not invent/i, /catalog math/i, /ANGLE-PLAN/i, /list-products/i,
+  ];
+  for (const re of banned) {
+    if (re.test(visible)) throw new Error(`${slug}: operator leak ${re} in visible HTML`);
+  }
 }
 
 export const SHARED_FAQS = [

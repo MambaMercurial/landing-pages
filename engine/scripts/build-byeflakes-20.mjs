@@ -2,6 +2,8 @@
 /**
  * One-shot generator: 20 ByeFlakes landers from brand.md / angles.md / offers.md / catalog.json.
  * Does not publish. Run: node engine/scripts/build-byeflakes-20.mjs
+ * Format-variety pages (hero-split + stacked-offer) are a separate script:
+ *   node engine/scripts/build-byeflakes-formats.mjs
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';

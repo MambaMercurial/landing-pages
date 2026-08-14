@@ -1,0 +1,11 @@
+{
+  "layout": "theme",
+  "sections": {
+    "main": {
+      "type": "lp-hero-split-black-shirt"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

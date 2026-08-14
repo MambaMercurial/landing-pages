@@ -22,6 +22,11 @@
 | 2026-08-14 | gwp-brush-hero | 9 / offer test (GWP) | performance LP | Free brush hero; % off secondary (Plofker) | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | ten-reasons | 3 / classic Stuck/Plofker | 10-reasons advertorial | 20% + brush | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | so-effective | Brand line / warmer traffic | hybrid | 30% off + free shipping (live so-effective / site bar) | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | hero-split-home | 3 / mechanism (Malassezia) | hero-split | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | hero-split-black-shirt | 1 / black-shirt embarrassment | hero-split | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | hero-split-zinc | 3 / 2x zinc + Dr. Buka | hero-split | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | stacked-brush-gwp | 9 / offer test (GWP) | stacked-offer | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | stacked-so-effective | Brand line / warmer traffic | stacked-offer | END DANDRUFF & GET 30% OFF + FREE SHIPPING | repo draft — not pushed | — | awaiting ads |
 
 Log every page here at push time. 48h after ads go live, record spend + verdict (kill / iterate / polish-and-scale). A winner = net-new spend at target ROAS, not just CVR.
 
