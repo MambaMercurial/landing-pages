@@ -1,0 +1,11 @@
+{
+  "layout": "theme",
+  "sections": {
+    "main": {
+      "type": "lp-oils-feed-fungus"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

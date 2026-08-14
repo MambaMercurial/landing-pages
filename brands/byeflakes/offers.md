@@ -12,7 +12,25 @@
 | Subscription ~20-30% off vs one-time | All products (Recharge, 60-day) | e.g. Bundle: $39 sub vs $49 one-time |
 | 20% off orders | Popup/email capture (unconfirmed) | |
 
+## Live Meta ad offers (Ad Library scrape, Aug 14 2026 — primary)
+
+Public US Ad Library, keyword `byeflakes.com`, ~350 results, first 25 unique cards, sorted by impressions.
+
+| Offer / headline (verbatim) | Where seen | Notes |
+|---|---|---|
+| **End Dandruff Forever.** | Winning cluster (Apr 17 2026–still live) | Headline. FAQ says dandruff is treatable, not curable — use as H1 for congruence; do not write a cure in body. |
+| **Get 20% Off Today** | Offer headlines in sample | No 30% in this sample. |
+| **Get 20% Off + Free Gift** | Offer headlines in sample | Gift = scalp brush in other cards. |
+| **20% off + Free Scalp Brush** | Offer headlines in sample | Dominant GWP+percent pairing. 20% ≈ catalog $39 vs $49. |
+| Body (21 of 25 ads, identical) | Almost the whole sample | “Say goodbye to dandruff and hello to confidence / 2x more pyrithione zinc than leading brands for powerfully effective results / Naturally safe formula with zero harsh ingredients / Smells like a forest, not like a locker room” |
+
+**Not in this 25-card sample:** 30% off, subscription/Auto-Renew language, 30-day money-back. An earlier Motion brief claimed 20%+brush+30-day — treat 30-day as **unverified vs this scrape**. Site bar 30%+FS remains a *site* offer (`so-effective` only), not a Meta dest from this pull.
+
+Destinations in the sample: homepage (`/` or `byeflakes.com/`), `/pages/quiz` (Learn more), `/products/flakes-complete-bundle` (Jul 7+). **No dedicated angle LPs.**
+
 Price anchors (from products.json): Complete Bundle 2-bottle $39 sub / $49 one-time (compare $49/$98 tiers); 4-bottle $68 sub (compare $98); +serum set $86 sub (compare $124); Night Shift $60 sub / $75; Scalp Brush $15.
+
+**Conflict flag:** a brief cited Complete Bundle ~$39–$41.50 sub vs ~$49–$84 one-time. Those $41.50 / $84 figures are not in `offers.md`, `brand.md`, or `reference/products.json`. This repo uses the catalog numbers above.
 
 ## Candidate offers to test (doctrine-driven)
 

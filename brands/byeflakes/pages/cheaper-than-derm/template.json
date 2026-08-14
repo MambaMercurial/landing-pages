@@ -1,0 +1,11 @@
+{
+  "layout": "theme",
+  "sections": {
+    "main": {
+      "type": "lp-cheaper-than-derm"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
