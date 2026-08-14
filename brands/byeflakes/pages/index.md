@@ -2,6 +2,27 @@
 
 | Date | Slug | Pillar | Archetype | Offer | Status | Spend | Verdict |
 |------|------|--------|-----------|-------|--------|-------|---------|
-| — | — | — | — | — | awaiting store access | — | — |
+| 2026-08-14 | fungus-not-dryness | 3 / mechanism (Malassezia) | 10-reasons advertorial (adapted from listicle/) | 20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | oils-feed-fungus | 3 / oils feed Malassezia | advertorial (adapted from listicle/) | Trio + free brush | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | 2x-zinc-derm | 3 / 2x zinc + Dr. Buka | hybrid (listicle + comparison + buy box) | 20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | black-shirt | 1 / black-shirt embarrassment | listicle | 20% OFF + FREE $15 SCALP BRUSH + 30-DAY MONEY-BACK | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | dont-buy-this | 1 / contrarian black-shirt | hybrid | 20% + brush | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | hair-loss-scalp | 4 / hair-loss adjacency | performance LP (adapted from listicle/) | System + Night Shift | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | skip-minox | 4 / try scalp before minox/fin | listicle | Bundle + brush | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | vs-legacy | 5 / legacy comparison | hybrid comparison | 20% + brush | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | scent-cedar-mint | 2 / scent-first | listicle | 20% off | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | clean-no-sulfates | 6 / clean ingredients | listicle | 20% off | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | two-washes | 10 / timeline | performance LP | 20% + brush | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | itch-scratch | 10 / itch & scratch shame | listicle | 20% + brush | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | beard-druff | 11 / beard-druff (NEW from ads) | performance LP | Bundle | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | partner-gifting | 8 / partner POV | listicle | 20% off | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | seb-derm-decade | 7 / seb derm chronic | advertorial (founder/discovery) | 20% + guarantee | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | cheaper-than-derm | 3 / price / derm-avoidant | listicle | 20% off | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | system-routine | 9 / routine/system | performance 3-tier buy box (Weische) | Sub bundle / 3-tier | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | gwp-brush-hero | 9 / offer test (GWP) | performance LP | Free brush hero; % off secondary (Plofker) | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | ten-reasons | 3 / classic Stuck/Plofker | 10-reasons advertorial | 20% + brush | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | so-effective | Brand line / warmer traffic | hybrid | 30% off + free shipping (live so-effective / site bar) | repo draft — not pushed | — | awaiting ads |
 
 Log every page here at push time. 48h after ads go live, record spend + verdict (kill / iterate / polish-and-scale). A winner = net-new spend at target ROAS, not just CVR.
+
+**Not published.** Do not run `push-page.mjs` until a human gate. Selling-plan IDs are `TODO` until `list-products.mjs` runs against a live Admin token.

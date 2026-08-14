@@ -1,0 +1,11 @@
+{
+  "layout": "theme",
+  "sections": {
+    "main": {
+      "type": "lp-scent-cedar-mint"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

@@ -12,7 +12,19 @@
 | Subscription ~20-30% off vs one-time | All products (Recharge, 60-day) | e.g. Bundle: $39 sub vs $49 one-time |
 | 20% off orders | Popup/email capture (unconfirmed) | |
 
+## Live Meta ad offers (observed Aug 2026 — not in original audit)
+
+| Offer | Where seen | Notes |
+|---|---|---|
+| 20% off + free scalp brush + 30-day money-back | Dominant Meta creative | Match this when the ad already leads with 20%+brush (Plofker: match live ad offers). 20% ≈ catalog $39 sub vs $49 one-time. **GAP:** 30-day money-back is ad language; brand.md lists guarantee terms UNVERIFIED; FAQ only says email hello@byeflakes.com if not pleased. |
+| 30% off + free shipping | Site bar + /pages/so-effective | Keep this wording on so-effective only. Do not invent a 30%-off dollar price — catalog still shows $39/$49. |
+| GWP-led: free $15 brush | Ads + subscription flow | Plofker-preferred hero offer; % off secondary. |
+| Trio system: shampoo + MCT conditioner + free brush | Ads | Bundle + GWP. |
+| System + Night Shift | Ads / catalog One Set | $86 sub / $124 one-time (products.json). |
+
 Price anchors (from products.json): Complete Bundle 2-bottle $39 sub / $49 one-time (compare $49/$98 tiers); 4-bottle $68 sub (compare $98); +serum set $86 sub (compare $124); Night Shift $60 sub / $75; Scalp Brush $15.
+
+**Conflict flag:** a brief cited Complete Bundle ~$39–$41.50 sub vs ~$49–$84 one-time. Those $41.50 / $84 figures are not in `offers.md`, `brand.md`, or `reference/products.json`. This repo uses the catalog numbers above.
 
 ## Candidate offers to test (doctrine-driven)
 

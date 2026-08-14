@@ -57,10 +57,10 @@ Rules: short sentences; jokes land in the proof line, never in the claim line; "
 - Founder Jason Goode: decade of dandruff/seb derm, dandruff-related hair loss in 2020 (Brooklyn, founded 2022)
 - No sulfates, parabens, PEGs, phthalates, or synthetic fragrance
 - Ingredients: peppermint oil, tea tree oil, MCT oil; Night Shift serum: salicylic acid, hyaluronic acid, saw palmetto, biotin, copper peptides
-- Social proof: 1,524+ Junip reviews (homepage), "Over a million bottles sold," "200+ 5 Star Reviews" (LP), 4.x stars
+- Social proof: 1,524+ Junip reviews (homepage), "Over a million bottles sold," "200+ 5 Star Reviews" (LP), **4.39** average from homepage Junip widget in `reference/home.html` (`aria-label="4.39 stars, 1524 reviews"`)
 - Subscriptions: Recharge, ships every 60 days, skip/modify/cancel anytime
 - Science citation used on their LPs: Trüeb et al. 2018, Int'l Journal of Trichology
-- UNVERIFIED (do not use until confirmed): money-back guarantee terms, exact star average
+- UNVERIFIED (do not use until confirmed): money-back guarantee **terms** (FAQ only says email hello@byeflakes.com; live Meta ads say 30-day — flag, don’t invent a policy). Star average is now confirmed at 4.39 via the homepage widget snapshot.
 
 ## Tech notes
 

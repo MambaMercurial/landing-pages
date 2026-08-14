@@ -14,6 +14,7 @@
 | 8 | Partner POV / gifting | Girlfriend/wife notices flakes; "I bought this for my boyfriend" reviews | Listicle | needs review mining |
 | 9 | Routine/system | Shampoo+conditioner+brush+serum as a system; "Auto-Renew = Dandruff Free"; 6-month journey | Performance LP (bundle) | draft-ready |
 | 10 | Itch & instant relief | Cooling peppermint sensory payoff; scratch-in-public shame | Listicle | draft-ready |
+| 11 | Beard-druff | Flakes in the beard / "beard-druff"; same Malassezia, different visible surface | Performance LP | **NEW from live ads (Aug 2026)** — no beard-specific Junip verbatims in brand.md/reference yet |
 
 Rules:
 - One page = one pillar. Never blend.

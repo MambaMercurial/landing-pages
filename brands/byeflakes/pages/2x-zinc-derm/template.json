@@ -1,0 +1,11 @@
+{
+  "layout": "theme",
+  "sections": {
+    "main": {
+      "type": "lp-2x-zinc-derm"
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

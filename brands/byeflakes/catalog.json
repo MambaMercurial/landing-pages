@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "source": "brands/byeflakes/reference/products.json (storefront /products.json snapshot, updated 2026-08-05)",
+    "generated": "2026-08-14",
+    "note": "Variant numericIds are real from products.json. Selling-plan numericIds are NOT in the storefront snapshot — Recharge plans require Admin API (list-products.mjs). Marked TODO until store access."
+  },
+  "products": [
+    {
+      "id": "gid://shopify/Product/8085430632769",
+      "numericId": "8085430632769",
+      "title": "Flakes Complete Bundle",
+      "handle": "flakes-complete-bundle",
+      "type": "Bundle",
+      "image": "https://cdn.shopify.com/s/files/1/0665/9106/4385/products/Rectangle152.jpg?v=1677529336",
+      "variants": [
+        {
+          "numericId": "44669449994561",
+          "title": "Two Bottles",
+          "sku": "FLKS_SUBBNDL_001",
+          "price": "39.00",
+          "compareAtPrice": "49.00",
+          "note": "Subscription SKU in catalog; selling_plan TODO"
+        },
+        {
+          "numericId": "51041094435137",
+          "title": "One Set (Hair Growth & Scalp Health)",
+          "sku": "FLKS_NIGHTSHIFTBNDL_001",
+          "price": "86.00",
+          "compareAtPrice": "124.00",
+          "note": "Shampoo + conditioner + Night Shift, sub price"
+        },
+        {
+          "numericId": "51448954552641",
+          "title": "One-time purchase (Hair Growth & Scalp Health)",
+          "sku": "FLKS_NIGHTSHIFTBNDLONETIME_001",
+          "price": "124.00",
+          "compareAtPrice": null
+        },
+        {
+          "numericId": "47572871479617",
+          "title": "Four Bottles",
+          "sku": "FLKS_120SUBBNDL_001",
+          "price": "68.00",
+          "compareAtPrice": "98.00"
+        },
+        {
+          "numericId": "50340640751937",
+          "title": "One Set + Travel",
+          "sku": "FLKS_SUBTRAVEL_001",
+          "price": "49.00",
+          "compareAtPrice": "89.00"
+        },
+        {
+          "numericId": "44669450027329",
+          "title": "One-time purchase",
+          "sku": "FLKS_ONETIME_001",
+          "price": "49.00",
+          "compareAtPrice": null
+        },
+        {
+          "numericId": "44847094235457",
+          "title": "Two Bottle Refill",
+          "sku": "FLKS_SUBREFILL_001",
+          "price": "39.00",
+          "compareAtPrice": null
+        },
+        {
+          "numericId": "47572871512385",
+          "title": "Four Bottle Refill",
+          "sku": "FLKS_120REFILL_001",
+          "price": "68.00",
+          "compareAtPrice": null
+        },
+        {
+          "numericId": "51501362020673",
+          "title": "One Set Refill ( Hair Growth and Scalp Health)",
+          "sku": "FLKS_NIGHTSHIFTBNDL_001-refill",
+          "price": "86.00",
+          "compareAtPrice": "124.00"
+        }
+      ],
+      "sellingPlans": [
+        {
+          "numericId": "TODO_SELLING_PLAN_BUNDLE_60DAY",
+          "name": "Ships every 60 days (Recharge) — TODO: pull via list-products.mjs"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/10062450360641",
+      "numericId": "10062450360641",
+      "title": "Night Shift",
+      "handle": "night-shift-hair-growth-scalp-health-serum",
+      "type": "Hair Serum",
+      "image": "https://cdn.shopify.com/s/files/1/0665/9106/4385/files/Screenshot2025-11-20at12.46.51PM.png?v=1763662416",
+      "variants": [
+        {
+          "numericId": "51456907149633",
+          "title": "Night Shift Serum",
+          "sku": "FLKS_NIGHTSHIFT_001",
+          "price": "60.00",
+          "compareAtPrice": "75.00"
+        },
+        {
+          "numericId": "51456907182401",
+          "title": "One-time purchase (Night Shift Serum)",
+          "sku": "FLKS_NIGHTSHIFT_002",
+          "price": "75.00",
+          "compareAtPrice": "75.00"
+        }
+      ],
+      "sellingPlans": [
+        {
+          "numericId": "TODO_SELLING_PLAN_NIGHTSHIFT_60DAY",
+          "name": "Ships every 60 days (Recharge) — TODO: pull via list-products.mjs"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/8091683717441",
+      "numericId": "8091683717441",
+      "title": "Scalp Brush",
+      "handle": "scalp-brush",
+      "type": "Accessories",
+      "image": "https://cdn.shopify.com/s/files/1/0665/9106/4385/products/Rectangle151.jpg?v=1677531326",
+      "variants": [
+        {
+          "numericId": "44360127775041",
+          "title": "Default Title",
+          "sku": "FLKS_SCLP_001",
+          "price": "15.00",
+          "compareAtPrice": null
+        }
+      ],
+      "sellingPlans": []
+    }
+  ],
+  "priceConflicts": [
+    "User brief cited Complete Bundle ~$39–$41.50 sub vs ~$49–$84 one-time. Brand files + products.json: Two Bottles $39 sub / $49 one-time; Four Bottles $68 sub / compare $98; +serum $86 sub / $124 one-time. Using brand-file prices. $41.50 and $84 are NOT in catalog.",
+    "Site bar says 30% off + free shipping; catalog Two Bottles is already $39 vs $49 (~20%). Do not invent a 30%-off dollar price. Intelligems may apply the 30% at checkout.",
+    "20% off is listed as 'popup/email, unconfirmed' in offers.md but is the dominant live Meta offer (Aug 2026). $39 vs $49 matches ~20%."
+  ]
+}
