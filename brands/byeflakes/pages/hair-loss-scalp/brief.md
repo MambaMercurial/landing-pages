@@ -1,12 +1,12 @@
 # hair-loss-scalp — Brief
 
 - **Angle / pillar:** 4 / hair-loss adjacency
-- **Offer (verbatim on page ≥3×):** System + Night Shift
+- **Offer (verbatim on page ≥3×):** 20% OFF + FREE SCALP BRUSH
 - **Avatar:** “I thought I was going bald”
 - **Awareness:** Problem-aware, high anxiety
 - **Archetype:** performance LP (adapted from listicle/)
 - **Ad this page is built to catch:** Scotty Scheller UGC 4661713860714901 (Jun 15): scalp care / clogged follicles / thinning — live dest is /pages/quiz at 20% off
-- **Replaces this live dest:** /pages/quiz for that hair-loss UGC **only if** they want a buy-box dest. Prefer skip-minox as the quiz replacement (same 20%+brush, no system claim the ad doesn’t make).
+- **Replaces this live dest:** /pages/quiz for that hair-loss UGC **only if** they want a buy-box dest. Prefer skip-minox as the quiz replacement (same 20%+brush). Night Shift is an optional 3rd tier — the ad does not sell the $86 system.
 - **H1 candidates (1:1 from Ad Library / mapped ad language):**
   1. I thought I was going bald. It was my scalp.
   2. Clogged follicles. Thinning. Start with the scalp.

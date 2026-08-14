@@ -7,8 +7,8 @@
 | 2026-08-14 | 2x-zinc-derm | 3 / 2x zinc + Dr. Buka | hybrid (listicle + comparison + buy box) | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | black-shirt | 1 / black-shirt embarrassment | listicle | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | dont-buy-this | 1 / contrarian black-shirt | hybrid | 20% + brush | repo draft — not pushed | — | awaiting ads |
-| 2026-08-14 | hair-loss-scalp | 4 / hair-loss adjacency | performance LP (adapted from listicle/) | System + Night Shift | repo draft — not pushed | — | awaiting ads |
-| 2026-08-14 | skip-minox | 4 / try scalp before minox/fin | listicle | Bundle + brush | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | hair-loss-scalp | 4 / hair-loss adjacency | performance LP (adapted from listicle/) | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
+| 2026-08-14 | skip-minox | 4 / try scalp before minox/fin | listicle | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | vs-legacy | 5 / legacy comparison | hybrid comparison | 20% + brush | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | scent-cedar-mint | 2 / scent-first | listicle | 20% off | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | clean-no-sulfates | 6 / clean ingredients | listicle | 20% off | repo draft — not pushed | — | awaiting ads |

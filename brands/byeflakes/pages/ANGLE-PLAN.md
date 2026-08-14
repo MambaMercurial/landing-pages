@@ -46,7 +46,7 @@ High-reuse creatives:
 
 ### One distinct hair-loss UGC
 
-Scotty Scheller, `4661713860714901`, Jun 15: scalp care / clogged follicles / thinning. Still **20% off → `/pages/quiz`**. Replace quiz with **`skip-minox`** (same offer, no invented hair-growth, no Night Shift). `hair-loss-scalp` is the buy-box variant only if they want to leave the quiz.
+Scotty Scheller, `4661713860714901`, Jun 15: scalp care / clogged follicles / thinning. Still **20% off → `/pages/quiz`**. Replace quiz with **`skip-minox`** (same offer, no invented hair-growth, no Night Shift). `hair-loss-scalp` is the buy-box variant only if they want to leave the quiz — default ATC is the $39 bundle + brush, not the $86 system.
 
 ### Whitelist / Spark pages (pair creative, don’t build a 21st LP)
 
@@ -68,7 +68,7 @@ Flakes (`facebook.com/byeflakes/`), The Dandruff Guy (`61581533080681`), MaxNoSl
 | `oils-feed-fungus` | Your coconut oil is feeding the fungus. | Quiz | Oils line (not in this headline set) |
 | `black-shirt` | Wear the black shirt again. | Quiz or homepage if black-shirt creative is isolated | Confidence-adjacent; not the blended dump |
 | `dont-buy-this` | DON’T BUY THIS SHAMPOO unless you want to wear black shirts. | Homepage **only** for that static | Not in this 25-card pull |
-| `hair-loss-scalp` | I thought I was going bald. It was my scalp. | Quiz **only if** they want a buy box | Same Scotty ad; prefer `skip-minox` |
+| `hair-loss-scalp` | I thought I was going bald. It was my scalp. | Quiz **only if** they want a buy box | Same Scotty ad; prefer `skip-minox`. Default offer is **20%+brush** ($39). Night Shift is optional 3rd tier only — the ad does not sell the $86 system. |
 | `vs-legacy` | Head & Shoulders masks it. This kills it. | Quiz or homepage if H&S creative is isolated | Not in this headline set |
 | `two-washes` | 2 washes. That’s the first checkpoint. | Bundle PDP if they run a speed ad | Not in this headline set |
 | `itch-scratch` | Stop scratching in the meeting. | Quiz | Not in this headline set |

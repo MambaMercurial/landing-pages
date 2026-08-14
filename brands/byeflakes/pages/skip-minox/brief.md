@@ -1,7 +1,7 @@
 # skip-minox — Brief
 
 - **Angle / pillar:** 4 / try scalp before minox/fin
-- **Offer (verbatim on page ≥3×):** Bundle + brush
+- **Offer (verbatim on page ≥3×):** 20% OFF + FREE SCALP BRUSH
 - **Avatar:** Considering minox/fin
 - **Awareness:** Solution-aware, researching
 - **Archetype:** listicle
