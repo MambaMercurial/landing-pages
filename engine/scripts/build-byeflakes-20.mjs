@@ -65,7 +65,7 @@ function renderListicle(p) {
     <h2 class="lp-section-title">Questions, answered</h2>
     <section style="padding-bottom:110px">${faqsHtml(p.faqs)}</section>
   </main>
-  ${sticky({ ...DEFAULT_BUY, ...p.buy, cta: p.buy?.ctaShort || CTA })}`;
+  ${sticky({ ...DEFAULT_BUY, ...p.buy, bar: p.bar, cta: p.buy?.ctaShort || CTA })}`;
   return wrap(inner, `LP ${p.slug}`);
 }
 
@@ -92,7 +92,7 @@ function renderAdvertorial(p) {
     <h2 class="lp-section-title">Questions, answered</h2>
     <section style="padding-bottom:110px">${faqsHtml(p.faqs)}</section>
   </main>
-  ${sticky({ ...DEFAULT_BUY, ...p.buy, cta: p.buy?.ctaShort || CTA })}`;
+  ${sticky({ ...DEFAULT_BUY, ...p.buy, bar: p.bar, cta: p.buy?.ctaShort || CTA })}`;
   return wrap(inner, `LP ${p.slug}`);
 }
 
@@ -118,7 +118,7 @@ function renderHybrid(p) {
     <h2 class="lp-section-title">Questions, answered</h2>
     <section style="padding-bottom:110px">${faqsHtml(p.faqs)}</section>
   </main>
-  ${sticky({ ...DEFAULT_BUY, ...p.buy, cta: p.buy?.ctaShort || CTA })}`;
+  ${sticky({ ...DEFAULT_BUY, ...p.buy, bar: p.bar, cta: p.buy?.ctaShort || CTA })}`;
   return wrap(inner, `LP ${p.slug}`);
 }
 
@@ -147,7 +147,7 @@ function renderPerformance(p) {
     <h2 class="lp-section-title">Questions, answered</h2>
     <section style="padding-bottom:110px">${faqsHtml(p.faqs)}</section>
   </main>
-  ${sticky({ ...DEFAULT_BUY, ...p.buy, cta: p.buy?.ctaShort || CTA })}`;
+  ${sticky({ ...DEFAULT_BUY, ...p.buy, bar: p.bar, cta: p.buy?.ctaShort || CTA })}`;
   return wrap(inner, `LP ${p.slug}`);
 }
 

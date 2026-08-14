@@ -266,7 +266,10 @@ export function offerBlock(p) {
 export function sticky(p) {
   const compare = p.compare ? ` <span class="lp-compare" style="font-size:13px">$${p.compare}</span>` : '';
   return `<div class="lp-sticky" data-lp-sticky>
-    <div class="lp-sticky-price" data-lp-sticky-price>$${p.price}${compare}</div>
+    <div>
+      <div class="lp-sticky-price" data-lp-sticky-price>$${p.price}${compare}</div>
+      <div style="font-size:10px;opacity:.7;max-width:42vw;line-height:1.25">${esc(p.bar || '')}</div>
+    </div>
     <button class="lp-cta" data-lp-atc data-variant="${p.variant}" data-selling-plan="${p.plan || ''}">${esc(p.ctaShort || p.cta)}</button>
   </div>`;
 }
