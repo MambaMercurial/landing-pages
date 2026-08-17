@@ -37,14 +37,17 @@ landing-pages/                  ← this repo = the tool
 │   ├── CLAUDE.md               ← operator manual for any Claude session
 │   ├── scripts/                ← zero-dependency Node 18+ scripts
 │   │   ├── shopify.mjs         ← GraphQL client (env: SHOPIFY_STORE_DOMAIN, SHOPIFY_ADMIN_TOKEN)
+│   │   ├── shopify-doctor.mjs  ← no-env: not connected + GMG-first setup; with env: read-only ping
 │   │   ├── extract-brand.mjs   ← live site → brand tokens JSON (colors, fonts, radii)
 │   │   ├── list-products.mjs   ← catalog + variants + selling plans → catalog.json
-│   │   ├── push-page.mjs       ← section+template → themeFilesUpsert → draft Page → preview URL
+│   │   ├── push-page.mjs       ← --dry-run (no token); else themeFilesUpsert → draft Page. --publish needs LP_ALLOW_PUBLISH=1
 │   │   ├── delete-page.mjs     ← rollback: page + theme files
 │   │   └── screenshot.mjs      ← Playwright QA screenshots (mobile + desktop)
+│   ├── SHOPIFY.md              ← connect Gas Monkey Garage first, not ByeFlakes
 │   └── templates/              ← the 5 archetypes: Liquid skeletons + copy frameworks
 ├── brands/
-│   └── byeflakes/              ← one directory per brand = the whole brand context
+│   ├── gasmonkey/              ← GMG-first workspace (3 TEST pages + gysot-home PAGE template)
+│   └── byeflakes/              ← original brand workspace
 │       ├── brand.md            ← design system as markdown (Plofker's mechanism)
 │       ├── angles.md           ← pillar map (Stuck's mechanism)
 │       ├── offers.md           ← offer library

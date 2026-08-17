@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZR1X Easy Entries — in-repo preview (not live)</title>
+  <style>body{margin:0;background:#0A0A0A}</style>
+</head>
+<body>
+
+
+<div id="lp-root">
+  <style>
+    
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Rethink+Sans:wght@400;600;700&family=Saira:wght@600;700&display=swap');
+
+    
+#lp-root {
+  --lp-accent: #FF6600;
+  --lp-accent-2: #FF8C00;
+  --lp-neon: #48FF00;
+  --lp-bg: #0A0A0A;
+  --lp-surface: #161616;
+  --lp-text: #F5F5F5;
+  --lp-muted: #B5B5B5;
+  --lp-line: #303030;
+  --lp-radius: 4px;
+  --lp-font-body: 'Rethink Sans', system-ui, sans-serif;
+  --lp-font-display: 'Passion One', Impact, sans-serif;
+  --lp-font-bar: 'Saira', system-ui, sans-serif;
+  font-family: var(--lp-font-body);
+  color: var(--lp-text);
+  background: var(--lp-bg);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+#lp-root * { box-sizing: border-box; margin: 0; }
+#lp-root img { max-width: 100%; height: auto; display: block; border-radius: var(--lp-radius); }
+#lp-root .lp-wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+#lp-root .lp-wrap-wide { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+#lp-root .lp-bar { background: var(--lp-accent); color: #0A0A0A; text-align: center; padding: 10px 16px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-family: var(--lp-font-bar); }
+#lp-root .lp-bar.lp-bar-neon { background: var(--lp-neon); }
+#lp-root .lp-logo { width: 160px; height: auto; margin: 18px auto 0; display: block; border-radius: 0; }
+#lp-root .lp-hero { padding: 28px 0 20px; text-align: center; }
+#lp-root .lp-hero h1 { font-family: var(--lp-font-display); font-size: clamp(34px, 9vw, 56px); line-height: .95; margin-bottom: 12px; text-transform: uppercase; }
+#lp-root .lp-hero h1 .lp-accent { color: var(--lp-accent); }
+#lp-root .lp-hero h1 .lp-neon { color: var(--lp-neon); }
+#lp-root .lp-hero p.lp-sub { font-size: 17px; color: var(--lp-muted); margin-bottom: 12px; }
+#lp-root .lp-kicker { font-family: var(--lp-font-bar); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--lp-accent); margin-bottom: 10px; }
+#lp-root .lp-stars { color: var(--lp-accent); font-size: 14.5px; font-weight: 600; margin-bottom: 16px; }
+#lp-root .lp-value { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 16px 0 8px; text-align: left; }
+#lp-root .lp-value div { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 10px 12px; font-size: 13px; }
+#lp-root .lp-value strong { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--lp-accent); margin-bottom: 2px; }
+#lp-root .lp-reason { padding: 26px 0; border-top: 1px solid var(--lp-line); }
+#lp-root .lp-reason h2 { font-family: var(--lp-font-display); font-size: 26px; line-height: 1.1; margin-bottom: 10px; text-transform: uppercase; }
+#lp-root .lp-reason h2 .lp-num { color: var(--lp-accent); }
+#lp-root .lp-reason p { margin-bottom: 12px; font-size: 16.5px; color: var(--lp-muted); }
+#lp-root .lp-offer { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: 8px; padding: 24px; margin: 30px 0; text-align: center; }
+#lp-root .lp-price { font-size: 28px; font-weight: 700; margin: 10px 0 2px; font-family: var(--lp-font-display); }
+#lp-root .lp-compare { text-decoration: line-through; opacity: .5; font-weight: 400; font-size: 19px; margin-left: 8px; }
+#lp-root .lp-cta { display: block; width: 100%; padding: 18px 24px; margin-top: 14px; background: var(--lp-accent); color: #0A0A0A; font-family: var(--lp-font-bar); font-size: 16px; font-weight: 700; border: 0; border-radius: var(--lp-radius); cursor: pointer; text-align: center; text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }
+#lp-root .lp-cta:hover { filter: brightness(1.08); }
+#lp-root .lp-cta.lp-cta-neon { background: var(--lp-neon); }
+#lp-root .lp-cta[disabled] { opacity: .7; }
+#lp-root .lp-guarantee { font-size: 13px; color: var(--lp-muted); margin-top: 10px; }
+#lp-root .lp-legal { font-size: 11.5px; color: var(--lp-muted); line-height: 1.45; margin-top: 12px; }
+#lp-root .lp-review { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 18px; margin: 12px 0; font-size: 15.5px; }
+#lp-root .lp-review .lp-name { font-weight: 700; font-size: 13.5px; margin-top: 8px; color: var(--lp-muted); }
+#lp-root details { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 14px 18px; margin: 8px 0; }
+#lp-root details summary { font-weight: 700; cursor: pointer; font-size: 15.5px; }
+#lp-root details p { padding-top: 10px; font-size: 15px; color: var(--lp-muted); }
+#lp-root .lp-sticky { position: fixed; bottom: 0; left: 0; right: 0; background: #111; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); display: flex; gap: 12px; align-items: center; box-shadow: 0 -4px 16px rgb(0 0 0 / 40%); z-index: 50; transform: translateY(110%); transition: transform .25s; border-top: 2px solid var(--lp-accent); }
+#lp-root .lp-sticky.lp-show { transform: none; }
+#lp-root .lp-sticky .lp-cta { margin: 0; padding: 14px 18px; flex: 1; }
+#lp-root .lp-sticky .lp-sticky-price { font-weight: 700; font-size: 15px; white-space: nowrap; }
+#lp-root .lp-section-title { font-family: var(--lp-font-display); font-size: 30px; text-align: center; margin: 34px 0 8px; text-transform: uppercase; }
+#lp-root .lp-tiers { display: grid; gap: 10px; margin: 14px 0; text-align: left; }
+#lp-root .lp-tier { border: 2px solid var(--lp-line); border-radius: var(--lp-radius); padding: 12px 14px; cursor: pointer; background: #111; }
+#lp-root .lp-tier.lp-on { border-color: var(--lp-accent); box-shadow: 0 0 0 1px var(--lp-accent); }
+#lp-root .lp-tier strong { display: block; font-size: 15px; }
+#lp-root .lp-tier span { font-size: 13px; color: var(--lp-muted); }
+#lp-root .lp-tier-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lp-accent); color: #0A0A0A; border-radius: 100px; padding: 3px 8px; margin-bottom: 6px; }
+#lp-root .lp-benefits { display: grid; gap: 10px; margin: 18px 0; }
+#lp-root .lp-ben { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 14px 16px; }
+#lp-root .lp-ben h3 { font-size: 16px; margin-bottom: 4px; }
+#lp-root .lp-steps { counter-reset: step; margin: 16px 0 24px; }
+#lp-root .lp-step { counter-increment: step; background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 14px 16px 14px 52px; position: relative; margin: 8px 0; }
+#lp-root .lp-step::before { content: counter(step); position: absolute; left: 14px; top: 14px; width: 26px; height: 26px; border-radius: 100px; background: var(--lp-accent); color: #0A0A0A; font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+#lp-root .lp-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; width: 100%; margin-top: 22px; }
+#lp-root .lp-stat { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 12px 8px; text-align: center; }
+#lp-root .lp-stat strong { display: block; font-family: var(--lp-font-display); font-size: 22px; line-height: 1.1; margin-bottom: 4px; color: var(--lp-accent); }
+#lp-root .lp-stat span { display: block; font-size: 12px; color: var(--lp-muted); }
+#lp-root .lp-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+#lp-root .lp-chip { font-size: 11.5px; line-height: 1.3; color: var(--lp-muted); background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: 100px; padding: 7px 12px; }
+#lp-root .lp-split { display: flex; flex-direction: column; background: var(--lp-bg); }
+#lp-root .lp-split-photo { order: -1; position: relative; background: #000; }
+#lp-root .lp-split-photo img { width: 100%; height: 46vh; object-fit: cover; border-radius: 0; }
+#lp-root .lp-split-copy { padding: 28px 22px 36px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+#lp-root .lp-split-copy .lp-logo { margin: 0 0 18px; }
+#lp-root .lp-split-copy h1 { font-family: var(--lp-font-display); font-size: clamp(36px, 9vw, 58px); line-height: .95; margin: 0 0 14px; text-transform: uppercase; }
+#lp-root .lp-grid-3 { display: grid; gap: 10px; margin: 18px 0; }
+#lp-root .lp-grid-3 > div { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 16px; }
+#lp-root .lp-grid-3 h3 { font-size: 16px; margin-bottom: 6px; }
+#lp-root .lp-size { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0; }
+#lp-root .lp-size button { background: #111; color: var(--lp-text); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 8px 12px; cursor: pointer; font-family: var(--lp-font-body); font-weight: 700; }
+#lp-root .lp-size button.lp-on { border-color: var(--lp-accent); color: var(--lp-accent); }
+#lp-root .lp-prize { padding: 36px 20px 28px; text-align: center; background: #000; }
+#lp-root .lp-prize h2 { font-family: var(--lp-font-display); font-size: clamp(28px, 7vw, 48px); text-transform: uppercase; line-height: .95; margin: 12px 0; }
+#lp-root .lp-prize img { width: 100%; max-width: 980px; margin: 0 auto 16px; border-radius: 8px; }
+#lp-root .lp-clock-wrap { background: #111; border-top: 1px solid var(--lp-line); border-bottom: 1px solid var(--lp-line); padding: 28px 16px 32px; text-align: center; }
+#lp-root .lp-clock-wrap h2 { font-family: var(--lp-font-display); font-size: clamp(22px, 5vw, 34px); text-transform: uppercase; margin-bottom: 16px; }
+#lp-root .lp-clock { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+#lp-root .lp-clock-cell { background: #000; border: 1px solid var(--lp-line); min-width: 70px; padding: 12px 10px 10px; }
+#lp-root .lp-clock-cell strong { display: block; font-family: var(--lp-font-display); font-size: 32px; line-height: 1; color: var(--lp-neon); }
+#lp-root .lp-clock-cell span { display: block; font-size: 11px; letter-spacing: .1em; color: var(--lp-muted); margin-top: 4px; }
+#lp-root .lp-how { padding: 36px 0 8px; }
+#lp-root .lp-entry-grid { display: grid; gap: 12px; margin: 16px 0 8px; }
+#lp-root .lp-entry { text-align: left; }
+#lp-root .lp-entry .lp-entry-count { font-family: var(--lp-font-display); font-size: 28px; line-height: 1; color: var(--lp-accent); margin: 4px 0 2px; }
+#lp-root .lp-merch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0 28px; }
+#lp-root .lp-merch { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 10px 10px 14px; text-align: center; }
+#lp-root .lp-merch img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #000; border-radius: var(--lp-radius); }
+#lp-root .lp-merch h3 { font-size: 14px; margin: 10px 0 4px; }
+#lp-root .lp-merch .lp-merch-price { font-weight: 700; color: var(--lp-accent); margin-bottom: 8px; }
+#lp-root .lp-merch .lp-cta { margin-top: 0; padding: 12px 10px; font-size: 13px; }
+#lp-root .lp-merch .lp-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--lp-neon); color: #0A0A0A; border-radius: 100px; padding: 3px 8px; margin-top: 8px; }
+#lp-root .lp-winners { display: grid; gap: 12px; margin: 16px 0 28px; }
+#lp-root .lp-winner { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); overflow: hidden; }
+#lp-root .lp-winner img { width: 100%; height: 160px; object-fit: cover; border-radius: 0; }
+#lp-root .lp-winner-body { padding: 12px 14px 16px; }
+#lp-root .lp-winner-body .lp-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--lp-accent); color: #0A0A0A; border-radius: 100px; padding: 3px 8px; margin-bottom: 8px; }
+#lp-root .lp-winner-body h3 { font-size: 16px; margin-bottom: 4px; }
+#lp-root .lp-winner-body p { font-size: 13px; color: var(--lp-muted); }
+#lp-root .lp-numbers { padding: 8px 0 36px; }
+@media (min-width: 768px) {
+  #lp-root .lp-hero { padding-top: 40px; }
+  #lp-root .lp-reason { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+  #lp-root .lp-value { grid-template-columns: repeat(4, 1fr); }
+  #lp-root .lp-benefits { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media (min-width: 900px) {
+  #lp-root .lp-split { flex-direction: row; min-height: calc(100vh - 42px); }
+  #lp-root .lp-split-copy { order: 0; width: 50%; justify-content: center; padding: 48px 56px; }
+  #lp-root .lp-split-photo { order: 0; width: 50%; }
+  #lp-root .lp-split-photo img { height: 100%; min-height: calc(100vh - 42px); }
+  #lp-root .lp-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+  #lp-root .lp-entry-grid { grid-template-columns: 1fr 1fr; }
+  #lp-root .lp-merch-grid { grid-template-columns: 1fr 1fr 1fr 1fr; }
+  #lp-root .lp-winners { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+  </style>
+  
+  <div class="lp-bar lp-bar-neon" data-lp-bar-rotate="1,250 HP | FASTER THAN ANY HYPERCAR | ENTER TO WIN ZR1X|ALL ORDERS GET 350X EASY ENTRIES">1,250 HP | FASTER THAN ANY HYPERCAR | ENTER TO WIN ZR1X</div>
+  <img class="lp-logo" src="https://www.gasmonkeygarage.com/cdn/shop/files/gas-monkey_1.png" alt="Gas Monkey Garage" width="190" height="74">
+  <header class="lp-hero lp-wrap">
+    <div class="lp-kicker">GYSOT</div>
+    <h1>WIN THIS <span class="lp-neon">CORVETTE ZR1X</span></h1>
+    <p class="lp-sub">Grab Easy Entries for a chance to Win this BADASS 2026 Corvette ZR1X!</p>
+    <div class="lp-stars">★★★★★ 1,302,423 customers · 33,839 reviews</div>
+    <div class="lp-value">
+    <div><strong>Outcome</strong>Enter to win the ZR1X</div>
+    <div><strong>Proof</strong>1,302,423 customers on the crew</div>
+    <div><strong>Now</strong>Instant digital delivery</div>
+    <div><strong>From</strong>Easy Entries from $45</div>
+  </div>
+    <img class="lp-reason-img" src="https://www.gasmonkeygarage.com/cdn/shop/files/CORVETTE-ZR1X-_-MYSTERY-TRUCK---300XDESKTOP.png?width=1400" alt="2026 Corvette ZR1X" width="1400" height="800">
+  </header>
+  <main class="lp-wrap">
+    <p class="lp-sub" style="text-align:center;margin:18px 0">HE WON THE ZR1X AND TOOK THE CASH INSTEAD. NOW IT'S YOUR TURN.</p>
+    <p style="text-align:center;color:var(--lp-muted)">Gas Monkey Garage is giving it away. Enter to win now. GYSOT.</p>
+    <div class="lp-steps"><div class="lp-step"><strong>Pick your Easy Entries pack</strong><p>Value through GMG VIP — the same ladder on the live Easy Entries collection.</p></div><div class="lp-step"><strong>Get entered</strong><p>Running short on time? Hit the throttle. Instant digital delivery. No forms, no waiting.</p></div><div class="lp-step"><strong>See the official rules</strong><p>NO PURCHASE NECESSARY. Subject to Official Rules. Void where prohibited.</p></div></div>
+    <section class="lp-offer" id="lp-buy">
+      <img style="margin:0 auto 8px;max-width:280px" src="https://cdn.shopify.com/s/files/1/3099/2682/files/QUICK_ENTRY_-_BLACK_DIAMOND.png?v=1765936075&width=800" alt="GMG VIP Easy Entries" width="800" height="600" loading="lazy">
+      <h2 class="lp-section-title">Easy Entries</h2>
+      <div class="lp-price">$<span data-lp-price>45.00</span></div>
+      <div style="font-size:14.5px;opacity:.8">1,250 HP | FASTER THAN ANY HYPERCAR | ENTER TO WIN ZR1X</div>
+      <div class="lp-tiers">
+    <div class="lp-tier lp-on" data-variant="45161554084038" data-price="45.00">
+      <span class="lp-tier-badge">VALUE</span>
+      <strong>Value Easy 15,750 Entries — $45.00</strong>
+      <span>Five exclusive digital wallpapers. Instant digital delivery.</span>
+    </div><div class="lp-tier" data-variant="44454917570758" data-price="75.00">
+      <span class="lp-tier-badge">BRONZE</span>
+      <strong>Bronze Easy 26,250 Entries — $75.00</strong>
+      <span>Eight exclusive digital wallpapers.</span>
+    </div><div class="lp-tier" data-variant="44454917701830" data-price="100.00">
+      <span class="lp-tier-badge">SILVER</span>
+      <strong>Silver Easy 35,000 Entries — $100.00</strong>
+      <span>Ten exclusive Gas Monkey Garage digital wallpapers.</span>
+    </div><div class="lp-tier" data-variant="44454918619334" data-price="200.00">
+      <span class="lp-tier-badge">GOLD</span>
+      <strong>Gold Easy 70,000 Entries — $200.00</strong>
+      <span>Twenty exclusive digital wallpapers.</span>
+    </div><div class="lp-tier" data-variant="44454922420422" data-price="300.00">
+      <span class="lp-tier-badge">PLATINUM</span>
+      <strong>Platinum Easy 105,000 Entries — $300.00</strong>
+      <span>Thirty exclusive digital wallpapers.</span>
+    </div><div class="lp-tier" data-variant="45147970928838" data-price="500.00">
+      <span class="lp-tier-badge">DIAMOND</span>
+      <strong>Diamond Easy 175,000 Entries — $500.00</strong>
+      <span>50 badass Gas Monkey wallpapers.</span>
+    </div><div class="lp-tier" data-variant="45361749721286" data-price="999.99">
+      <span class="lp-tier-badge">VIP</span>
+      <strong>GMG VIP Easy 350,000 Entries — $999.99</strong>
+      <span>The biggest Easy Entry pack. 50 exclusive giveaway wallpapers.</span>
+    </div>
+  </div>
+      <button class="lp-cta lp-cta-neon" data-lp-atc data-variant="45161554084038">GET YOU SOME OF THAT</button>
+      <div class="lp-guarantee">All Digital Purchases are FINAL - No Refunds</div>
+      <p class="lp-legal">NO PURCHASE NECESSARY. Ends 8/10/2026. Must be: i) a legal US resident of the 48) contiguous United States or DC and age of majority or ii) a legal resident of Canada (excl.Quebec) and age of majority at time of entry. Subject to Official Rules available here. Void where prohibited. Subject to Official Rules available at sharedsweeps.com/rules. Void where prohibited. Sponsored By Shared Sweeps.</p>
+    </section>
+    <h2 class="lp-section-title">From the crew</h2>
+    <section><div class="lp-review">"Get you some of that Sauce ! I ordered the 3 pack and they all taste excellent ! Can't go wrong with the purchase !"<div class="lp-name">— Ron H.</div></div>
+<div class="lp-review">"Received my GMG shirt within just a few days. It fits perfect and look cool. Still waiting to receive that call from Richard..."<div class="lp-name">— Scott W.</div></div>
+<div class="lp-review">"I love it! Its very good quality and my wife is already trying to steal it from me. I will be ordering again."<div class="lp-name">— Mike M.</div></div></section>
+    <h2 class="lp-section-title">Official rules</h2>
+    <section style="padding-bottom:110px"><details><summary>Do I have to buy to enter?</summary><p>NO PURCHASE NECESSARY. Subject to Official Rules. Void where prohibited.</p></details>
+<details><summary>Who can enter?</summary><p>Must be: i) a legal US resident of the 48) contiguous United States or DC and age of majority or ii) a legal resident of Canada (excl.Quebec) and age of majority at time of entry.</p></details>
+<details><summary>Where are the official rules?</summary><p>Subject to Official Rules available here. Official Rules available at sharedsweeps.com/rules. Sponsored By Shared Sweeps.</p></details>
+<details><summary>What is in an Easy Entries pack?</summary><p>Instant entries into the current Gas Monkey Garage giveaway plus exclusive digital wallpapers, as listed on each Easy Entries product. Digital delivery direct from Dallas, Texas.</p></details></section>
+  </main>
+  <div class="lp-sticky" data-lp-sticky>
+    <div>
+      <div class="lp-sticky-price" data-lp-sticky-price>$45.00</div>
+      <div style="font-size:10px;opacity:.7;max-width:42vw;line-height:1.25">1,250 HP | FASTER THAN ANY HYPERCAR | ENTER TO WIN ZR1X</div>
+    </div>
+    <button class="lp-cta lp-cta-neon" data-lp-atc data-variant="45161554084038">GYSOT</button>
+  </div>
+  <script>
+    
+(function () {
+  var offer = document.getElementById('lp-buy');
+  var sticky = document.querySelector('[data-lp-sticky]');
+  if (offer && sticky) {
+    new IntersectionObserver(function (entries) {
+      sticky.classList.toggle('lp-show', !entries[0].isIntersecting && window.scrollY > 400);
+    }, { threshold: 0 }).observe(offer);
+  }
+  function currentItem(btn) {
+    var root = btn.closest('#lp-root');
+    var on = root && (root.querySelector('.lp-tier.lp-on') || root.querySelector('.lp-size button.lp-on'));
+    return {
+      id: Number((on && on.dataset.variant) || btn.dataset.variant),
+      quantity: 1
+    };
+  }
+  document.querySelectorAll('[data-lp-atc]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      btn.disabled = true;
+      var old = btn.textContent;
+      btn.textContent = 'ADDING…';
+      fetch('/cart/add.js', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ items: [currentItem(btn)] })
+      }).then(function (r) {
+        if (!r.ok) throw new Error('cart');
+        window.location.href = '/checkout';
+      }).catch(function () {
+        btn.disabled = false;
+        btn.textContent = old;
+      });
+    });
+  });
+  document.querySelectorAll('.lp-tier').forEach(function (tier) {
+    tier.addEventListener('click', function () {
+      document.querySelectorAll('.lp-tier').forEach(function (t) { t.classList.remove('lp-on'); });
+      tier.classList.add('lp-on');
+      var price = document.querySelector('[data-lp-price]');
+      var stickyP = document.querySelector('[data-lp-sticky-price]');
+      if (price) price.textContent = '$' + tier.dataset.price;
+      if (stickyP) stickyP.textContent = '$' + tier.dataset.price;
+    });
+  });
+  document.querySelectorAll('.lp-size button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.lp-size button').forEach(function (b) { b.classList.remove('lp-on'); });
+      btn.classList.add('lp-on');
+      var price = document.querySelector('[data-lp-price]');
+      var stickyP = document.querySelector('[data-lp-sticky-price]');
+      if (price) price.textContent = '$' + btn.dataset.price;
+      if (stickyP) stickyP.textContent = '$' + btn.dataset.price;
+    });
+  });
+  var bar = document.querySelector('[data-lp-bar-rotate]');
+  if (bar) {
+    var phrases = (bar.getAttribute('data-lp-bar-rotate') || '').split('|').map(function (s) { return s.trim(); }).filter(Boolean);
+    if (phrases.length > 1) {
+      var i = 0;
+      setInterval(function () {
+        i = (i + 1) % phrases.length;
+        bar.textContent = phrases[i];
+      }, 3800);
+    }
+  }
+  var clock = document.querySelector('[data-lp-countdown]');
+  if (clock) {
+    var end = Date.parse(clock.getAttribute('data-end') || '');
+    function pad(n) { return String(n).padStart(2, '0'); }
+    function tick() {
+      var d = isNaN(end) ? 0 : Math.max(0, end - Date.now());
+      var days = Math.floor(d / 86400000);
+      var hrs = Math.floor(d % 86400000 / 3600000);
+      var mins = Math.floor(d % 3600000 / 60000);
+      var secs = Math.floor(d % 60000 / 1000);
+      var map = { '[data-days]': days, '[data-hours]': hrs, '[data-minutes]': mins, '[data-seconds]': secs };
+      Object.keys(map).forEach(function (sel) {
+        var el = clock.querySelector(sel);
+        if (el) el.textContent = pad(map[sel]);
+      });
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
+})();
+
+  </script>
+</div>
+
+
+
+</body>
+</html>

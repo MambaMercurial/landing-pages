@@ -1,0 +1,140 @@
+{
+  "_meta": {
+    "source": "brands/gasmonkey/reference/products.json + reference/easy-entries.json (storefront snapshots, 2026-08-17)",
+    "generated": "2026-08-17",
+    "note": "Variant numericIds are real from the public storefront. No Admin API. No invented SKUs. Selling plans not used on these TEST pages."
+  },
+  "products": [
+    {
+      "title": "Value Easy 15,750 Entries",
+      "handle": "value-easy-4-500-entries",
+      "numericId": "8687171240134",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/WhatsAppImage2025-10-30at4.29.49AM.jpg?v=1761780857",
+      "variants": [
+        { "numericId": "45161554084038", "title": "Default Title", "sku": null, "price": "45.00", "available": true }
+      ]
+    },
+    {
+      "title": "Bronze Easy 26,250 Entries",
+      "handle": "bronze-easy-entry",
+      "numericId": "8461657309382",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/QUICKENTRY-BRONZE.png?v=1761372655",
+      "variants": [
+        { "numericId": "44454917570758", "title": "Default Title", "sku": "EE-Bronze", "price": "75.00", "available": true }
+      ]
+    },
+    {
+      "title": "Silver Easy 35,000 Entries",
+      "handle": "silver-easy-entry",
+      "numericId": "8461657440454",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/QUICKENTRY-SILVER.png?v=1761372309",
+      "variants": [
+        { "numericId": "44454917701830", "title": "Default Title", "sku": "EE-Silver", "price": "100.00", "available": true }
+      ]
+    },
+    {
+      "title": "Gold Easy 70,000 Entries",
+      "handle": "gold-easy-entry",
+      "numericId": "8461657800902",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/QUICKENTRY-GOLD.png?v=1761372597",
+      "variants": [
+        { "numericId": "44454918619334", "title": "Default Title", "sku": "EE-Gold", "price": "200.00", "available": true }
+      ]
+    },
+    {
+      "title": "Platinum Easy 105,000 Entries",
+      "handle": "platinum-easy-entry",
+      "numericId": "8461658194118",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/QUICKENTRY-PLATINUM.png?v=1761372550",
+      "variants": [
+        { "numericId": "44454922420422", "title": "Default Title", "sku": "EE-Platinum", "price": "300.00", "available": true }
+      ]
+    },
+    {
+      "title": "Diamond Easy 175,000 Entries",
+      "handle": "gmg-diamond-entries",
+      "numericId": "8682052223174",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/QUICK_ENTRY_-_DIAMOND.png?v=1761372470",
+      "variants": [
+        { "numericId": "45147970928838", "title": "Default Title", "sku": "EE-Diamond", "price": "500.00", "available": true }
+      ]
+    },
+    {
+      "title": "GMG VIP Easy 350,000 Entries",
+      "handle": "black-diamond-easy-100-000-entries",
+      "numericId": "8733856465094",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/QUICK_ENTRY_-_BLACK_DIAMOND.png?v=1765936075",
+      "variants": [
+        { "numericId": "45361749721286", "title": "Default Title", "sku": "EE-Diamond", "price": "999.99", "available": true }
+      ]
+    },
+    {
+      "title": "GMG Classic Monkey Tee",
+      "handle": "monkey-tee",
+      "numericId": "669162111023",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/products/CLASSIC-MONKEY_BK_BACK_MAINwithbackground.png?v=1708098882",
+      "variants": [
+        { "numericId": "7668579532847", "title": "S", "sku": "GMG1082-LMB-S", "price": "39.00", "available": true },
+        { "numericId": "7668579500079", "title": "M", "sku": "GMG1082-LMB-M", "price": "39.00", "available": true },
+        { "numericId": "7668579467311", "title": "L", "sku": "GMG1082-LMB-L", "price": "39.00", "available": true },
+        { "numericId": "7668579434543", "title": "XL", "sku": "GMG1082-LMB-XL", "price": "39.00", "available": true },
+        { "numericId": "7668579401775", "title": "2XL", "sku": "GMG1082-LMB-2XL", "price": "41.00", "available": true },
+        { "numericId": "7668579369007", "title": "3XL", "sku": "GMG1082-LMB-3XL", "price": "43.00", "available": true },
+        { "numericId": "7832222269487", "title": "4XL", "sku": "GMG1082-LMB-4XL", "price": "43.00", "available": true },
+        { "numericId": "7832222662703", "title": "5XL", "sku": "GMG1082-LMB-5XL", "price": "43.00", "available": true }
+      ]
+    },
+    {
+      "title": "GMG Thick Smell of Asphalt Tee",
+      "handle": "gmg-thick-smell-of-asphalt-tee",
+      "numericId": "8898547089606",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/GMG-Thick-Smell-of-Asphalt-Tee-Back.png?v=1780332164",
+      "variants": [
+        { "numericId": "45892465590470", "title": "S", "sku": "GMT2605630-S", "price": "39.00", "available": true },
+        { "numericId": "45892465623238", "title": "M", "sku": "GMT2605630-M", "price": "39.00", "available": true },
+        { "numericId": "45892465656006", "title": "L", "sku": "GMT2605630-L", "price": "39.00", "available": true },
+        { "numericId": "45892465688774", "title": "XL", "sku": "GMT2605630-XL", "price": "39.00", "available": true },
+        { "numericId": "45892465721542", "title": "2XL", "sku": "GMT2605630-2X", "price": "41.00", "available": true },
+        { "numericId": "45892465754310", "title": "3XL", "sku": "GMT2605630-3X", "price": "43.00", "available": true },
+        { "numericId": "45892465787078", "title": "4XL", "sku": "GMT2605630-4X", "price": "43.00", "available": true },
+        { "numericId": "45892465819846", "title": "5XL", "sku": "GMT2605630-5X", "price": "43.00", "available": true }
+      ]
+    },
+    {
+      "title": "GMG Car Cleaner Bundle",
+      "handle": "gas-monkey-garage-car-cleaner-bundle",
+      "numericId": "7229613506758",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/products/GMG-CAR-CARE-PRODUCT-11.png?v=1708093960",
+      "variants": [
+        { "numericId": "41706650796230", "title": "Default Title", "sku": "GMG-2001", "price": "110.00", "available": true }
+      ]
+    },
+    {
+      "title": "GMG Premium Car Cleaner Bundle",
+      "handle": "gas-monkey-garage-premium-car-cleaner-bundle-3500-bonus-entries",
+      "numericId": "8026468221126",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/files/premiumbundle.png?v=1717527703",
+      "variants": [
+        { "numericId": "43409670734022", "title": "Default Title", "sku": "GMG-2002", "price": "120.00", "available": true }
+      ]
+    },
+    {
+      "title": "GMG All Purpose Cleaner",
+      "handle": "gas-monkey-garage-all-purpose-cleaner-1",
+      "numericId": "7232982286534",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/products/GMG-ALL-PURPOSE.png?v=1708093917",
+      "variants": [
+        { "numericId": "41718350971078", "title": "Default Title", "sku": "GMG-3004", "price": "25.00", "available": true }
+      ]
+    },
+    {
+      "title": "GMG Ceramic Detail Spray",
+      "handle": "gas-monkey-garage-ceramic-detail-spray-1",
+      "numericId": "7232983105734",
+      "image": "https://cdn.shopify.com/s/files/1/3099/2682/products/GMG-CERAMIC-DETAIL.png?v=1708093978",
+      "variants": [
+        { "numericId": "41718353264838", "title": "Default Title", "sku": "GMG-3002", "price": "25.00", "available": true }
+      ]
+    }
+  ]
+}
