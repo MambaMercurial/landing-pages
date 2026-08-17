@@ -1,0 +1,91 @@
+{% comment %}
+  LP Engine — PDP-CRO archetype (navy live-PDP chassis + Gruns-weight buy box).
+  Per-page copy: replace every [BRACKETED] token. Navy tokens only — not cream.
+  Selling plan on data-selling-plan only. Never print TODOs in visible HTML.
+{% endcomment %}
+
+<div id="lp-root" class="lp-pdp">
+  <style>
+    /* Brand fonts + navy PDP tokens — see engine/scripts/build-byeflakes-pdp-cro.mjs */
+  </style>
+
+  <div class="lp-bar">[OFFER VERBATIM — live bar]</div>
+
+  <!-- Optional angle band. Omit on core / gwp / serum. -->
+  <section class="lp-angle">
+    <p class="lp-kicker">[PILLAR KICKER]</p>
+    <h2>[ANGLE H1]</h2>
+    <p>[ONE-SENTENCE MECHANISM]</p>
+  </section>
+
+  <div class="lp-pdp-hero">
+    <div class="lp-gallery">
+      <div class="lp-thumbs">
+        <button type="button" class="lp-thumb lp-on" data-lp-src="[HERO URL]">[thumb]</button>
+      </div>
+      <div class="lp-stage">
+        <img src="[HERO URL]&width=1200" alt="Flakes Complete Bundle" width="1200" height="900">
+        <div class="lp-badges">
+          <span>Dermatologist designed</span>
+          <span>Dr. Bobby Buka</span>
+          <span>Million+ bottles sold</span>
+        </div>
+        <div class="lp-gift-pill">[GALLERY GIFT PILL]</div>
+      </div>
+    </div>
+
+    <section class="lp-buy" id="lp-buy">
+      <div class="lp-proof">★★★★★ 4.39 from 1,545 reviews · 1M+ bottles · 300,000+ customers</div>
+      <h1>Flakes Complete Bundle</h1>
+      <ul class="lp-checks">
+        <li>Works for 95% of customers</li>
+        <li>2% pyrithione zinc — 2× leading brands</li>
+        <li>Free shipping ($5 value) on auto-renew</li>
+      </ul>
+
+      <div class="lp-tier lp-on" data-variant="44669449994561" data-selling-plan="10267787585" data-price="39" data-compare="49" data-day="0.65">
+        <div class="lp-ribbon">[RIBBON — MOST POPULAR: GET 20% OFF]</div>
+        <strong>Auto-Renew &amp; Save 20%</strong>
+        <span class="lp-compare">$49</span> $39 · $0.65/day
+      </div>
+      <div class="lp-tier" data-variant="51041094435137" data-selling-plan="10267787585" data-price="86" data-compare="124" data-day="1.43">
+        <div class="lp-ribbon">BEST VALUE: GET 30% OFF</div>
+        <strong>Auto-Renew &amp; Save 30%</strong>
+        <span class="lp-compare">$124</span> $86 · $1.43/day
+      </div>
+      <div class="lp-tier" data-variant="44669450027329" data-price="49" data-otp="1" data-day="0.82">
+        <strong>One-time purchase</strong> $49
+      </div>
+
+      <label class="lp-addon">
+        <input type="checkbox" data-lp-travel data-variant="49691955921217">
+        Add a travel set +$19 · 50% off first shipment ($10 savings)
+      </label>
+      <label class="lp-addon lp-otp-only">
+        <input type="checkbox" data-lp-brush data-variant="44360127775041">
+        [OTP BRUSH ADD-ON]
+      </label>
+
+      <button class="lp-cta" data-lp-atc data-variant="44669449994561" data-selling-plan="10267787585">Add to cart</button>
+      <p class="lp-otp-link">Not ready to commit? Choose a bundle to buy once</p>
+      <p class="lp-ship">Ships in 3-5 Business Days Due to High Demand</p>
+
+      <div class="lp-triad">
+        <div>30-Day Money-Back Guarantee</div>
+        <div>Dermatologist designed &amp; tested</div>
+        <div>Free shipping ($5 value)</div>
+      </div>
+    </section>
+  </div>
+
+  <div class="lp-ticker">[TICKER]</div>
+  <section class="lp-both">Why you need both.</section>
+</div>
+
+{% schema %}
+{
+  "name": "LP PDP CRO",
+  "settings": [],
+  "presets": []
+}
+{% endschema %}

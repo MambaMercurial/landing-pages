@@ -1,6 +1,6 @@
 # Archetype Library
 
-Seven page archetypes. Each entry: when to use, structure, copy framework. The listicle ships as a complete Liquid skeleton (`listicle/`). Hero-split and stacked-offer are first-class chassis (`hero-split/`, `stacked-offer/`) — do not fake them by restyling a listicle.
+Eight page archetypes. Each entry: when to use, structure, copy framework. The listicle ships as a complete Liquid skeleton (`listicle/`). Hero-split, stacked-offer, and pdp-cro are first-class chassis (`hero-split/`, `stacked-offer/`, `pdp-cro/`) — do not fake them by restyling a listicle.
 
 Deployment ladder (Stuck): listicle first, always → advertorial only after listicles are optimized → hybrid as the scale format → enhanced PDP as the control-beater → quiz later (Phase 3).
 
@@ -58,6 +58,15 @@ Deployment ladder (Stuck): listicle first, always → advertorial only after lis
 **Headline pattern:** numbered or outcome H1 + offer CTA. Trust line glued under the first CTA.
 **Structure:** sticky offer bar → product+proof / H1+CTA split → benefit grid → how-it-works → 3-tier buy box (SAVE / MOST POPULAR / BEST VALUE from catalog tiers) → repeat offer + CTA → FAQ → sticky CTA.
 **Copy rules:** offer stated identically in bar, box, sticky. Catalog prices only — do not invent a discounted dollar amount.
+
+## 8. PDP-CRO — `pdp-cro/`
+
+**Use:** beat the live Complete Bundle PDP. Navy pixel-perfect chassis so the test is the buy box, not a cream listicle.
+**Headline pattern:** buy box H1 stays “Flakes Complete Bundle.” Angle pages put the pillar line in a band *above* the same box.
+**Structure:** live-PDP bar → optional angle band → gallery left / Gruns-weight buy box right (proof, ribbon, $/day, 30-day MBG, travel +$19, OTP brush add-on, guarantee triad, tabs) → ticker → why you need both → reviews → FAQ → sticky.
+**Copy rules:** navy tokens only. Catalog prices only. Selling-plan IDs on `data-selling-plan` only. Zero operator notes in visible HTML.
+
+ByeFlakes pages: `pdp-buybox-core`, `pdp-buybox-gwp`, `pdp-buybox-serum`, `pdp-navy-fungus`, `pdp-navy-zinc`.
 
 ## Shared block conventions (all archetypes)
 
