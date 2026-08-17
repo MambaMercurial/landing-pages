@@ -94,6 +94,34 @@ export const CSS = `
 #lp-root .lp-size { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0; }
 #lp-root .lp-size button { background: #111; color: var(--lp-text); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 8px 12px; cursor: pointer; font-family: var(--lp-font-body); font-weight: 700; }
 #lp-root .lp-size button.lp-on { border-color: var(--lp-accent); color: var(--lp-accent); }
+#lp-root .lp-prize { padding: 36px 20px 28px; text-align: center; background: #000; }
+#lp-root .lp-prize h2 { font-family: var(--lp-font-display); font-size: clamp(28px, 7vw, 48px); text-transform: uppercase; line-height: .95; margin: 12px 0; }
+#lp-root .lp-prize img { width: 100%; max-width: 980px; margin: 0 auto 16px; border-radius: 8px; }
+#lp-root .lp-clock-wrap { background: #111; border-top: 1px solid var(--lp-line); border-bottom: 1px solid var(--lp-line); padding: 28px 16px 32px; text-align: center; }
+#lp-root .lp-clock-wrap h2 { font-family: var(--lp-font-display); font-size: clamp(22px, 5vw, 34px); text-transform: uppercase; margin-bottom: 16px; }
+#lp-root .lp-clock { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+#lp-root .lp-clock-cell { background: #000; border: 1px solid var(--lp-line); min-width: 70px; padding: 12px 10px 10px; }
+#lp-root .lp-clock-cell strong { display: block; font-family: var(--lp-font-display); font-size: 32px; line-height: 1; color: var(--lp-neon); }
+#lp-root .lp-clock-cell span { display: block; font-size: 11px; letter-spacing: .1em; color: var(--lp-muted); margin-top: 4px; }
+#lp-root .lp-how { padding: 36px 0 8px; }
+#lp-root .lp-entry-grid { display: grid; gap: 12px; margin: 16px 0 8px; }
+#lp-root .lp-entry { text-align: left; }
+#lp-root .lp-entry .lp-entry-count { font-family: var(--lp-font-display); font-size: 28px; line-height: 1; color: var(--lp-accent); margin: 4px 0 2px; }
+#lp-root .lp-merch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0 28px; }
+#lp-root .lp-merch { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 10px 10px 14px; text-align: center; }
+#lp-root .lp-merch img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #000; border-radius: var(--lp-radius); }
+#lp-root .lp-merch h3 { font-size: 14px; margin: 10px 0 4px; }
+#lp-root .lp-merch .lp-merch-price { font-weight: 700; color: var(--lp-accent); margin-bottom: 8px; }
+#lp-root .lp-merch .lp-cta { margin-top: 0; padding: 12px 10px; font-size: 13px; }
+#lp-root .lp-merch .lp-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--lp-neon); color: #0A0A0A; border-radius: 100px; padding: 3px 8px; margin-top: 8px; }
+#lp-root .lp-winners { display: grid; gap: 12px; margin: 16px 0 28px; }
+#lp-root .lp-winner { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); overflow: hidden; }
+#lp-root .lp-winner img { width: 100%; height: 160px; object-fit: cover; border-radius: 0; }
+#lp-root .lp-winner-body { padding: 12px 14px 16px; }
+#lp-root .lp-winner-body .lp-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: var(--lp-accent); color: #0A0A0A; border-radius: 100px; padding: 3px 8px; margin-bottom: 8px; }
+#lp-root .lp-winner-body h3 { font-size: 16px; margin-bottom: 4px; }
+#lp-root .lp-winner-body p { font-size: 13px; color: var(--lp-muted); }
+#lp-root .lp-numbers { padding: 8px 0 36px; }
 @media (min-width: 768px) {
   #lp-root .lp-hero { padding-top: 40px; }
   #lp-root .lp-reason { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
@@ -106,6 +134,9 @@ export const CSS = `
   #lp-root .lp-split-photo { order: 0; width: 50%; }
   #lp-root .lp-split-photo img { height: 100%; min-height: calc(100vh - 42px); }
   #lp-root .lp-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+  #lp-root .lp-entry-grid { grid-template-columns: 1fr 1fr; }
+  #lp-root .lp-merch-grid { grid-template-columns: 1fr 1fr 1fr 1fr; }
+  #lp-root .lp-winners { grid-template-columns: 1fr 1fr 1fr; }
 }
 `;
 
@@ -175,6 +206,25 @@ export const JS = `
       }, 3800);
     }
   }
+  var clock = document.querySelector('[data-lp-countdown]');
+  if (clock) {
+    var end = Date.parse(clock.getAttribute('data-end') || '');
+    function pad(n) { return String(n).padStart(2, '0'); }
+    function tick() {
+      var d = isNaN(end) ? 0 : Math.max(0, end - Date.now());
+      var days = Math.floor(d / 86400000);
+      var hrs = Math.floor(d % 86400000 / 3600000);
+      var mins = Math.floor(d % 3600000 / 60000);
+      var secs = Math.floor(d % 60000 / 1000);
+      var map = { '[data-days]': days, '[data-hours]': hrs, '[data-minutes]': mins, '[data-seconds]': secs };
+      Object.keys(map).forEach(function (sel) {
+        var el = clock.querySelector(sel);
+        if (el) el.textContent = pad(map[sel]);
+      });
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
 })();
 `;
 
@@ -190,6 +240,12 @@ export const IMG = {
   ceramic: 'https://cdn.shopify.com/s/files/1/3099/2682/products/GMG-CERAMIC-DETAIL.png?v=1708093978',
   vip: 'https://cdn.shopify.com/s/files/1/3099/2682/files/QUICK_ENTRY_-_BLACK_DIAMOND.png?v=1765936075',
   value: 'https://cdn.shopify.com/s/files/1/3099/2682/files/WhatsAppImage2025-10-30at4.29.49AM.jpg?v=1761780857',
+  hoodie: 'https://cdn.shopify.com/s/files/1/3099/2682/files/GMG-Thick-Smell-of-Asphalt-Hoodie-Back.png?v=1780524964',
+  hauln: 'https://cdn.shopify.com/s/files/1/3099/2682/files/HaulinAceSSBack_bf6081c9-4d21-45d8-a0e4-428eff51fcf2.png?v=1739572662',
+  skull: 'https://cdn.shopify.com/s/files/1/3099/2682/products/skulllogotee.png?v=1708105095',
+  demon: 'https://cdn.shopify.com/s/files/1/3099/2682/files/demonteegreenback.png?v=1709310619',
+  flying: 'https://cdn.shopify.com/s/files/1/3099/2682/products/FLYING-MONKEY_BL_BACK_MAINwithbackground.png?v=1708101736',
+  richards: 'https://cdn.shopify.com/s/files/1/3099/2682/products/richardsfavoriteMockFrontv5.png?v=1708103489',
 };
 
 export const V = {
@@ -212,6 +268,13 @@ export const V = {
   premium: '43409670734022',
   apc: '41718350971078',
   ceramic: '41718353264838',
+  asphaltS: '45892465590470',
+  hoodieS: '45912651169990',
+  haulnS: '44447762579654',
+  skullS: '42667672895686',
+  demonS: '43201403683014',
+  flyingS: '31966739562594',
+  richardsS: '7831568744495',
 };
 
 export const REVIEWS = {
@@ -336,6 +399,7 @@ export function assertNoLeakage(html, slug) {
     /TODO/i, /we will not invent/i, /catalog math/i, /ANGLE-PLAN/i, /list-products/i,
     /operator/i, /Sanjay/i, /human gate/i, /ByeFlakes/i, /byeflakes/i,
     /cream editorial/i, /do not run/i, /not pushed/i,
+    /80eighty/i, /\beighty\b/i, /dream car giveaway/i, /quickentry/i,
   ];
   for (const re of banned) {
     if (re.test(visible)) throw new Error(`${slug}: operator leak ${re} in visible HTML`);

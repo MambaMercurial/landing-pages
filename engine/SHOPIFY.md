@@ -71,6 +71,6 @@ First real push is a draft Page only (`isPublished: false`). Preview from admin.
 - `gmg-entries-zr1x` — ZR1X / Easy Entries lander
 - `gmg-tee-classic` — Classic Monkey Tee PDP-as-LP (first dry-run target)
 - `gmg-car-care` — Car Cleaner Bundle
-- `gysot-home` — homepage-energy **page** (`page.lp-gysot-home`), not `templates/index`
+- `gysot-home` — **priority** prize-first GYSOT **page** (`page.lp-gysot-home`), not `templates/index`
 
 In-repo preview: open `pages/{slug}/mock.html`. No live push required.

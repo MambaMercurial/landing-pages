@@ -96,6 +96,31 @@ ok(/Gas Monkey Garage first/i.test(docs), 'SHOPIFY.md says GMG first');
 ok(/not ByeFlakes/i.test(docs), 'SHOPIFY.md says not ByeFlakes first');
 ok(/gysot-home/.test(docs) && /not a homepage/i.test(docs), 'SHOPIFY.md documents gysot-home as a page');
 
+const gysot = readFileSync(join(pagesDir, 'gysot-home/section.liquid'), 'utf8');
+const gysotHtml = gysot.replace(/<style>[\s\S]*?<\/style>/g, '').replace(/<script>[\s\S]*?<\/script>/g, '');
+const order = ['class="lp-hero', 'id="lp-prize"', 'data-lp-countdown', 'How to enter', 'id="lp-buy"', 'class="lp-merch-grid"', 'Past Winners', 'class="lp-numbers"'];
+let last = -1;
+let orderOk = true;
+for (const marker of order) {
+  const i = gysotHtml.indexOf(marker);
+  if (i < 0 || i < last) orderOk = false;
+  last = i;
+}
+ok(orderOk, 'gysot-home section order: hero → prize → countdown → how-to-enter → tiers → merch → winners → numbers');
+ok(/Easy Entries/.test(gysot) && /999\.99/.test(gysot), 'gysot-home has Easy Entries ladder');
+ok(/GET YOU SOME OF THAT/.test(gysot) && /GYSOT/.test(gysot), 'gysot-home is GYSOT-voiced');
+const gysotFiles = [
+  join(pagesDir, 'gysot-home/brief.md'),
+  join(pagesDir, 'gysot-home/section.liquid'),
+  join(pagesDir, 'gysot-home/template.json'),
+  join(pagesDir, 'gysot-home/mock.html'),
+];
+const bannedMark = /80eighty|\beighty\b|dream car giveaway|quickentry/i;
+for (const f of gysotFiles) {
+  const txt = readFileSync(f, 'utf8');
+  ok(!bannedMark.test(txt), `${f.split('/').slice(-2).join('/')} has no competitor marks`);
+}
+
 if (failed) {
   console.error(`\n${failed} failed`);
   process.exit(1);

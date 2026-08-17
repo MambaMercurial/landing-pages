@@ -280,88 +280,172 @@ ${DOCTRINE}
   writePage(slug, 'GMG Car Cleaner Bundle', brief, wrap(inner, 'LP gmg-car-care'));
 }
 
-// ——— 4. gysot-home (PAGE template, NOT homepage) ———
+// ——— 4. gysot-home (PAGE template, NOT homepage) — priority GMG lander ———
 {
   const slug = 'gysot-home';
   const bar = BAR_350;
   const brief = `# gysot-home — Brief
 
-- **Angle / pillar:** 4 / GYSOT homepage energy
+- **Angle / pillar:** 4 / GYSOT homepage energy — **priority page of the GMG set**
 - **Offer (verbatim on page ≥3×):** GET YOU SOME OF THAT / ALL ORDERS GET 350X EASY ENTRIES
-- **Avatar:** Homepage / blended store traffic
+- **Avatar:** Homepage / blended store + giveaway traffic
 - **Awareness:** Brand-aware
-- **Archetype:** hero-split **page**
+- **Archetype:** prize-first giveaway homepage chassis as a **Page** (not the store homepage)
+- **Section order:** hero → prize → countdown → how to enter → Easy Entries tiers (buy box) → merch grid → winners / reviews → numbers
 - **THIS IS NOT THE STORE HOMEPAGE.** Repo files only: \`sections/lp-gysot-home.liquid\` + \`templates/page.lp-gysot-home.json\`. Never \`templates/index.json\`. Never assign this template as the live homepage. Never write \`theme.liquid\` or \`config/settings_data.json\`.
 - **H1 candidates:**
   1. GET YOU SOME OF THAT
   2. GYSOT
   3. WIN THIS CORVETTE ZR1X
-- **Chosen H1:** #1 (homepage line)
+- **Chosen H1:** #1 (live homepage line)
+- **Prize:** 2026 Corvette ZR1X — "1,250 HP | FASTER THAN ANY HYPERCAR | ENTER TO WIN ZR1X"
+- **Countdown:** live announcement timer copy "300X + 350X EASY ENTRIES ENDS IN" with end date from the live bar (\`2026-08-18 23:59:59\`)
+- **Buy box:** Easy Entries ladder from the live collection — Value $45 / 15,750 through GMG VIP $999.99 / 350,000
+- **Merch grid:** live tees from $39 and hoodie from $64. Badge copy is the live bar: ALL ORDERS GET 350X EASY ENTRIES. Do not invent per-SKU entry counts.
+- **Winners / reviews:** Past Winners module + homepage review verbatims only
+- **Legal:** Homepage NO PURCHASE NECESSARY block only. No invented odds.
 - **Status:** unpublished TEST page template in repo. Do not push. Do not publish. Do not set as homepage.
 
 ${DOCTRINE}
 `;
+
+  const entryCards = [
+    { badge: 'VALUE', name: 'Value Easy', count: '15,750', blurb: 'Five exclusive digital wallpapers. Instant digital delivery.', price: '45.00', variant: V.value },
+    { badge: 'BRONZE', name: 'Bronze Easy', count: '26,250', blurb: 'Eight exclusive digital wallpapers.', price: '75.00', variant: V.bronze },
+    { badge: 'SILVER', name: 'Silver Easy', count: '35,000', blurb: 'Ten exclusive Gas Monkey Garage digital wallpapers.', price: '100.00', variant: V.silver },
+    { badge: 'GOLD', name: 'Gold Easy', count: '70,000', blurb: 'Twenty exclusive digital wallpapers.', price: '200.00', variant: V.gold },
+    { badge: 'PLATINUM', name: 'Platinum Easy', count: '105,000', blurb: 'Thirty exclusive digital wallpapers.', price: '300.00', variant: V.platinum },
+    { badge: 'DIAMOND', name: 'Diamond Easy', count: '175,000', blurb: '50 badass Gas Monkey wallpapers.', price: '500.00', variant: V.diamond },
+    { badge: 'VIP', name: 'GMG VIP Easy', count: '350,000', blurb: 'The biggest Easy Entry pack. 50 exclusive giveaway wallpapers.', price: '999.99', variant: V.vip },
+  ];
+
+  const merch = [
+    { name: 'GMG Classic Monkey Tee', price: '39.00', variant: V.classicS, img: IMG.classic },
+    { name: 'GMG Thick Smell of Asphalt Tee', price: '39.00', variant: V.asphaltS, img: IMG.asphalt },
+    { name: "GMG Richard's Favorite Tee", price: '39.00', variant: V.richardsS, img: IMG.richards },
+    { name: 'GMG Flying Monkey Tire Tee', price: '39.00', variant: V.flyingS, img: IMG.flying },
+    { name: 'GMG Demon Monkey Tee', price: '39.00', variant: V.demonS, img: IMG.demon },
+    { name: 'GMG Skull Logo Tee', price: '39.00', variant: V.skullS, img: IMG.skull },
+    { name: "GMG Hauln' Ace Tee", price: '39.00', variant: V.haulnS, img: IMG.hauln },
+    { name: 'GMG Thick Smell of Asphalt Hoodie', price: '64.00', variant: V.hoodieS, img: IMG.hoodie },
+  ];
+
+  const winners = [
+    { title: "GMG#25: 29' Roadster", name: 'Ian Auclaire', loc: 'Jerome, Idaho', thumb: 'https://img.youtube.com/vi/XnuQjqb0oQE/hqdefault.jpg' },
+    { title: 'GMG#24: $100k', name: 'Dre C.', loc: 'Montana', thumb: 'https://img.youtube.com/vi/4lwrVEOYcJQ/hqdefault.jpg' },
+    { title: 'GMG#23: Blackwing', name: 'Jason R.', loc: 'Kentucky', thumb: 'https://img.youtube.com/vi/Id50_eBmvwQ/hqdefault.jpg' },
+    { title: 'GMG#22: F150 Super cab', name: 'Larry and Tiffany W.', loc: 'Phoenix, AZ', thumb: 'https://img.youtube.com/vi/CbpRphZfkA8/hqdefault.jpg' },
+    { title: 'GMG#21: $100k', name: 'Shannon Robinson', loc: 'Dallas, Texas', thumb: 'https://img.youtube.com/vi/3T1Xiq4EMts/hqdefault.jpg' },
+    { title: 'GMG#20: Demon 170', name: 'Aubrey S.', loc: 'Overland, Kansas', thumb: 'https://img.youtube.com/vi/hRPSrqXuLrc/hqdefault.jpg' },
+  ];
+
   const inner = `
   <div class="lp-bar lp-bar-neon" data-lp-bar-rotate="${esc(BAR_350)}|${esc(BAR_ZR1)}">${esc(bar)}</div>
-  <div class="lp-split">
-    <div class="lp-split-copy">
-      ${logo()}
-      <div class="lp-stars">${STARS}</div>
-      <h1>GET YOU SOME <span class="lp-neon">OF THAT</span></h1>
-      <p class="lp-sub">Official Gas Monkey Garage merch. Easy Entries for a chance to win this BADASS 2026 Corvette ZR1X. GYSOT.</p>
-      <a class="lp-cta lp-cta-neon" href="#lp-buy">GET YOU SOME OF THAT</a>
-      ${chipsHtml(['1,302,423 customers', '33,839 reviews', 'Dallas garage'])}
+
+  <header class="lp-hero lp-wrap">
+    ${logo()}
+    <div class="lp-kicker">GYSOT · Dallas garage</div>
+    <h1>GET YOU SOME <span class="lp-neon">OF THAT</span></h1>
+    <p class="lp-sub">Grab Easy Entries for a chance to Win this BADASS 2026 Corvette ZR1X!</p>
+    <div class="lp-stars">${STARS}</div>
+    <a class="lp-cta lp-cta-neon" href="#lp-buy">GET YOU SOME OF THAT</a>
+    ${chipsHtml(['Official Gas Monkey Garage', 'ALL ORDERS GET 350X EASY ENTRIES', 'NO PURCHASE NECESSARY'])}
+  </header>
+
+  <section class="lp-prize" id="lp-prize">
+    ${img(IMG.zr1x, '2026 Corvette ZR1X', 1600, 900, false)}
+    <div class="lp-kicker">1,250 HP | FASTER THAN ANY HYPERCAR</div>
+    <h2>WIN THIS <span class="lp-neon">CORVETTE ZR1X</span></h2>
+    <p class="lp-sub">HE WON THE ZR1X AND TOOK THE CASH INSTEAD. NOW IT'S YOUR TURN.</p>
+    <p class="lp-sub">Gas Monkey Garage is giving it away. Enter to win now. GYSOT.</p>
+    <a class="lp-cta lp-cta-neon" href="#lp-buy" style="max-width:420px;margin:16px auto 0">ENTER TO WIN ZR1X</a>
+  </section>
+
+  <section class="lp-clock-wrap" data-lp-countdown data-end="2026-08-18T23:59:59">
+    <h2>300X + 350X EASY ENTRIES ENDS IN</h2>
+    <div class="lp-clock">
+      <div class="lp-clock-cell"><strong data-days>00</strong><span>DAY</span></div>
+      <div class="lp-clock-cell"><strong data-hours>00</strong><span>HR</span></div>
+      <div class="lp-clock-cell"><strong data-minutes>00</strong><span>MIN</span></div>
+      <div class="lp-clock-cell"><strong data-seconds>00</strong><span>SEC</span></div>
+    </div>
+  </section>
+
+  <main class="lp-wrap-wide">
+    <section class="lp-how">
+      <h2 class="lp-section-title">How to enter</h2>
+      ${howSteps([
+        { h: 'Grab Easy Entries', p: 'Out of time? Easy Entries packs drop you straight into the giveaway. Value 15,750 entries at $45 up to GMG VIP 350,000 entries at $999.99. Instant digital delivery from Dallas, Texas.' },
+        { h: 'Or shop the merch', p: 'ALL ORDERS GET 350X EASY ENTRIES. Every dollar spent gets you entries to the latest Gas Monkey Giveaway. Tees from $39. Hoodies from $64.' },
+        { h: 'No purchase necessary', p: 'NO PURCHASE NECESSARY. Subject to Official Rules. Void where prohibited.' },
+      ])}
+    </section>
+
+    <section class="lp-offer" id="lp-buy">
+      <h2 class="lp-section-title">Easy Entries</h2>
+      <p class="lp-sub" style="text-align:center">Running short on time? Hit the throttle. Instant digital delivery. No forms, no waiting.</p>
+      <div class="lp-price">$<span data-lp-price>45.00</span></div>
+      <div style="font-size:14.5px;opacity:.8">${esc(BAR_350)}</div>
+      <div class="lp-entry-grid">
+        ${entryCards.map((t, i) => `<div class="lp-tier lp-entry${i === 0 ? ' lp-on' : ''}" data-variant="${t.variant}" data-price="${t.price}">
+          <span class="lp-tier-badge">${esc(t.badge)}</span>
+          <div class="lp-entry-count">${esc(t.count)}</div>
+          <strong>${esc(t.name)} Entries — $${t.price}</strong>
+          <span>${esc(t.blurb)}</span>
+        </div>`).join('')}
+      </div>
+      <button class="lp-cta lp-cta-neon" data-lp-atc data-variant="${V.value}">GET YOU SOME OF THAT</button>
+      <div class="lp-guarantee">All Digital Purchases are FINAL - No Refunds</div>
+      ${legalBlock()}
+    </section>
+
+    <h2 class="lp-section-title">Get the gear</h2>
+    <p class="lp-sub" style="text-align:center">Official Gas Monkey Garage merch. ${esc(BAR_350)}.</p>
+    <div class="lp-merch-grid">
+      ${merch.map((m) => `<div class="lp-merch">
+        ${img(m.img, m.name, 600, 600, true).replace('class="lp-reason-img"', '')}
+        <div class="lp-badge">350X EASY ENTRIES</div>
+        <h3>${esc(m.name)}</h3>
+        <div class="lp-merch-price">$${m.price}</div>
+        <button class="lp-cta" data-lp-atc data-variant="${m.variant}">GYSOT</button>
+      </div>`).join('')}
+    </div>
+
+    <h2 class="lp-section-title">Past Winners</h2>
+    <p class="lp-sub" style="text-align:center">Gas Monkey Garage Winner. HE WON THE ZR1X AND TOOK THE CASH INSTEAD. NOW IT'S YOUR TURN.</p>
+    <div class="lp-winners">
+      ${winners.map((w) => `<div class="lp-winner">
+        <img src="${w.thumb}" alt="${esc(w.title)}" width="480" height="270" loading="lazy">
+        <div class="lp-winner-body">
+          <div class="lp-badge">Gas Monkey Garage Winner</div>
+          <h3>${esc(w.title)}</h3>
+          <p>${esc(w.name)} · ${esc(w.loc)}</p>
+        </div>
+      </div>`).join('')}
+    </div>
+
+    <h2 class="lp-section-title">From the crew</h2>
+    <section>${reviewsHtml(['scott', 'mike', 'jame', 'ron'])}</section>
+
+    <section class="lp-numbers">
+      <h2 class="lp-section-title">The crew</h2>
       ${statsHtml([
-        { n: '1.3M+', l: 'Customers on the crew' },
+        { n: '1,302,423', l: 'Customers who have joined the Gas Monkey Crew' },
         { n: '33,839', l: 'Reviews on the homepage' },
         { n: '350X', l: 'Easy Entries on every order' },
       ])}
-    </div>
-    <div class="lp-split-photo">
-      ${img(IMG.zr1x, '2026 Corvette ZR1X', 1400, 1600, false).replace('class="lp-reason-img"', '')}
-    </div>
-  </div>
-  <main class="lp-wrap">
-    ${howSteps([
-      { h: 'Rep the garage', p: 'GMG Classic Monkey Tee from $39. Hoodies from $64. The shirt that represents the Garage.' },
-      { h: 'Clean it the shop way', p: 'Car care bottles $25. GMG Car Cleaner Bundle $110. Same cleaners used inside Gas Monkey Garage.' },
-      { h: 'Get in the giveaway', p: 'ALL ORDERS GET 350X EASY ENTRIES. Easy Entries packs from $45 to $999.99. NO PURCHASE NECESSARY. Subject to Official Rules.' },
-    ])}
-    <section class="lp-offer" id="lp-buy">
-      <h2 class="lp-section-title">GET YOU SOME OF THAT</h2>
-      <div class="lp-price">$<span data-lp-price>39.00</span></div>
-      <div style="font-size:14.5px;opacity:.8">${esc(BAR_350)}</div>
-      <div class="lp-tiers">
-        <div class="lp-tier lp-on" data-variant="${V.classicL}" data-price="39.00">
-          <span class="lp-tier-badge">MERCH</span>
-          <strong>GMG Classic Monkey Tee — $39.00</strong>
-          <span>The tee that built the brand. S–XL $39.</span>
-        </div>
-        <div class="lp-tier" data-variant="${V.value}" data-price="45.00">
-          <span class="lp-tier-badge">ENTRIES</span>
-          <strong>Value Easy 15,750 Entries — $45.00</strong>
-          <span>Instant digital delivery. Five wallpapers.</span>
-        </div>
-        <div class="lp-tier" data-variant="${V.bundle}" data-price="110.00">
-          <span class="lp-tier-badge">CARE</span>
-          <strong>GMG Car Cleaner Bundle — $110.00</strong>
-          <span>Same cleaners used inside the Garage.</span>
-        </div>
-      </div>
-      <button class="lp-cta lp-cta-neon" data-lp-atc data-variant="${V.classicL}">GET YOU SOME OF THAT</button>
-      <div class="lp-guarantee">Every dollar spent gets you entries to the latest Gas Monkey Giveaway.</div>
-      ${legalBlock()}
     </section>
-    <h2 class="lp-section-title">From the crew</h2>
-    <section>${reviewsHtml(['scott', 'mike', 'jame', 'ron'])}</section>
+
     <h2 class="lp-section-title">Official rules</h2>
     <section style="padding-bottom:110px">${faqsHtml([
-      { q: 'Is this the homepage?', a: 'This is a Gas Monkey Garage landing page. Shop the official store at gasmonkeygarage.com for the live homepage.' },
-      { q: 'Do I have to buy to enter a giveaway?', a: 'NO PURCHASE NECESSARY. Subject to Official Rules. Void where prohibited.' },
+      { q: 'Do I have to buy to enter?', a: 'NO PURCHASE NECESSARY. Subject to Official Rules. Void where prohibited.' },
+      { q: 'Who can enter?', a: 'Must be: i) a legal US resident of the 48) contiguous United States or DC and age of majority or ii) a legal resident of Canada (excl.Quebec) and age of majority at time of entry.' },
+      { q: 'Where are the official rules?', a: 'Subject to Official Rules available here. Official Rules available at sharedsweeps.com/rules. Sponsored By Shared Sweeps.' },
       { q: 'What does GYSOT mean?', a: 'GET YOU SOME OF THAT.' },
+      { q: 'What is in an Easy Entries pack?', a: 'Instant entries into the current Gas Monkey Garage giveaway plus exclusive digital wallpapers, as listed on each Easy Entries product. Digital delivery direct from Dallas, Texas. All Digital Purchases are FINAL - No Refunds.' },
     ])}</section>
   </main>
-  ${sticky({ price: '39.00', bar, variant: V.classicL, cta: 'GET YOU SOME OF THAT', ctaShort: 'GYSOT', neon: true })}`;
+  ${sticky({ price: '45.00', bar, variant: V.value, cta: 'GET YOU SOME OF THAT', ctaShort: 'GYSOT', neon: true })}`;
   writePage(slug, 'GYSOT', brief, wrap(inner, 'LP gysot-home'));
 }
 

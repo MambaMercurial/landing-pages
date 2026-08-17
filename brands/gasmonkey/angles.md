@@ -7,7 +7,7 @@
 | 1 | ZR1X / Easy Entries | "Enter to win" / short on time / skip the forms | Performance LP (entry tiers) | TEST draft |
 | 2 | Classic merch / skull tee | Wear the garage — Classic Monkey or Thick Smell of Asphalt | Stacked-offer PDP-as-LP | TEST draft |
 | 3 | Car care / garage in a box | Same cleaners the Dallas shop uses | Performance LP (bundle) | TEST draft |
-| 4 | GYSOT homepage energy | Get you some of that — merch + giveaway + crew size | Hero-split **page** (not the store homepage) | TEST draft (`gysot-home`) |
+| 4 | GYSOT homepage energy | Get you some of that — merch + giveaway + crew size | Prize-first giveaway homepage chassis as a **page** (not the store homepage) | **PRIORITY** TEST draft (`gysot-home`) |
 
 Rules:
 
