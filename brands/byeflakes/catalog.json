@@ -81,8 +81,8 @@
       ],
       "sellingPlans": [
         {
-          "numericId": "TODO_SELLING_PLAN_BUNDLE_60DAY",
-          "name": "Ships every 60 days (Recharge) — TODO: pull via list-products.mjs"
+          "numericId": "10267787585",
+          "name": "Ships every 60 days (Recharge) — from live PDP snapshot reference/pdp.html data-selling-plan-id"
         }
       ]
     },

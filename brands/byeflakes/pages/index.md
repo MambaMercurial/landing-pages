@@ -27,7 +27,12 @@
 | 2026-08-14 | hero-split-zinc | 3 / 2x zinc + Dr. Buka | hero-split | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | stacked-brush-gwp | 9 / offer test (GWP) | stacked-offer | 20% OFF + FREE SCALP BRUSH | repo draft — not pushed | — | awaiting ads |
 | 2026-08-14 | stacked-so-effective | Brand line / warmer traffic | stacked-offer | END DANDRUFF & GET 30% OFF + FREE SHIPPING | repo draft — not pushed | — | awaiting ads |
+| 2026-08-17 | pdp-buybox-core | 9 / routine/system | pdp-cro | END DANDRUFF & GET 30% OFF + Free shipping / Free scalp brush with auto-renew | repo draft — not pushed | — | awaiting ads |
+| 2026-08-17 | pdp-buybox-gwp | 9 / offer test (GWP) | pdp-cro | END DANDRUFF & GET 30% OFF + Free shipping / Free scalp brush with auto-renew | repo draft — not pushed | — | awaiting ads |
+| 2026-08-17 | pdp-buybox-serum | 9 / routine/system | pdp-cro | END DANDRUFF & GET 30% OFF + Free shipping / Free scalp brush with auto-renew | repo draft — not pushed | — | awaiting ads |
+| 2026-08-17 | pdp-navy-fungus | 3 / mechanism (Malassezia) | pdp-cro | END DANDRUFF & GET 30% OFF + Free shipping / Free scalp brush with auto-renew | repo draft — not pushed | — | awaiting ads |
+| 2026-08-17 | pdp-navy-zinc | 3 / 2x zinc + Dr. Buka | pdp-cro | END DANDRUFF & GET 30% OFF + Free shipping / Free scalp brush with auto-renew | repo draft — not pushed | — | awaiting ads |
 
 Log every page here at push time. 48h after ads go live, record spend + verdict (kill / iterate / polish-and-scale). A winner = net-new spend at target ROAS, not just CVR.
 
-**Not published.** Do not run `push-page.mjs` until a human gate. Selling-plan IDs are `TODO` until `list-products.mjs` runs against a live Admin token.
+**Not published.** Do not run `push-page.mjs` until a human gate. PDP-CRO pages use selling-plan `10267787585` from the live PDP snapshot on `data-selling-plan` only. Older listicles still carry `TODO` until `list-products.mjs` runs.

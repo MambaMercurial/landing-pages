@@ -81,6 +81,11 @@ Flakes (`facebook.com/byeflakes/`), The Dandruff Guy (`61581533080681`), MaxNoSl
 | `hero-split-zinc` | 2x more pyrithione zinc than leading brands | Format test vs `2x-zinc-derm` | Winner body line 2 |
 | **`stacked-brush-gwp`** | **20% off + Free Scalp Brush** | Format test vs `gwp-brush-hero` | Offer-led; 3-tier buy box; CTA “Get the free brush” |
 | **`stacked-so-effective`** | **So effective, we almost feel bad for dandruff.** | Site / retarget only | **Only format-variety page that uses 30% + free shipping** |
+| **`pdp-buybox-core`** | **Flakes Complete Bundle** | Live bundle PDP (control-beater) | Sterling 2026-08-17 navy + Gruns buy box. Core template. |
+| `pdp-buybox-gwp` | Flakes Complete Bundle (brush as free gift) | Same PDP, GWP framing | OTP brush add-on + sub GWP |
+| `pdp-buybox-serum` | Flakes Complete Bundle (Best Value default) | Same PDP, AOV $65 | Night Shift / 30% tier selected |
+| `pdp-navy-fungus` | You’ve been told dandruff is dryness. It’s a fungus. | Same buy box, fungus band above | Do not overwrite `fungus-not-dryness` |
+| `pdp-navy-zinc` | 2x more pyrithione zinc than leading brands | Same buy box, zinc/Buka band above | Do not overwrite `2x-zinc-derm` / `hero-split-zinc` |
 
 ## Offer source of truth
 
@@ -102,7 +107,7 @@ Flakes (`facebook.com/byeflakes/`), The Dandruff Guy (`61581533080681`), MaxNoSl
 4. Hair-growth: Scotty ad is scalp/follicles/thinning + 20% → quiz. No minox/fin replacement claims.
 5. `/pages/enddandruff-lp` and `/pages/10-reasons` 404’d Aug 14 2026.
 6. Intelligems 30% vs $39 — site only.
-7. Advertorial / hybrid / performance adapted from `listicle/`. **Format variety (not listicle clones):** `hero-split/` and `stacked-offer/` templates + `hero-split-home`, `hero-split-black-shirt`, `hero-split-zinc`, `stacked-brush-gwp`, `stacked-so-effective`. `stacked-so-effective` is the only format-variety page on the 30% + free shipping site offer.
+7. Advertorial / hybrid / performance adapted from `listicle/`. **Format variety (not listicle clones):** `hero-split/`, `stacked-offer/`, and `pdp-cro/` templates. `pdp-cro` is the navy live-PDP chassis (Sterling 2026-08-17) — do not restyle cream listicles into it.
 8. 25 cards ≠ the full ~350. Beard, itch, timeline, contrarian static may still exist lower in the library — keep those pages; don’t send the proven cluster to them.
 
 ## Doctrine
