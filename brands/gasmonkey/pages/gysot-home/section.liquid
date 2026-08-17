@@ -1,0 +1,256 @@
+{% comment %}
+  LP Engine — generated Gas Monkey Garage PAGE (not a homepage).
+  Theme writes if ever pushed: sections/lp-*.liquid + templates/page.lp-*.json only.
+  Never templates/index*. Never assign as the store homepage.
+  Tokens from brand.md. Claims from brand.md / offers.md / reference/.
+{% endcomment %}
+
+<div id="lp-root">
+  <style>
+    
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Rethink+Sans:wght@400;600;700&family=Saira:wght@600;700&display=swap');
+
+    
+#lp-root {
+  --lp-accent: #FF6600;
+  --lp-accent-2: #FF8C00;
+  --lp-neon: #48FF00;
+  --lp-bg: #0A0A0A;
+  --lp-surface: #161616;
+  --lp-text: #F5F5F5;
+  --lp-muted: #B5B5B5;
+  --lp-line: #303030;
+  --lp-radius: 4px;
+  --lp-font-body: 'Rethink Sans', system-ui, sans-serif;
+  --lp-font-display: 'Passion One', Impact, sans-serif;
+  --lp-font-bar: 'Saira', system-ui, sans-serif;
+  font-family: var(--lp-font-body);
+  color: var(--lp-text);
+  background: var(--lp-bg);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+#lp-root * { box-sizing: border-box; margin: 0; }
+#lp-root img { max-width: 100%; height: auto; display: block; border-radius: var(--lp-radius); }
+#lp-root .lp-wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+#lp-root .lp-wrap-wide { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+#lp-root .lp-bar { background: var(--lp-accent); color: #0A0A0A; text-align: center; padding: 10px 16px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-family: var(--lp-font-bar); }
+#lp-root .lp-bar.lp-bar-neon { background: var(--lp-neon); }
+#lp-root .lp-logo { width: 160px; height: auto; margin: 18px auto 0; display: block; border-radius: 0; }
+#lp-root .lp-hero { padding: 28px 0 20px; text-align: center; }
+#lp-root .lp-hero h1 { font-family: var(--lp-font-display); font-size: clamp(34px, 9vw, 56px); line-height: .95; margin-bottom: 12px; text-transform: uppercase; }
+#lp-root .lp-hero h1 .lp-accent { color: var(--lp-accent); }
+#lp-root .lp-hero h1 .lp-neon { color: var(--lp-neon); }
+#lp-root .lp-hero p.lp-sub { font-size: 17px; color: var(--lp-muted); margin-bottom: 12px; }
+#lp-root .lp-kicker { font-family: var(--lp-font-bar); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--lp-accent); margin-bottom: 10px; }
+#lp-root .lp-stars { color: var(--lp-accent); font-size: 14.5px; font-weight: 600; margin-bottom: 16px; }
+#lp-root .lp-value { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 16px 0 8px; text-align: left; }
+#lp-root .lp-value div { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 10px 12px; font-size: 13px; }
+#lp-root .lp-value strong { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--lp-accent); margin-bottom: 2px; }
+#lp-root .lp-reason { padding: 26px 0; border-top: 1px solid var(--lp-line); }
+#lp-root .lp-reason h2 { font-family: var(--lp-font-display); font-size: 26px; line-height: 1.1; margin-bottom: 10px; text-transform: uppercase; }
+#lp-root .lp-reason h2 .lp-num { color: var(--lp-accent); }
+#lp-root .lp-reason p { margin-bottom: 12px; font-size: 16.5px; color: var(--lp-muted); }
+#lp-root .lp-offer { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: 8px; padding: 24px; margin: 30px 0; text-align: center; }
+#lp-root .lp-price { font-size: 28px; font-weight: 700; margin: 10px 0 2px; font-family: var(--lp-font-display); }
+#lp-root .lp-compare { text-decoration: line-through; opacity: .5; font-weight: 400; font-size: 19px; margin-left: 8px; }
+#lp-root .lp-cta { display: block; width: 100%; padding: 18px 24px; margin-top: 14px; background: var(--lp-accent); color: #0A0A0A; font-family: var(--lp-font-bar); font-size: 16px; font-weight: 700; border: 0; border-radius: var(--lp-radius); cursor: pointer; text-align: center; text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }
+#lp-root .lp-cta:hover { filter: brightness(1.08); }
+#lp-root .lp-cta.lp-cta-neon { background: var(--lp-neon); }
+#lp-root .lp-cta[disabled] { opacity: .7; }
+#lp-root .lp-guarantee { font-size: 13px; color: var(--lp-muted); margin-top: 10px; }
+#lp-root .lp-legal { font-size: 11.5px; color: var(--lp-muted); line-height: 1.45; margin-top: 12px; }
+#lp-root .lp-review { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 18px; margin: 12px 0; font-size: 15.5px; }
+#lp-root .lp-review .lp-name { font-weight: 700; font-size: 13.5px; margin-top: 8px; color: var(--lp-muted); }
+#lp-root details { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 14px 18px; margin: 8px 0; }
+#lp-root details summary { font-weight: 700; cursor: pointer; font-size: 15.5px; }
+#lp-root details p { padding-top: 10px; font-size: 15px; color: var(--lp-muted); }
+#lp-root .lp-sticky { position: fixed; bottom: 0; left: 0; right: 0; background: #111; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); display: flex; gap: 12px; align-items: center; box-shadow: 0 -4px 16px rgb(0 0 0 / 40%); z-index: 50; transform: translateY(110%); transition: transform .25s; border-top: 2px solid var(--lp-accent); }
+#lp-root .lp-sticky.lp-show { transform: none; }
+#lp-root .lp-sticky .lp-cta { margin: 0; padding: 14px 18px; flex: 1; }
+#lp-root .lp-sticky .lp-sticky-price { font-weight: 700; font-size: 15px; white-space: nowrap; }
+#lp-root .lp-section-title { font-family: var(--lp-font-display); font-size: 30px; text-align: center; margin: 34px 0 8px; text-transform: uppercase; }
+#lp-root .lp-tiers { display: grid; gap: 10px; margin: 14px 0; text-align: left; }
+#lp-root .lp-tier { border: 2px solid var(--lp-line); border-radius: var(--lp-radius); padding: 12px 14px; cursor: pointer; background: #111; }
+#lp-root .lp-tier.lp-on { border-color: var(--lp-accent); box-shadow: 0 0 0 1px var(--lp-accent); }
+#lp-root .lp-tier strong { display: block; font-size: 15px; }
+#lp-root .lp-tier span { font-size: 13px; color: var(--lp-muted); }
+#lp-root .lp-tier-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--lp-accent); color: #0A0A0A; border-radius: 100px; padding: 3px 8px; margin-bottom: 6px; }
+#lp-root .lp-benefits { display: grid; gap: 10px; margin: 18px 0; }
+#lp-root .lp-ben { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 14px 16px; }
+#lp-root .lp-ben h3 { font-size: 16px; margin-bottom: 4px; }
+#lp-root .lp-steps { counter-reset: step; margin: 16px 0 24px; }
+#lp-root .lp-step { counter-increment: step; background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 14px 16px 14px 52px; position: relative; margin: 8px 0; }
+#lp-root .lp-step::before { content: counter(step); position: absolute; left: 14px; top: 14px; width: 26px; height: 26px; border-radius: 100px; background: var(--lp-accent); color: #0A0A0A; font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+#lp-root .lp-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; width: 100%; margin-top: 22px; }
+#lp-root .lp-stat { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 12px 8px; text-align: center; }
+#lp-root .lp-stat strong { display: block; font-family: var(--lp-font-display); font-size: 22px; line-height: 1.1; margin-bottom: 4px; color: var(--lp-accent); }
+#lp-root .lp-stat span { display: block; font-size: 12px; color: var(--lp-muted); }
+#lp-root .lp-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+#lp-root .lp-chip { font-size: 11.5px; line-height: 1.3; color: var(--lp-muted); background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: 100px; padding: 7px 12px; }
+#lp-root .lp-split { display: flex; flex-direction: column; background: var(--lp-bg); }
+#lp-root .lp-split-photo { order: -1; position: relative; background: #000; }
+#lp-root .lp-split-photo img { width: 100%; height: 46vh; object-fit: cover; border-radius: 0; }
+#lp-root .lp-split-copy { padding: 28px 22px 36px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+#lp-root .lp-split-copy .lp-logo { margin: 0 0 18px; }
+#lp-root .lp-split-copy h1 { font-family: var(--lp-font-display); font-size: clamp(36px, 9vw, 58px); line-height: .95; margin: 0 0 14px; text-transform: uppercase; }
+#lp-root .lp-grid-3 { display: grid; gap: 10px; margin: 18px 0; }
+#lp-root .lp-grid-3 > div { background: var(--lp-surface); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 16px; }
+#lp-root .lp-grid-3 h3 { font-size: 16px; margin-bottom: 6px; }
+#lp-root .lp-size { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 12px 0; }
+#lp-root .lp-size button { background: #111; color: var(--lp-text); border: 1px solid var(--lp-line); border-radius: var(--lp-radius); padding: 8px 12px; cursor: pointer; font-family: var(--lp-font-body); font-weight: 700; }
+#lp-root .lp-size button.lp-on { border-color: var(--lp-accent); color: var(--lp-accent); }
+@media (min-width: 768px) {
+  #lp-root .lp-hero { padding-top: 40px; }
+  #lp-root .lp-reason { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+  #lp-root .lp-value { grid-template-columns: repeat(4, 1fr); }
+  #lp-root .lp-benefits { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media (min-width: 900px) {
+  #lp-root .lp-split { flex-direction: row; min-height: calc(100vh - 42px); }
+  #lp-root .lp-split-copy { order: 0; width: 50%; justify-content: center; padding: 48px 56px; }
+  #lp-root .lp-split-photo { order: 0; width: 50%; }
+  #lp-root .lp-split-photo img { height: 100%; min-height: calc(100vh - 42px); }
+  #lp-root .lp-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+}
+
+  </style>
+  
+  <div class="lp-bar lp-bar-neon" data-lp-bar-rotate="ALL ORDERS GET 350X EASY ENTRIES|1,250 HP | FASTER THAN ANY HYPERCAR | ENTER TO WIN ZR1X">ALL ORDERS GET 350X EASY ENTRIES</div>
+  <div class="lp-split">
+    <div class="lp-split-copy">
+      <img class="lp-logo" src="https://www.gasmonkeygarage.com/cdn/shop/files/gas-monkey_1.png" alt="Gas Monkey Garage" width="190" height="74">
+      <div class="lp-stars">★★★★★ 1,302,423 customers · 33,839 reviews</div>
+      <h1>GET YOU SOME <span class="lp-neon">OF THAT</span></h1>
+      <p class="lp-sub">Official Gas Monkey Garage merch. Easy Entries for a chance to win this BADASS 2026 Corvette ZR1X. GYSOT.</p>
+      <a class="lp-cta lp-cta-neon" href="#lp-buy">GET YOU SOME OF THAT</a>
+      <div class="lp-chips"><div class="lp-chip">1,302,423 customers</div><div class="lp-chip">33,839 reviews</div><div class="lp-chip">Dallas garage</div></div>
+      <div class="lp-stats"><div class="lp-stat"><strong>1.3M+</strong><span>Customers on the crew</span></div><div class="lp-stat"><strong>33,839</strong><span>Reviews on the homepage</span></div><div class="lp-stat"><strong>350X</strong><span>Easy Entries on every order</span></div></div>
+    </div>
+    <div class="lp-split-photo">
+      <img  src="https://www.gasmonkeygarage.com/cdn/shop/files/CORVETTE-ZR1X-_-MYSTERY-TRUCK---300XDESKTOP.png?width=1400" alt="2026 Corvette ZR1X" width="1400" height="1600">
+    </div>
+  </div>
+  <main class="lp-wrap">
+    <div class="lp-steps"><div class="lp-step"><strong>Rep the garage</strong><p>GMG Classic Monkey Tee from $39. Hoodies from $64. The shirt that represents the Garage.</p></div><div class="lp-step"><strong>Clean it the shop way</strong><p>Car care bottles $25. GMG Car Cleaner Bundle $110. Same cleaners used inside Gas Monkey Garage.</p></div><div class="lp-step"><strong>Get in the giveaway</strong><p>ALL ORDERS GET 350X EASY ENTRIES. Easy Entries packs from $45 to $999.99. NO PURCHASE NECESSARY. Subject to Official Rules.</p></div></div>
+    <section class="lp-offer" id="lp-buy">
+      <h2 class="lp-section-title">GET YOU SOME OF THAT</h2>
+      <div class="lp-price">$<span data-lp-price>39.00</span></div>
+      <div style="font-size:14.5px;opacity:.8">ALL ORDERS GET 350X EASY ENTRIES</div>
+      <div class="lp-tiers">
+        <div class="lp-tier lp-on" data-variant="7668579467311" data-price="39.00">
+          <span class="lp-tier-badge">MERCH</span>
+          <strong>GMG Classic Monkey Tee — $39.00</strong>
+          <span>The tee that built the brand. S–XL $39.</span>
+        </div>
+        <div class="lp-tier" data-variant="45161554084038" data-price="45.00">
+          <span class="lp-tier-badge">ENTRIES</span>
+          <strong>Value Easy 15,750 Entries — $45.00</strong>
+          <span>Instant digital delivery. Five wallpapers.</span>
+        </div>
+        <div class="lp-tier" data-variant="41706650796230" data-price="110.00">
+          <span class="lp-tier-badge">CARE</span>
+          <strong>GMG Car Cleaner Bundle — $110.00</strong>
+          <span>Same cleaners used inside the Garage.</span>
+        </div>
+      </div>
+      <button class="lp-cta lp-cta-neon" data-lp-atc data-variant="7668579467311">GET YOU SOME OF THAT</button>
+      <div class="lp-guarantee">Every dollar spent gets you entries to the latest Gas Monkey Giveaway.</div>
+      <p class="lp-legal">NO PURCHASE NECESSARY. Ends 8/10/2026. Must be: i) a legal US resident of the 48) contiguous United States or DC and age of majority or ii) a legal resident of Canada (excl.Quebec) and age of majority at time of entry. Subject to Official Rules available here. Void where prohibited. Subject to Official Rules available at sharedsweeps.com/rules. Void where prohibited. Sponsored By Shared Sweeps.</p>
+    </section>
+    <h2 class="lp-section-title">From the crew</h2>
+    <section><div class="lp-review">"Received my GMG shirt within just a few days. It fits perfect and look cool. Still waiting to receive that call from Richard..."<div class="lp-name">— Scott W.</div></div>
+<div class="lp-review">"I love it! Its very good quality and my wife is already trying to steal it from me. I will be ordering again."<div class="lp-name">— Mike M.</div></div>
+<div class="lp-review">"Always amazing supporting our troops! This is my fav tee and can't wait to order another one!"<div class="lp-name">— Jame T.</div></div>
+<div class="lp-review">"Get you some of that Sauce ! I ordered the 3 pack and they all taste excellent ! Can't go wrong with the purchase !"<div class="lp-name">— Ron H.</div></div></section>
+    <h2 class="lp-section-title">Official rules</h2>
+    <section style="padding-bottom:110px"><details><summary>Is this the homepage?</summary><p>This is a Gas Monkey Garage landing page. Shop the official store at gasmonkeygarage.com for the live homepage.</p></details>
+<details><summary>Do I have to buy to enter a giveaway?</summary><p>NO PURCHASE NECESSARY. Subject to Official Rules. Void where prohibited.</p></details>
+<details><summary>What does GYSOT mean?</summary><p>GET YOU SOME OF THAT.</p></details></section>
+  </main>
+  <div class="lp-sticky" data-lp-sticky>
+    <div>
+      <div class="lp-sticky-price" data-lp-sticky-price>$39.00</div>
+      <div style="font-size:10px;opacity:.7;max-width:42vw;line-height:1.25">ALL ORDERS GET 350X EASY ENTRIES</div>
+    </div>
+    <button class="lp-cta lp-cta-neon" data-lp-atc data-variant="7668579467311">GYSOT</button>
+  </div>
+  <script>
+    
+(function () {
+  var offer = document.getElementById('lp-buy');
+  var sticky = document.querySelector('[data-lp-sticky]');
+  if (offer && sticky) {
+    new IntersectionObserver(function (entries) {
+      sticky.classList.toggle('lp-show', !entries[0].isIntersecting && window.scrollY > 400);
+    }, { threshold: 0 }).observe(offer);
+  }
+  function currentItem(btn) {
+    var root = btn.closest('#lp-root');
+    var on = root && (root.querySelector('.lp-tier.lp-on') || root.querySelector('.lp-size button.lp-on'));
+    return {
+      id: Number((on && on.dataset.variant) || btn.dataset.variant),
+      quantity: 1
+    };
+  }
+  document.querySelectorAll('[data-lp-atc]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      btn.disabled = true;
+      var old = btn.textContent;
+      btn.textContent = 'ADDING…';
+      fetch('/cart/add.js', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ items: [currentItem(btn)] })
+      }).then(function (r) {
+        if (!r.ok) throw new Error('cart');
+        window.location.href = '/checkout';
+      }).catch(function () {
+        btn.disabled = false;
+        btn.textContent = old;
+      });
+    });
+  });
+  document.querySelectorAll('.lp-tier').forEach(function (tier) {
+    tier.addEventListener('click', function () {
+      document.querySelectorAll('.lp-tier').forEach(function (t) { t.classList.remove('lp-on'); });
+      tier.classList.add('lp-on');
+      var price = document.querySelector('[data-lp-price]');
+      var stickyP = document.querySelector('[data-lp-sticky-price]');
+      if (price) price.textContent = '$' + tier.dataset.price;
+      if (stickyP) stickyP.textContent = '$' + tier.dataset.price;
+    });
+  });
+  document.querySelectorAll('.lp-size button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.lp-size button').forEach(function (b) { b.classList.remove('lp-on'); });
+      btn.classList.add('lp-on');
+      var price = document.querySelector('[data-lp-price]');
+      var stickyP = document.querySelector('[data-lp-sticky-price]');
+      if (price) price.textContent = '$' + btn.dataset.price;
+      if (stickyP) stickyP.textContent = '$' + btn.dataset.price;
+    });
+  });
+  var bar = document.querySelector('[data-lp-bar-rotate]');
+  if (bar) {
+    var phrases = (bar.getAttribute('data-lp-bar-rotate') || '').split('|').map(function (s) { return s.trim(); }).filter(Boolean);
+    if (phrases.length > 1) {
+      var i = 0;
+      setInterval(function () {
+        i = (i + 1) % phrases.length;
+        bar.textContent = phrases[i];
+      }, 3800);
+    }
+  }
+})();
+
+  </script>
+</div>
+
+{% schema %}
+{
+  "name": "LP gysot-home",
+  "settings": [],
+  "presets": []
+}
+{% endschema %}

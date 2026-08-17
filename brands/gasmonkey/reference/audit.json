@@ -1,0 +1,37 @@
+{
+  "fetchedAt": "2026-08-17",
+  "source": "public storefront only (no Admin API)",
+  "url": "https://www.gasmonkeygarage.com/",
+  "title": "Gas Monkey Garage Merch Store",
+  "shopifyShop": "gas-monkey-garage-test.myshopify.com",
+  "shopId": 30992682,
+  "theme": {
+    "name": "Aug17 | 300X + 350x ZR1x | ZR1X Solo",
+    "id": 153659015366,
+    "schema_name": "Dawn",
+    "schema_version": "15.4.1",
+    "role": "main"
+  },
+  "fonts": ["Passion One", "Rethink Sans", "Saira", "Digital-7 Italic"],
+  "colors": {
+    "brandOrange": ["#FF6600", "#FF7700", "#FF8C00", "#ff6b35"],
+    "campaignNeon": "#48FF00",
+    "black": ["#000000", "#121212", "#0A0A0A"],
+    "themeCssRgb": {
+      "background": "233,233,233",
+      "text": "18,18,18"
+    }
+  },
+  "homepageSocialProof": {
+    "customers": "1,302,423",
+    "label": "CUSTOMERS Who have joined the Gas Monkey Crew",
+    "reviews": "33839"
+  },
+  "announcement": [
+    "ALL ORDERS GET 350X EASY ENTRIES",
+    "1,250 HP | FASTER THAN ANY HYPERCAR | ENTER TO WIN ZR1X"
+  ],
+  "logo": "https://www.gasmonkeygarage.com/cdn/shop/files/gas-monkey_1.png",
+  "heroDesktop": "https://www.gasmonkeygarage.com/cdn/shop/files/CORVETTE-ZR1X-_-MYSTERY-TRUCK---300XDESKTOP.png",
+  "note": "Full product dump: products.json. Easy Entries: easy-entries.json. Homepage copy extract: home.extract.txt."
+}

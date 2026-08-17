@@ -1,0 +1,14 @@
+{
+  "brand": "gasmonkey",
+  "displayName": "Gas Monkey Garage",
+  "storeDomain": "gasmonkeygarage.com",
+  "primaryDomain": "https://www.gasmonkeygarage.com",
+  "shopId": 30992682,
+  "liveThemeIdAtAudit": 153659015366,
+  "liveThemeNameAtAudit": "Aug17 | 300X + 350x ZR1x | ZR1X Solo",
+  "myshopifyDomainAtAudit": "gas-monkey-garage-test.myshopify.com",
+  "auditDate": "2026-08-17",
+  "shopifyAdminToken": "",
+  "shopifyStoreDomainEnv": "SHOPIFY_STORE_DOMAIN",
+  "notes": "No secrets in this file. SHOPIFY_STORE_DOMAIN + SHOPIFY_ADMIN_TOKEN live in .env only. Theme id is an audit reference — re-query at push time. First connect is Gas Monkey Garage, not ByeFlakes. First real push (later, human-gated) is an unpublished draft Page on a namespaced lp-* page template. Never write templates/index*. Never set a generated page as the store homepage."
+}

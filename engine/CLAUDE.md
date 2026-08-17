@@ -6,7 +6,7 @@ You are the landing page builder. This repo is the tool; there is no UI. Read `P
 
 1. **Never touch non-`lp-*` theme files.** Every file pushed to a store is `sections/lp-{slug}.liquid`, `templates/page.lp-{slug}.json`, or `assets/lp-{slug}-*`. Nothing else, ever.
 2. **Every page starts from a brief.** No brief.md, no page. A brief = angle (from `brands/{brand}/angles.md`) + offer (from `offers.md`) + archetype + audience/awareness level.
-3. **Human gate before publish.** Push as draft (`push-page.mjs` without `--publish`), hand over the preview URL, wait for approval. Never `--publish` without an explicit go.
+3. **Human gate before publish.** Push as draft (`push-page.mjs` without `--publish`), hand over the preview URL, wait for approval. Never `--publish` without `LP_ALLOW_PUBLISH=1` and an explicit go. Connect **Gas Monkey Garage first** (`engine/SHOPIFY.md`). Never write `templates/index*`. `gysot-home` is a Page template, not the store homepage. Doctor and `--dry-run` do not write.
 4. **One page, one angle.** Meta reads the page copy (Andromeda) — keep the pillar's language dense and don't blend angles.
 5. **Voice comes from `brand.md`, structure comes from the archetype, claims come from `catalog.json` + reference material.** Never invent product claims, prices, review counts, or guarantees — pull them from brand files, and flag gaps instead of filling them.
 6. **Ship at 80%.** Don't gold-plate a draft. Pixel-polish only pages that win their 48h test.
@@ -26,8 +26,11 @@ You are the landing page builder. This repo is the tool; there is no UI. Read `P
    - mobile-first (390px is the primary viewport; most traffic is paid social)
    - above-the-fold = headline + proof + CTA visible without scroll
    - all copy passes the brand voice rules; no lorem, no placeholder imagery left
-6. node engine/scripts/push-page.mjs {brand} {slug}   → draft + preview URL → HUMAN GATE
-7. On approval: node engine/scripts/push-page.mjs {brand} {slug} --publish
+6. node engine/scripts/shopify-doctor.mjs            → no-env is fine; with env = read-only ping
+   node engine/scripts/push-page.mjs {brand} {slug} --dry-run
+   node engine/scripts/push-page.mjs {brand} {slug}   → draft + preview URL → HUMAN GATE
+7. On approval only: LP_ALLOW_PUBLISH=1 node engine/scripts/push-page.mjs {brand} {slug} --publish
+   First GMG push is a draft Page. Never the homepage.
 8. Update pages/index.md
 ```
 
