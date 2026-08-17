@@ -128,7 +128,7 @@ ${DOCTRINE}
       <div class="lp-price">$<span data-lp-price>45.00</span></div>
       <div style="font-size:14.5px;opacity:.8">${esc(BAR_ZR1)}</div>
       ${entryTiersHtml()}
-      <button class="lp-cta lp-cta-neon" data-lp-atc data-variant="${V.value}">GET YOU SOME OF THAT</button>
+      <button class="button lp-cta lp-cta-neon" data-lp-atc data-variant="${V.value}">GET YOU SOME OF THAT</button>
       <div class="lp-guarantee">All Digital Purchases are FINAL - No Refunds</div>
       ${legalBlock()}
     </section>
@@ -190,7 +190,7 @@ ${DOCTRINE}
       <div class="lp-price">$<span data-lp-price>39.00</span></div>
       <div style="font-size:14.5px;opacity:.8">${esc(bar)}</div>
       ${sizeButtons()}
-      <button class="lp-cta" data-lp-atc data-variant="${V.classicL}">GET YOU SOME OF THAT</button>
+      <button class="button lp-cta" data-lp-atc data-variant="${V.classicL}">GET YOU SOME OF THAT</button>
       <div class="lp-guarantee">Every dollar spent gets you entries to the latest Gas Monkey Giveaway.</div>
     </section>
     <h2 class="lp-section-title">From the crew</h2>
@@ -263,7 +263,7 @@ ${DOCTRINE}
           <span>One bottle. Same garage formula.</span>
         </div>
       </div>
-      <button class="lp-cta" data-lp-atc data-variant="${V.bundle}">GET YOU SOME OF THAT</button>
+      <button class="button lp-cta" data-lp-atc data-variant="${V.bundle}">GET YOU SOME OF THAT</button>
       <div class="lp-guarantee">Ships within the United States only.</div>
     </section>
     <h2 class="lp-section-title">From the crew</h2>
@@ -348,7 +348,7 @@ ${DOCTRINE}
     <h1>GET YOU SOME <span class="lp-neon">OF THAT</span></h1>
     <p class="lp-sub">Grab Easy Entries for a chance to Win this BADASS 2026 Corvette ZR1X!</p>
     <div class="lp-stars">${STARS}</div>
-    <a class="lp-cta lp-cta-neon" href="#lp-buy">GET YOU SOME OF THAT</a>
+    <a class="button lp-cta lp-cta-neon" href="#lp-buy">GET YOU SOME OF THAT</a>
     ${chipsHtml(['Official Gas Monkey Garage', 'ALL ORDERS GET 350X EASY ENTRIES', 'NO PURCHASE NECESSARY'])}
   </header>
 
@@ -358,7 +358,7 @@ ${DOCTRINE}
     <h2>WIN THIS <span class="lp-neon">CORVETTE ZR1X</span></h2>
     <p class="lp-sub">HE WON THE ZR1X AND TOOK THE CASH INSTEAD. NOW IT'S YOUR TURN.</p>
     <p class="lp-sub">Gas Monkey Garage is giving it away. Enter to win now. GYSOT.</p>
-    <a class="lp-cta lp-cta-neon" href="#lp-buy" style="max-width:420px;margin:16px auto 0">ENTER TO WIN ZR1X</a>
+    <a class="button lp-cta lp-cta-neon" href="#lp-buy" style="max-width:420px;margin:16px auto 0">ENTER TO WIN ZR1X</a>
   </section>
 
   <section class="lp-clock-wrap" data-lp-countdown data-end="2026-08-18T23:59:59">
@@ -394,7 +394,7 @@ ${DOCTRINE}
           <span>${esc(t.blurb)}</span>
         </div>`).join('')}
       </div>
-      <button class="lp-cta lp-cta-neon" data-lp-atc data-variant="${V.value}">GET YOU SOME OF THAT</button>
+      <button class="button lp-cta lp-cta-neon" data-lp-atc data-variant="${V.value}">GET YOU SOME OF THAT</button>
       <div class="lp-guarantee">All Digital Purchases are FINAL - No Refunds</div>
       ${legalBlock()}
     </section>
@@ -407,7 +407,7 @@ ${DOCTRINE}
         <div class="lp-badge">350X EASY ENTRIES</div>
         <h3>${esc(m.name)}</h3>
         <div class="lp-merch-price">$${m.price}</div>
-        <button class="lp-cta" data-lp-atc data-variant="${m.variant}">GYSOT</button>
+        <button class="button lp-cta" data-lp-atc data-variant="${m.variant}">GYSOT</button>
       </div>`).join('')}
     </div>
 

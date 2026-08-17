@@ -2,41 +2,47 @@
 
 *Pre-seeded 2026-08-17 from a public storefront audit (`reference/`). Public HTML + `/products.json` only — no Admin API, no theme writes. Verify against the real theme once a custom-app token lands; re-run `extract-brand.mjs` after any redesign.*
 
-## Tokens (for the `:root` block in every section)
+## Tokens (live Dawn t/583 — see `reference/theme-tokens.md`)
 
 ```css
---lp-accent: #FF6600;        /* GMG orange — CTAs, skull energy, emphasis */
---lp-accent-2: #FF8C00;      /* secondary orange */
---lp-bg: #0A0A0A;            /* black — page background */
---lp-surface: #161616;       /* raised cards */
---lp-text: #F5F5F5;          /* off-white primary text */
---lp-muted: #B5B5B5;         /* secondary text */
---lp-line: #303030;          /* borders */
---lp-radius: 4px;            /* hard-square; pills only for badges */
---lp-font-body: 'Rethink Sans', system-ui, sans-serif;
---lp-font-display: 'Passion One', Impact, sans-serif;
---lp-font-bar: 'Saira', system-ui, sans-serif;
+--color-background: 233, 233, 233; /* page #e9e9e9, scheme 1 */
+--color-foreground: 18, 18, 18;    /* text #121212 */
+--lp-bg: #e9e9e9;
+--lp-text: #121212;
+--lp-cta: #48FF00;                 /* promo / PDP / Easy Entries / ENTER NOW */
+--lp-cta-text: #121212;
+--lp-merch-cta: #FF8C00;           /* merch-grid ATC only */
+--lp-merch-cta-text: #000000;
+--lp-promo: #2027b9;               /* one announcement bar */
+--lp-timer-bg: #f8f6f2;
+--lp-timer-text: #282828;
+--lp-radius: 12px;
+--lp-merch-radius: 8px;
+--font-heading-family: 'Passion One', sans-serif;
+--font-body-family: 'Rethink Sans', sans-serif;
 ```
 
-Live homepage campaign accent (ZR1X lander, Aug 17 2026): neon `#48FF00` on black. Brand identity remains **black / orange / skull**. Use orange on merch + car-care pages; neon is allowed on giveaway/GYSOT pages when matching current homepage energy. Do not use ByeFlakes cream `#F2F1EC`, navy, or GT Alpina.
-
-Extra palette from the live theme: black `#000` / `#121212`, gray `#303030`, white `#fff`, gold `#FFD700` (Easy Entry tier labels).
+Header is scheme 4: sticky `#000` bar, white type, white logo. Not a cream header.
+Do not use `#0A0A0A` as the page background. Do not use `#FF6600` as a primary accent.
+Scheme-1 black/white Dawn buttons are generic theme buttons only — not every ATC.
 
 ## Fonts (Google fonts used on the live Dawn theme — don't re-upload)
 
 ```css
-@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Rethink+Sans:wght@400;600;700&family=Saira:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Rethink+Sans:wght@400;600;700&display=swap');
 ```
 
-Usage: Passion One = display headlines (compressed, all-caps energy). Rethink Sans = body/UI. Saira = announcement bar. Signature quirk: loud all-caps lines ("GET YOU SOME OF THAT !", "GYSOT.").
+Usage: Passion One = headlines and buttons (700 / 24px). Rethink Sans = body and uppercase nav. Do not use Saira. Signature quirk: loud all-caps lines ("GET YOU SOME OF THAT !", "GYSOT.").
 
 ## Buttons
 
-Chunky orange rectangles on black: `background: var(--lp-accent); color: #0A0A0A; border-radius: 4px; padding: 18px 32px+; font-family: Saira / Rethink Sans; font-weight: 700; text-transform: uppercase; letter-spacing: .04em`.
+- Promo / PDP / Easy Entries / ENTER NOW: `#48FF00` fill, `#121212` label, Passion One 700 24px, radius 12px.
+- Merch-grid ATC only: `#FF8C00` fill, `#000` label, radius 8px.
+- Do not paint the announcement bar neon. Do not make every CTA the scheme-1 black button.
 
 ## Logo & assets
 
-- Logo: https://www.gasmonkeygarage.com/cdn/shop/files/gas-monkey_1.png
+- Logo (black header): https://www.gasmonkeygarage.com/cdn/shop/files/gas-monkey_1.png?v=1761008480
 - Homepage ZR1X hero (desktop): https://www.gasmonkeygarage.com/cdn/shop/files/CORVETTE-ZR1X-_-MYSTERY-TRUCK---300XDESKTOP.png
 - Homepage ZR1X hero (mobile): https://www.gasmonkeygarage.com/cdn/shop/files/CORVETTE-ZR1X-_-MYSTERY-TRUCK---300XMOBILE.png
 - Raw snapshots: `reference/` (storefront only)
