@@ -121,6 +121,28 @@ for (const f of gysotFiles) {
   ok(!bannedMark.test(txt), `${f.split('/').slice(-2).join('/')} has no competitor marks`);
 }
 
+const tokensDoc = readFileSync(join(ROOT, 'brands/gasmonkey/reference/theme-tokens.md'), 'utf8');
+ok(/#e9e9e9/.test(tokensDoc) && /t\/583/.test(tokensDoc), 'theme-tokens.md documents scheme-1 #e9e9e9 from t/583');
+ok(/#48FF00/.test(tokensDoc) && /#FF8C00/.test(tokensDoc), 'theme-tokens.md documents neon ATC and merch-grid orange');
+ok(/#2027b9/.test(tokensDoc) && !/#e5dcca/.test(tokensDoc), 'theme-tokens.md has one blue announcement, no cream top bar');
+
+for (const slug of ['gmg-entries-zr1x', 'gmg-tee-classic', 'gmg-car-care', 'gysot-home']) {
+  const liquid = readFileSync(join(pagesDir, slug, 'section.liquid'), 'utf8');
+  const mock = readFileSync(join(pagesDir, slug, 'mock.html'), 'utf8');
+  ok(/--lp-bg:\s*#e9e9e9/.test(liquid), `${slug} section page bg is #e9e9e9`);
+  ok(!/--lp-bg:\s*#0A0A0A/.test(liquid) && !/--lp-bg:\s*#ebebdb/.test(liquid), `${slug} section is not black-page or cream-page`);
+  ok(!/--lp-accent:\s*#FF6600/.test(liquid), `${slug} section does not use #FF6600 as primary accent`);
+  ok(/--lp-cta:\s*#48FF00/.test(liquid), `${slug} section primary ATC is #48FF00`);
+  ok(/--lp-merch-cta:\s*#FF8C00/.test(liquid), `${slug} section merch ATC is #FF8C00`);
+  ok(!/Saira/.test(liquid) && !/Saira/.test(mock), `${slug} does not load Saira`);
+  ok(/background:\s*#e9e9e9/.test(mock), `${slug} mock body is #e9e9e9`);
+  ok(/lp-live-header/.test(mock) && /background:\s*#000/.test(mock), `${slug} mock has black header chrome`);
+  ok(/#2027b9/.test(mock) && /ALL ORDERS GET 350X EASY ENTRIES/.test(mock), `${slug} mock has one blue announcement`);
+  ok(!/#e5dcca/.test(mock), `${slug} mock has no cream top bar`);
+  ok(/t\/583\/assets\/base\.css/.test(mock) && /t\/583\/assets\/custom\.css/.test(mock), `${slug} mock loads live t/583 CSS`);
+  ok(/gas-monkey_1\.png\?v=1761008480/.test(mock), `${slug} mock uses live header logo`);
+}
+
 if (failed) {
   console.error(`\n${failed} failed`);
   process.exit(1);
