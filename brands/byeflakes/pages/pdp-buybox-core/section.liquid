@@ -564,7 +564,7 @@
     var items = [];
     var item = { id: Number(on.dataset.variant), quantity: 1 };
     var plan = on.dataset.sellingPlan;
-    if (plan && plan.indexOf('TODO') === -1 && plan !== '') item.selling_plan = Number(plan);
+    if (plan && /^d+$/.test(plan)) item.selling_plan = Number(plan);
     items.push(item);
     var travel = root.querySelector('[data-lp-travel]');
     if (travel && travel.checked) items.push({ id: Number(travel.dataset.variant), quantity: 1 });
